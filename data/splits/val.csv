@@ -1,1009 +1,505 @@
-patient_id,image_filename,eye_side,age,sex,N,D,G,C,A,H,M,O,split
-3097,3097_left.jpg,left,58,Male,1,0,0,0,0,0,0,0,val
-3097,3097_right.jpg,right,58,Male,1,0,0,0,0,0,0,0,val
-2221,2221_left.jpg,left,71,Male,0,0,0,1,0,0,0,0,val
-2221,2221_right.jpg,right,71,Male,0,0,0,1,0,0,0,0,val
-4193,4193_left.jpg,left,53,Female,0,1,0,0,0,0,0,0,val
-4193,4193_right.jpg,right,53,Female,0,1,0,0,0,0,0,0,val
-67,67_left.jpg,left,56,Male,0,1,0,0,0,0,0,0,val
-67,67_right.jpg,right,56,Male,0,1,0,0,0,0,0,0,val
-3424,3424_left.jpg,left,24,Female,1,0,0,0,0,0,0,0,val
-3424,3424_right.jpg,right,24,Female,1,0,0,0,0,0,0,0,val
-1282,1282_left.jpg,left,68,Female,0,0,1,0,0,0,0,0,val
-1282,1282_right.jpg,right,68,Female,0,0,1,0,0,0,0,0,val
-3377,3377_left.jpg,left,72,Male,1,0,0,0,0,0,0,0,val
-3377,3377_right.jpg,right,72,Male,1,0,0,0,0,0,0,0,val
-4148,4148_left.jpg,left,48,Female,0,1,0,0,0,0,0,0,val
-4148,4148_right.jpg,right,48,Female,0,1,0,0,0,0,0,0,val
-2833,2833_left.jpg,left,84,Female,1,0,0,0,0,0,0,0,val
-2833,2833_right.jpg,right,84,Female,1,0,0,0,0,0,0,0,val
-230,230_left.jpg,left,56,Female,0,0,0,0,1,0,0,0,val
-230,230_right.jpg,right,56,Female,0,0,0,0,1,0,0,0,val
-2633,2633_left.jpg,left,62,Female,1,0,0,0,0,0,0,0,val
-2633,2633_right.jpg,right,62,Female,1,0,0,0,0,0,0,0,val
-3972,3972_left.jpg,left,66,Male,0,1,0,0,0,0,0,0,val
-3972,3972_right.jpg,right,66,Male,0,1,0,0,0,0,0,0,val
-511,511_left.jpg,left,68,Female,0,0,0,0,0,0,0,1,val
-511,511_right.jpg,right,68,Female,0,0,0,0,0,0,0,1,val
-2899,2899_left.jpg,left,55,Female,1,0,0,0,0,0,0,0,val
-2899,2899_right.jpg,right,55,Female,1,0,0,0,0,0,0,0,val
-730,730_left.jpg,left,59,Male,0,1,0,0,0,0,0,1,val
-730,730_right.jpg,right,59,Male,0,1,0,0,0,0,0,1,val
-4082,4082_left.jpg,left,71,Female,0,1,0,0,0,0,0,0,val
-4082,4082_right.jpg,right,71,Female,0,1,0,0,0,0,0,0,val
-2732,2732_left.jpg,left,43,Female,1,0,0,0,0,0,0,0,val
-2732,2732_right.jpg,right,43,Female,1,0,0,0,0,0,0,0,val
-2524,2524_left.jpg,left,59,Male,1,0,0,0,0,0,0,0,val
-2524,2524_right.jpg,right,59,Male,1,0,0,0,0,0,0,0,val
-2953,2953_left.jpg,left,47,Male,1,0,0,0,0,0,0,0,val
-2953,2953_right.jpg,right,47,Male,1,0,0,0,0,0,0,0,val
-2409,2409_left.jpg,left,52,Male,1,0,0,0,0,0,0,0,val
-2409,2409_right.jpg,right,52,Male,1,0,0,0,0,0,0,0,val
-2041,2041_left.jpg,left,55,Female,0,0,1,0,1,0,0,1,val
-2041,2041_right.jpg,right,55,Female,0,0,1,0,1,0,0,1,val
-4360,4360_left.jpg,left,54,Female,0,1,0,0,0,0,0,0,val
-4360,4360_right.jpg,right,54,Female,0,1,0,0,0,0,0,0,val
-2651,2651_left.jpg,left,55,Female,1,0,0,0,0,0,0,0,val
-2651,2651_right.jpg,right,55,Female,1,0,0,0,0,0,0,0,val
-4045,4045_left.jpg,left,68,Female,0,1,0,0,0,0,0,0,val
-4045,4045_right.jpg,right,68,Female,0,1,0,0,0,0,0,0,val
-2988,2988_left.jpg,left,58,Female,1,0,0,0,0,0,0,0,val
-2988,2988_right.jpg,right,58,Female,1,0,0,0,0,0,0,0,val
-1557,1557_left.jpg,left,35,Female,0,0,0,0,0,0,1,1,val
-1557,1557_right.jpg,right,35,Female,0,0,0,0,0,0,1,1,val
-2658,2658_left.jpg,left,48,Male,1,0,0,0,0,0,0,0,val
-2658,2658_right.jpg,right,48,Male,1,0,0,0,0,0,0,0,val
-72,72_left.jpg,left,78,Female,0,1,0,0,0,0,0,1,val
-72,72_right.jpg,right,78,Female,0,1,0,0,0,0,0,1,val
-4249,4249_left.jpg,left,66,Female,0,1,0,0,0,0,0,0,val
-4249,4249_right.jpg,right,66,Female,0,1,0,0,0,0,0,0,val
-653,653_left.jpg,left,44,Male,0,1,0,0,0,0,0,1,val
-653,653_right.jpg,right,44,Male,0,1,0,0,0,0,0,1,val
-2642,2642_left.jpg,left,25,Male,1,0,0,0,0,0,0,0,val
-2642,2642_right.jpg,right,25,Male,1,0,0,0,0,0,0,0,val
-2949,2949_left.jpg,left,33,Male,1,0,0,0,0,0,0,0,val
-2949,2949_right.jpg,right,33,Male,1,0,0,0,0,0,0,0,val
-4491,4491_left.jpg,left,43,Female,0,1,0,0,0,0,0,0,val
-4491,4491_right.jpg,right,43,Female,0,1,0,0,0,0,0,0,val
-1213,1213_left.jpg,left,76,Male,0,0,1,0,0,0,1,0,val
-1213,1213_right.jpg,right,76,Male,0,0,1,0,0,0,1,0,val
-3991,3991_left.jpg,left,69,Female,0,1,0,0,0,0,0,0,val
-3991,3991_right.jpg,right,69,Female,0,1,0,0,0,0,0,0,val
-3433,3433_left.jpg,left,34,Male,1,0,0,0,0,0,0,0,val
-3433,3433_right.jpg,right,34,Male,1,0,0,0,0,0,0,0,val
-1584,1584_left.jpg,left,73,Female,0,0,0,0,0,0,1,0,val
-1584,1584_right.jpg,right,73,Female,0,0,0,0,0,0,1,0,val
-1012,1012_left.jpg,left,56,Female,0,0,0,0,0,0,1,1,val
-1012,1012_right.jpg,right,56,Female,0,0,0,0,0,0,1,1,val
-276,276_left.jpg,left,66,Male,0,0,0,0,0,0,0,1,val
-276,276_right.jpg,right,66,Male,0,0,0,0,0,0,0,1,val
-2341,2341_left.jpg,left,69,Female,1,0,0,0,0,0,0,0,val
-2341,2341_right.jpg,right,69,Female,1,0,0,0,0,0,0,0,val
-239,239_left.jpg,left,62,Male,0,0,0,0,0,0,0,1,val
-239,239_right.jpg,right,62,Male,0,0,0,0,0,0,0,1,val
-778,778_left.jpg,left,53,Female,0,1,0,0,0,0,0,1,val
-778,778_right.jpg,right,53,Female,0,1,0,0,0,0,0,1,val
-433,433_left.jpg,left,45,Female,0,0,0,0,0,0,0,1,val
-433,433_right.jpg,right,45,Female,0,0,0,0,0,0,0,1,val
-2876,2876_left.jpg,left,67,Female,1,0,0,0,0,0,0,0,val
-2876,2876_right.jpg,right,67,Female,1,0,0,0,0,0,0,0,val
-3130,3130_left.jpg,left,75,Male,1,0,0,0,0,0,0,0,val
-3130,3130_right.jpg,right,75,Male,1,0,0,0,0,0,0,0,val
-1640,1640_left.jpg,left,45,Male,0,0,0,0,0,0,1,1,val
-1640,1640_right.jpg,right,45,Male,0,0,0,0,0,0,1,1,val
-4553,4553_left.jpg,left,62,Female,0,1,0,0,0,0,0,0,val
-4553,4553_right.jpg,right,62,Female,0,1,0,0,0,0,0,0,val
-273,273_left.jpg,left,57,Male,0,0,0,0,0,0,0,1,val
-273,273_right.jpg,right,57,Male,0,0,0,0,0,0,0,1,val
-4550,4550_left.jpg,left,51,Male,0,1,0,0,0,0,0,0,val
-4550,4550_right.jpg,right,51,Male,0,1,0,0,0,0,0,0,val
-4341,4341_left.jpg,left,50,Male,0,1,0,0,0,0,0,0,val
-4341,4341_right.jpg,right,50,Male,0,1,0,0,0,0,0,0,val
-4560,4560_left.jpg,left,65,Female,0,1,0,0,0,0,0,0,val
-4560,4560_right.jpg,right,65,Female,0,1,0,0,0,0,0,0,val
-1054,1054_left.jpg,left,59,Male,1,0,0,0,0,0,0,0,val
-1054,1054_right.jpg,right,59,Male,1,0,0,0,0,0,0,0,val
-4597,4597_left.jpg,left,54,Female,0,1,0,0,0,0,0,0,val
-4597,4597_right.jpg,right,54,Female,0,1,0,0,0,0,0,0,val
-4245,4245_left.jpg,left,56,Male,0,1,0,0,0,0,0,0,val
-4245,4245_right.jpg,right,56,Male,0,1,0,0,0,0,0,0,val
-2159,2159_left.jpg,left,53,Male,0,0,0,1,0,0,0,0,val
-2159,2159_right.jpg,right,53,Male,0,0,0,1,0,0,0,0,val
-3947,3947_left.jpg,left,62,Male,0,1,0,0,0,0,0,0,val
-3947,3947_right.jpg,right,62,Male,0,1,0,0,0,0,0,0,val
-65,65_left.jpg,left,56,Male,0,0,0,0,0,0,0,1,val
-65,65_right.jpg,right,56,Male,0,0,0,0,0,0,0,1,val
-284,284_left.jpg,left,82,Male,0,1,0,0,0,0,0,0,val
-284,284_right.jpg,right,82,Male,0,1,0,0,0,0,0,0,val
-2549,2549_left.jpg,left,46,Male,1,0,0,0,0,0,0,0,val
-2549,2549_right.jpg,right,46,Male,1,0,0,0,0,0,0,0,val
-2958,2958_left.jpg,left,61,Female,1,0,0,0,0,0,0,0,val
-2958,2958_right.jpg,right,61,Female,1,0,0,0,0,0,0,0,val
-151,151_left.jpg,left,48,Male,0,1,0,0,0,0,0,1,val
-151,151_right.jpg,right,48,Male,0,1,0,0,0,0,0,1,val
-443,443_left.jpg,left,59,Male,0,0,0,0,0,0,0,1,val
-443,443_right.jpg,right,59,Male,0,0,0,0,0,0,0,1,val
-4138,4138_left.jpg,left,49,Male,0,1,0,0,0,0,0,0,val
-4138,4138_right.jpg,right,49,Male,0,1,0,0,0,0,0,0,val
-159,159_left.jpg,left,69,Female,0,1,0,0,0,0,0,1,val
-159,159_right.jpg,right,69,Female,0,1,0,0,0,0,0,1,val
-2449,2449_left.jpg,left,48,Female,1,0,0,0,0,0,0,0,val
-2449,2449_right.jpg,right,48,Female,1,0,0,0,0,0,0,0,val
-1856,1856_left.jpg,left,84,Female,0,0,0,0,1,0,0,0,val
-1856,1856_right.jpg,right,84,Female,0,0,0,0,1,0,0,0,val
-390,390_left.jpg,left,59,Female,0,0,0,0,0,0,1,0,val
-390,390_right.jpg,right,59,Female,0,0,0,0,0,0,1,0,val
-1426,1426_left.jpg,left,68,Female,0,0,1,0,0,0,0,1,val
-1426,1426_right.jpg,right,68,Female,0,0,1,0,0,0,0,1,val
-3009,3009_left.jpg,left,74,Female,1,0,0,0,0,0,0,0,val
-3009,3009_right.jpg,right,74,Female,1,0,0,0,0,0,0,0,val
-3415,3415_left.jpg,left,70,Female,1,0,0,0,0,0,0,0,val
-3415,3415_right.jpg,right,70,Female,1,0,0,0,0,0,0,0,val
-539,539_left.jpg,left,32,Male,0,1,0,0,0,0,0,1,val
-539,539_right.jpg,right,32,Male,0,1,0,0,0,0,0,1,val
-303,303_left.jpg,left,47,Female,0,0,0,0,0,0,0,1,val
-303,303_right.jpg,right,47,Female,0,0,0,0,0,0,0,1,val
-2189,2189_left.jpg,left,81,Female,0,0,0,1,0,0,0,0,val
-2189,2189_right.jpg,right,81,Female,0,0,0,1,0,0,0,0,val
-3136,3136_left.jpg,left,45,Male,1,0,0,0,0,0,0,0,val
-3136,3136_right.jpg,right,45,Male,1,0,0,0,0,0,0,0,val
-910,910_left.jpg,left,62,Male,0,0,0,0,1,0,0,0,val
-910,910_right.jpg,right,62,Male,0,0,0,0,1,0,0,0,val
-2127,2127_left.jpg,left,70,Male,0,0,0,1,0,0,0,0,val
-2127,2127_right.jpg,right,70,Male,0,0,0,1,0,0,0,0,val
-4678,4678_left.jpg,left,54,Male,0,1,0,0,0,0,0,0,val
-4678,4678_right.jpg,right,54,Male,0,1,0,0,0,0,0,0,val
-1081,1081_left.jpg,left,47,Female,0,0,0,0,0,1,0,0,val
-1081,1081_right.jpg,right,47,Female,0,0,0,0,0,1,0,0,val
-4414,4414_left.jpg,left,73,Female,0,1,0,0,0,0,0,0,val
-4414,4414_right.jpg,right,73,Female,0,1,0,0,0,0,0,0,val
-2995,2995_left.jpg,left,53,Male,1,0,0,0,0,0,0,0,val
-2995,2995_right.jpg,right,53,Male,1,0,0,0,0,0,0,0,val
-200,200_left.jpg,left,64,Female,0,0,0,0,0,0,0,1,val
-200,200_right.jpg,right,64,Female,0,0,0,0,0,0,0,1,val
-4217,4217_left.jpg,left,39,Male,0,1,0,0,0,0,0,0,val
-4217,4217_right.jpg,right,39,Male,0,1,0,0,0,0,0,0,val
-2917,2917_left.jpg,left,48,Male,1,0,0,0,0,0,0,0,val
-2917,2917_right.jpg,right,48,Male,1,0,0,0,0,0,0,0,val
-705,705_left.jpg,left,61,Male,0,0,0,0,0,0,0,1,val
-705,705_right.jpg,right,61,Male,0,0,0,0,0,0,0,1,val
-3247,3247_left.jpg,left,64,Female,1,0,0,0,0,0,0,0,val
-3247,3247_right.jpg,right,64,Female,1,0,0,0,0,0,0,0,val
-2435,2435_left.jpg,left,28,Male,1,0,0,0,0,0,0,0,val
-2435,2435_right.jpg,right,28,Male,1,0,0,0,0,0,0,0,val
-2963,2963_left.jpg,left,72,Male,1,0,0,0,0,0,0,0,val
-2963,2963_right.jpg,right,72,Male,1,0,0,0,0,0,0,0,val
-4097,4097_left.jpg,left,50,Female,0,1,0,0,0,0,0,0,val
-4097,4097_right.jpg,right,50,Female,0,1,0,0,0,0,0,0,val
-1254,1254_left.jpg,left,77,Female,0,0,1,0,0,0,0,0,val
-1254,1254_right.jpg,right,77,Female,0,0,1,0,0,0,0,0,val
-4456,4456_left.jpg,left,54,Female,0,1,0,0,0,0,0,0,val
-4456,4456_right.jpg,right,54,Female,0,1,0,0,0,0,0,0,val
-4557,4557_left.jpg,left,53,Female,0,1,0,0,0,0,0,0,val
-4557,4557_right.jpg,right,53,Female,0,1,0,0,0,0,0,0,val
-1016,1016_left.jpg,left,62,Female,0,0,0,0,0,0,0,1,val
-1016,1016_right.jpg,right,62,Female,0,0,0,0,0,0,0,1,val
-3317,3317_left.jpg,left,47,Male,1,0,0,0,0,0,0,0,val
-3317,3317_right.jpg,right,47,Male,1,0,0,0,0,0,0,0,val
-3204,3204_left.jpg,left,62,Male,1,0,0,0,0,0,0,0,val
-3204,3204_right.jpg,right,62,Male,1,0,0,0,0,0,0,0,val
-3375,3375_left.jpg,left,54,Male,1,0,0,0,0,0,0,0,val
-3375,3375_right.jpg,right,54,Male,1,0,0,0,0,0,0,0,val
-2853,2853_left.jpg,left,69,Female,1,0,0,0,0,0,0,0,val
-2853,2853_right.jpg,right,69,Female,1,0,0,0,0,0,0,0,val
-1124,1124_left.jpg,left,63,Male,0,0,0,0,0,0,0,1,val
-1124,1124_right.jpg,right,63,Male,0,0,0,0,0,0,0,1,val
-1072,1072_left.jpg,left,54,Female,1,0,0,0,0,0,0,0,val
-1072,1072_right.jpg,right,54,Female,1,0,0,0,0,0,0,0,val
-4496,4496_left.jpg,left,53,Female,0,1,0,0,0,0,0,0,val
-4496,4496_right.jpg,right,53,Female,0,1,0,0,0,0,0,0,val
-2034,2034_left.jpg,left,63,Male,0,0,0,0,1,0,0,1,val
-2034,2034_right.jpg,right,63,Male,0,0,0,0,1,0,0,1,val
-942,942_left.jpg,left,46,Female,0,0,0,0,0,0,0,1,val
-942,942_right.jpg,right,46,Female,0,0,0,0,0,0,0,1,val
-3368,3368_left.jpg,left,55,Female,1,0,0,0,0,0,0,0,val
-3368,3368_right.jpg,right,55,Female,1,0,0,0,0,0,0,0,val
-2647,2647_left.jpg,left,43,Male,1,0,0,0,0,0,0,0,val
-2647,2647_right.jpg,right,43,Male,1,0,0,0,0,0,0,0,val
-883,883_left.jpg,left,63,Male,0,0,0,0,0,0,0,1,val
-883,883_right.jpg,right,63,Male,0,0,0,0,0,0,0,1,val
-4261,4261_left.jpg,left,35,Male,0,1,0,0,0,0,0,0,val
-4261,4261_right.jpg,right,35,Male,0,1,0,0,0,0,0,0,val
-7,7_left.jpg,left,60,Female,0,1,0,0,0,0,0,1,val
-7,7_right.jpg,right,60,Female,0,1,0,0,0,0,0,1,val
-1352,1352_left.jpg,left,45,Male,0,0,1,0,0,0,0,0,val
-1352,1352_right.jpg,right,45,Male,0,0,1,0,0,0,0,0,val
-125,125_left.jpg,left,71,Male,0,0,0,0,0,0,0,1,val
-125,125_right.jpg,right,71,Male,0,0,0,0,0,0,0,1,val
-691,691_left.jpg,left,68,Female,0,1,0,1,0,0,0,0,val
-691,691_right.jpg,right,68,Female,0,1,0,1,0,0,0,0,val
-767,767_left.jpg,left,61,Female,0,0,0,0,0,0,0,1,val
-767,767_right.jpg,right,61,Female,0,0,0,0,0,0,0,1,val
-1601,1601_left.jpg,left,73,Female,0,0,0,0,0,0,1,0,val
-1601,1601_right.jpg,right,73,Female,0,0,0,0,0,0,1,0,val
-2956,2956_left.jpg,left,49,Male,1,0,0,0,0,0,0,0,val
-2956,2956_right.jpg,right,49,Male,1,0,0,0,0,0,0,0,val
-4354,4354_left.jpg,left,39,Male,0,1,0,0,0,0,0,0,val
-4354,4354_right.jpg,right,39,Male,0,1,0,0,0,0,0,0,val
-1498,1498_left.jpg,left,52,Male,0,0,1,0,0,0,0,0,val
-1498,1498_right.jpg,right,52,Male,0,0,1,0,0,0,0,0,val
-224,224_left.jpg,left,54,Female,0,1,0,0,0,0,0,1,val
-224,224_right.jpg,right,54,Female,0,1,0,0,0,0,0,1,val
-4190,4190_left.jpg,left,48,Male,0,1,0,0,0,0,0,0,val
-4190,4190_right.jpg,right,48,Male,0,1,0,0,0,0,0,0,val
-2440,2440_left.jpg,left,59,Female,1,0,0,0,0,0,0,0,val
-2440,2440_right.jpg,right,59,Female,1,0,0,0,0,0,0,0,val
-3295,3295_left.jpg,left,54,Male,1,0,0,0,0,0,0,0,val
-3295,3295_right.jpg,right,54,Male,1,0,0,0,0,0,0,0,val
-2174,2174_left.jpg,left,65,Female,0,0,0,1,0,0,0,0,val
-2174,2174_right.jpg,right,65,Female,0,0,0,1,0,0,0,0,val
-3155,3155_left.jpg,left,48,Female,1,0,0,0,0,0,0,0,val
-3155,3155_right.jpg,right,48,Female,1,0,0,0,0,0,0,0,val
-3291,3291_left.jpg,left,61,Female,1,0,0,0,0,0,0,0,val
-3291,3291_right.jpg,right,61,Female,1,0,0,0,0,0,0,0,val
-184,184_left.jpg,left,69,Male,0,1,0,0,0,0,0,1,val
-184,184_right.jpg,right,69,Male,0,1,0,0,0,0,0,1,val
-3407,3407_left.jpg,left,52,Male,1,0,0,0,0,0,0,0,val
-3407,3407_right.jpg,right,52,Male,1,0,0,0,0,0,0,0,val
-779,779_left.jpg,left,59,Male,0,1,0,0,0,0,0,1,val
-779,779_right.jpg,right,59,Male,0,1,0,0,0,0,0,1,val
-887,887_left.jpg,left,63,Female,0,0,0,0,0,0,0,1,val
-887,887_right.jpg,right,63,Female,0,0,0,0,0,0,0,1,val
-1573,1573_left.jpg,left,69,Female,0,0,0,0,0,0,1,1,val
-1573,1573_right.jpg,right,69,Female,0,0,0,0,0,0,1,1,val
-3266,3266_left.jpg,left,57,Female,1,0,0,0,0,0,0,0,val
-3266,3266_right.jpg,right,57,Female,1,0,0,0,0,0,0,0,val
-792,792_left.jpg,left,59,Female,0,1,0,0,0,0,0,1,val
-792,792_right.jpg,right,59,Female,0,1,0,0,0,0,0,1,val
-313,313_left.jpg,left,82,Male,0,0,0,0,0,0,0,1,val
-313,313_right.jpg,right,82,Male,0,0,0,0,0,0,0,1,val
-2262,2262_left.jpg,left,65,Female,0,1,0,1,0,0,0,0,val
-2262,2262_right.jpg,right,65,Female,0,1,0,1,0,0,0,0,val
-569,569_left.jpg,left,64,Male,0,1,0,0,0,0,0,0,val
-569,569_right.jpg,right,64,Male,0,1,0,0,0,0,0,0,val
-2716,2716_left.jpg,left,62,Female,1,0,0,0,0,0,0,0,val
-2716,2716_right.jpg,right,62,Female,1,0,0,0,0,0,0,0,val
-3122,3122_left.jpg,left,49,Female,1,0,0,0,0,0,0,0,val
-3122,3122_right.jpg,right,49,Female,1,0,0,0,0,0,0,0,val
-2134,2134_left.jpg,left,54,Female,0,0,0,1,0,0,0,0,val
-2134,2134_right.jpg,right,54,Female,0,0,0,1,0,0,0,0,val
-2334,2334_left.jpg,left,63,Female,1,0,0,0,0,0,0,0,val
-2334,2334_right.jpg,right,63,Female,1,0,0,0,0,0,0,0,val
-2846,2846_left.jpg,left,87,Male,1,0,0,0,0,0,0,0,val
-2846,2846_right.jpg,right,87,Male,1,0,0,0,0,0,0,0,val
-3183,3183_left.jpg,left,52,Male,1,0,0,0,0,0,0,0,val
-3183,3183_right.jpg,right,52,Male,1,0,0,0,0,0,0,0,val
-4609,4609_left.jpg,left,46,Male,0,1,0,0,0,0,0,0,val
-4609,4609_right.jpg,right,46,Male,0,1,0,0,0,0,0,0,val
-3938,3938_left.jpg,left,59,Female,0,1,0,0,0,0,0,0,val
-3938,3938_right.jpg,right,59,Female,0,1,0,0,0,0,0,0,val
-1045,1045_left.jpg,left,51,Male,0,0,0,0,0,1,0,0,val
-1045,1045_right.jpg,right,51,Male,0,0,0,0,0,1,0,0,val
-3128,3128_left.jpg,left,43,Female,1,0,0,0,0,0,0,0,val
-3128,3128_right.jpg,right,43,Female,1,0,0,0,0,0,0,0,val
-2172,2172_left.jpg,left,73,Male,0,0,0,1,0,0,0,0,val
-2172,2172_right.jpg,right,73,Male,0,0,0,1,0,0,0,0,val
-3207,3207_left.jpg,left,47,Female,1,0,0,0,0,0,0,0,val
-3207,3207_right.jpg,right,47,Female,1,0,0,0,0,0,0,0,val
-1344,1344_left.jpg,left,52,Female,0,0,1,0,0,0,0,0,val
-1344,1344_right.jpg,right,52,Female,0,0,1,0,0,0,0,0,val
-708,708_left.jpg,left,57,Male,0,1,0,0,0,0,0,1,val
-708,708_right.jpg,right,57,Male,0,1,0,0,0,0,0,1,val
-335,335_left.jpg,left,50,Female,0,0,0,0,0,0,0,1,val
-335,335_right.jpg,right,50,Female,0,0,0,0,0,0,0,1,val
-4207,4207_left.jpg,left,66,Female,0,1,0,0,0,1,0,0,val
-4207,4207_right.jpg,right,66,Female,0,1,0,0,0,1,0,0,val
-839,839_left.jpg,left,62,Male,0,1,0,0,0,0,0,1,val
-839,839_right.jpg,right,62,Male,0,1,0,0,0,0,0,1,val
-79,79_left.jpg,left,72,Female,0,1,0,0,0,0,0,1,val
-79,79_right.jpg,right,72,Female,0,1,0,0,0,0,0,1,val
-664,664_left.jpg,left,34,Male,0,1,0,0,0,0,0,1,val
-664,664_right.jpg,right,34,Male,0,1,0,0,0,0,0,1,val
-550,550_left.jpg,left,55,Male,0,1,0,0,0,0,0,0,val
-550,550_right.jpg,right,55,Male,0,1,0,0,0,0,0,0,val
-242,242_left.jpg,left,38,Female,0,0,0,0,0,0,0,1,val
-242,242_right.jpg,right,38,Female,0,0,0,0,0,0,0,1,val
-2004,2004_left.jpg,left,47,Male,0,0,0,0,0,1,0,0,val
-2004,2004_right.jpg,right,47,Male,0,0,0,0,0,1,0,0,val
-2538,2538_left.jpg,left,58,Male,1,0,0,0,0,0,0,0,val
-2538,2538_right.jpg,right,58,Male,1,0,0,0,0,0,0,0,val
-2432,2432_left.jpg,left,45,Female,1,0,0,0,0,0,0,0,val
-2432,2432_right.jpg,right,45,Female,1,0,0,0,0,0,0,0,val
-0,0_left.jpg,left,69,Female,0,0,0,1,0,0,0,0,val
-0,0_right.jpg,right,69,Female,0,0,0,1,0,0,0,0,val
-753,753_left.jpg,left,55,Female,0,1,0,0,0,0,0,1,val
-753,753_right.jpg,right,55,Female,0,1,0,0,0,0,0,1,val
-2335,2335_left.jpg,left,55,Female,1,0,0,0,0,0,0,0,val
-2335,2335_right.jpg,right,55,Female,1,0,0,0,0,0,0,0,val
-3071,3071_left.jpg,left,67,Male,1,0,0,0,0,0,0,0,val
-3071,3071_right.jpg,right,67,Male,1,0,0,0,0,0,0,0,val
-2596,2596_left.jpg,left,63,Female,1,0,0,0,0,0,0,0,val
-2596,2596_right.jpg,right,63,Female,1,0,0,0,0,0,0,0,val
-2724,2724_left.jpg,left,75,Male,1,0,0,0,0,0,0,0,val
-2724,2724_right.jpg,right,75,Male,1,0,0,0,0,0,0,0,val
-2910,2910_left.jpg,left,75,Male,1,0,0,0,0,0,0,0,val
-2910,2910_right.jpg,right,75,Male,1,0,0,0,0,0,0,0,val
-3116,3116_left.jpg,left,68,Female,1,0,0,0,0,0,0,0,val
-3116,3116_right.jpg,right,68,Female,1,0,0,0,0,0,0,0,val
-3199,3199_left.jpg,left,36,Male,1,0,0,0,0,0,0,0,val
-3199,3199_right.jpg,right,36,Male,1,0,0,0,0,0,0,0,val
-770,770_left.jpg,left,53,Male,0,0,0,0,0,0,0,1,val
-770,770_right.jpg,right,53,Male,0,0,0,0,0,0,0,1,val
-2537,2537_left.jpg,left,56,Male,1,0,0,0,0,0,0,0,val
-2537,2537_right.jpg,right,56,Male,1,0,0,0,0,0,0,0,val
-4248,4248_left.jpg,left,62,Female,0,1,0,0,0,0,0,0,val
-4248,4248_right.jpg,right,62,Female,0,1,0,0,0,0,0,0,val
-4689,4689_left.jpg,left,54,Male,0,1,0,0,0,0,0,0,val
-4689,4689_right.jpg,right,54,Male,0,1,0,0,0,0,0,0,val
-1090,1090_left.jpg,left,55,Male,0,0,0,0,0,0,0,1,val
-1090,1090_right.jpg,right,55,Male,0,0,0,0,0,0,0,1,val
-1623,1623_left.jpg,left,58,Female,0,0,0,0,0,0,1,0,val
-1623,1623_right.jpg,right,58,Female,0,0,0,0,0,0,1,0,val
-695,695_left.jpg,left,52,Female,1,0,0,0,0,0,0,0,val
-695,695_right.jpg,right,52,Female,1,0,0,0,0,0,0,0,val
-1471,1471_left.jpg,left,45,Male,0,0,1,0,0,0,0,1,val
-1471,1471_right.jpg,right,45,Male,0,0,1,0,0,0,0,1,val
-2176,2176_left.jpg,left,82,Female,0,0,0,1,0,0,0,0,val
-2176,2176_right.jpg,right,82,Female,0,0,0,1,0,0,0,0,val
-1487,1487_left.jpg,left,56,Female,0,0,1,0,0,0,0,0,val
-1487,1487_right.jpg,right,56,Female,0,0,1,0,0,0,0,0,val
-951,951_left.jpg,left,41,Male,1,0,0,0,0,0,0,0,val
-951,951_right.jpg,right,41,Male,1,0,0,0,0,0,0,0,val
-2605,2605_left.jpg,left,64,Male,1,0,0,0,0,0,0,0,val
-2605,2605_right.jpg,right,64,Male,1,0,0,0,0,0,0,0,val
-2096,2096_left.jpg,left,74,Male,0,1,0,1,0,0,0,0,val
-2096,2096_right.jpg,right,74,Male,0,1,0,1,0,0,0,0,val
-840,840_left.jpg,left,40,Male,0,0,0,0,0,0,0,1,val
-840,840_right.jpg,right,40,Male,0,0,0,0,0,0,0,1,val
-680,680_left.jpg,left,69,Female,0,0,0,0,0,0,0,1,val
-680,680_right.jpg,right,69,Female,0,0,0,0,0,0,0,1,val
-668,668_left.jpg,left,67,Male,0,1,0,0,0,0,0,1,val
-668,668_right.jpg,right,67,Male,0,1,0,0,0,0,0,1,val
-4352,4352_left.jpg,left,60,Female,0,1,0,0,0,0,0,0,val
-4352,4352_right.jpg,right,60,Female,0,1,0,0,0,0,0,0,val
-2337,2337_left.jpg,left,61,Female,1,0,0,0,0,0,0,0,val
-2337,2337_right.jpg,right,61,Female,1,0,0,0,0,0,0,0,val
-1325,1325_left.jpg,left,76,Female,0,0,1,0,0,0,0,0,val
-1325,1325_right.jpg,right,76,Female,0,0,1,0,0,0,0,0,val
-617,617_left.jpg,left,62,Male,0,0,0,0,0,0,0,1,val
-617,617_right.jpg,right,62,Male,0,0,0,0,0,0,0,1,val
-3194,3194_left.jpg,left,47,Male,1,0,0,0,0,0,0,0,val
-3194,3194_right.jpg,right,47,Male,1,0,0,0,0,0,0,0,val
-123,123_left.jpg,left,72,Female,0,1,0,0,0,0,0,1,val
-123,123_right.jpg,right,72,Female,0,1,0,0,0,0,0,1,val
-1609,1609_left.jpg,left,58,Female,0,0,0,0,0,0,1,1,val
-1609,1609_right.jpg,right,58,Female,0,0,0,0,0,0,1,1,val
-1874,1874_left.jpg,left,87,Male,0,0,0,0,1,0,0,0,val
-1874,1874_right.jpg,right,87,Male,0,0,0,0,1,0,0,0,val
-1393,1393_left.jpg,left,31,Female,0,0,1,0,0,0,0,0,val
-1393,1393_right.jpg,right,31,Female,0,0,1,0,0,0,0,0,val
-4041,4041_left.jpg,left,57,Female,0,1,0,0,0,0,0,0,val
-4041,4041_right.jpg,right,57,Female,0,1,0,0,0,0,0,0,val
-2389,2389_left.jpg,left,64,Male,1,0,0,0,0,0,0,0,val
-2389,2389_right.jpg,right,64,Male,1,0,0,0,0,0,0,0,val
-2213,2213_left.jpg,left,83,Female,0,0,0,1,0,0,0,0,val
-2213,2213_right.jpg,right,83,Female,0,0,0,1,0,0,0,0,val
-399,399_left.jpg,left,69,Female,0,1,0,0,0,0,0,1,val
-399,399_right.jpg,right,69,Female,0,1,0,0,0,0,0,1,val
-2219,2219_left.jpg,left,68,Female,0,0,0,1,0,0,0,0,val
-2219,2219_right.jpg,right,68,Female,0,0,0,1,0,0,0,0,val
-2774,2774_left.jpg,left,71,Female,1,0,0,0,0,0,0,0,val
-2774,2774_right.jpg,right,71,Female,1,0,0,0,0,0,0,0,val
-2731,2731_left.jpg,left,69,Female,1,0,0,0,0,0,0,0,val
-2731,2731_right.jpg,right,69,Female,1,0,0,0,0,0,0,0,val
-2475,2475_left.jpg,left,53,Male,1,0,0,0,0,0,0,0,val
-2475,2475_right.jpg,right,53,Male,1,0,0,0,0,0,0,0,val
-2514,2514_left.jpg,left,62,Male,1,0,0,0,0,0,0,0,val
-2514,2514_right.jpg,right,62,Male,1,0,0,0,0,0,0,0,val
-4478,4478_left.jpg,left,51,Male,0,1,0,0,0,1,0,0,val
-4478,4478_right.jpg,right,51,Male,0,1,0,0,0,1,0,0,val
-1022,1022_left.jpg,left,37,Male,0,1,0,0,0,0,0,0,val
-1022,1022_right.jpg,right,37,Male,0,1,0,0,0,0,0,0,val
-461,461_left.jpg,left,62,Female,0,0,0,0,0,0,0,1,val
-461,461_right.jpg,right,62,Female,0,0,0,0,0,0,0,1,val
-2857,2857_left.jpg,left,55,Female,1,0,0,0,0,0,0,0,val
-2857,2857_right.jpg,right,55,Female,1,0,0,0,0,0,0,0,val
-2973,2973_left.jpg,left,63,Female,1,0,0,0,0,0,0,0,val
-2973,2973_right.jpg,right,63,Female,1,0,0,0,0,0,0,0,val
-2232,2232_left.jpg,left,75,Male,0,0,0,1,0,0,0,0,val
-2232,2232_right.jpg,right,75,Male,0,0,0,1,0,0,0,0,val
-1555,1555_left.jpg,left,71,Male,0,0,0,0,0,0,1,0,val
-1555,1555_right.jpg,right,71,Male,0,0,0,0,0,0,1,0,val
-2194,2194_left.jpg,left,50,Male,0,0,0,1,0,0,0,0,val
-2194,2194_right.jpg,right,50,Male,0,0,0,1,0,0,0,0,val
-4286,4286_left.jpg,left,53,Male,0,1,0,0,0,0,0,0,val
-4286,4286_right.jpg,right,53,Male,0,1,0,0,0,0,0,0,val
-426,426_left.jpg,left,56,Male,0,0,0,0,0,0,0,1,val
-426,426_right.jpg,right,56,Male,0,0,0,0,0,0,0,1,val
-3259,3259_left.jpg,left,54,Female,1,0,0,0,0,0,0,0,val
-3259,3259_right.jpg,right,54,Female,1,0,0,0,0,0,0,0,val
-1603,1603_left.jpg,left,1,Female,0,0,0,0,0,0,1,0,val
-1603,1603_right.jpg,right,1,Female,0,0,0,0,0,0,1,0,val
-4164,4164_left.jpg,left,45,Male,0,1,0,0,0,0,0,0,val
-4164,4164_right.jpg,right,45,Male,0,1,0,0,0,0,0,0,val
-4209,4209_left.jpg,left,62,Female,0,1,0,0,0,0,0,0,val
-4209,4209_right.jpg,right,62,Female,0,1,0,0,0,0,0,0,val
-3274,3274_left.jpg,left,39,Female,1,0,0,0,0,0,0,0,val
-3274,3274_right.jpg,right,39,Female,1,0,0,0,0,0,0,0,val
-2619,2619_left.jpg,left,73,Female,1,0,0,0,0,0,0,0,val
-2619,2619_right.jpg,right,73,Female,1,0,0,0,0,0,0,0,val
-4253,4253_left.jpg,left,58,Male,0,1,0,0,0,0,0,0,val
-4253,4253_right.jpg,right,58,Male,0,1,0,0,0,0,0,0,val
-754,754_left.jpg,left,64,Male,0,1,0,0,0,1,0,0,val
-754,754_right.jpg,right,64,Male,0,1,0,0,0,1,0,0,val
-3370,3370_left.jpg,left,50,Female,1,0,0,0,0,0,0,0,val
-3370,3370_right.jpg,right,50,Female,1,0,0,0,0,0,0,0,val
-506,506_left.jpg,left,73,Male,0,1,0,0,0,0,0,1,val
-506,506_right.jpg,right,73,Male,0,1,0,0,0,0,0,1,val
-215,215_left.jpg,left,53,Male,0,0,0,0,0,0,0,1,val
-215,215_right.jpg,right,53,Male,0,0,0,0,0,0,0,1,val
-1817,1817_left.jpg,left,51,Female,0,0,0,0,1,0,0,0,val
-1817,1817_right.jpg,right,51,Female,0,0,0,0,1,0,0,0,val
-2147,2147_left.jpg,left,55,Female,0,0,0,1,0,0,0,1,val
-2147,2147_right.jpg,right,55,Female,0,0,0,1,0,0,0,1,val
-4487,4487_left.jpg,left,55,Female,0,1,0,0,0,0,0,0,val
-4487,4487_right.jpg,right,55,Female,0,1,0,0,0,0,0,0,val
-648,648_left.jpg,left,55,Female,0,1,0,0,0,0,0,1,val
-648,648_right.jpg,right,55,Female,0,1,0,0,0,0,0,1,val
-2586,2586_left.jpg,left,53,Female,1,0,0,0,0,0,0,0,val
-2586,2586_right.jpg,right,53,Female,1,0,0,0,0,0,0,0,val
-2720,2720_left.jpg,left,65,Female,1,0,0,0,0,0,0,0,val
-2720,2720_right.jpg,right,65,Female,1,0,0,0,0,0,0,0,val
-103,103_left.jpg,left,55,Female,0,0,0,1,0,0,0,0,val
-103,103_right.jpg,right,55,Female,0,0,0,1,0,0,0,0,val
-1830,1830_left.jpg,left,54,Female,0,0,0,0,1,0,0,0,val
-1830,1830_right.jpg,right,54,Female,0,0,0,0,1,0,0,0,val
-845,845_left.jpg,left,64,Female,0,0,0,0,0,0,0,1,val
-845,845_right.jpg,right,64,Female,0,0,0,0,0,0,0,1,val
-1485,1485_left.jpg,left,69,Female,0,0,1,0,0,0,0,0,val
-1485,1485_right.jpg,right,69,Female,0,0,1,0,0,0,0,0,val
-3002,3002_left.jpg,left,61,Female,1,0,0,0,0,0,0,0,val
-3002,3002_right.jpg,right,61,Female,1,0,0,0,0,0,0,0,val
-2706,2706_left.jpg,left,56,Male,1,0,0,0,0,0,0,0,val
-2706,2706_right.jpg,right,56,Male,1,0,0,0,0,0,0,0,val
-4636,4636_left.jpg,left,54,Male,0,1,0,0,0,0,0,0,val
-4636,4636_right.jpg,right,54,Male,0,1,0,0,0,0,0,0,val
-3211,3211_left.jpg,left,35,Female,1,0,0,0,0,0,0,0,val
-3211,3211_right.jpg,right,35,Female,1,0,0,0,0,0,0,0,val
-2701,2701_left.jpg,left,56,Female,1,0,0,0,0,0,0,0,val
-2701,2701_right.jpg,right,56,Female,1,0,0,0,0,0,0,0,val
-1523,1523_left.jpg,left,76,Female,0,0,0,0,0,0,1,0,val
-1523,1523_right.jpg,right,76,Female,0,0,0,0,0,0,1,0,val
-4153,4153_left.jpg,left,64,Female,0,1,0,0,0,0,0,0,val
-4153,4153_right.jpg,right,64,Female,0,1,0,0,0,0,0,0,val
-2404,2404_left.jpg,left,36,Male,1,0,0,0,0,0,0,0,val
-2404,2404_right.jpg,right,36,Male,1,0,0,0,0,0,0,0,val
-3311,3311_left.jpg,left,49,Male,1,0,0,0,0,0,0,0,val
-3311,3311_right.jpg,right,49,Male,1,0,0,0,0,0,0,0,val
-3000,3000_left.jpg,left,59,Female,1,0,0,0,0,0,0,0,val
-3000,3000_right.jpg,right,59,Female,1,0,0,0,0,0,0,0,val
-4444,4444_left.jpg,left,61,Male,0,1,0,0,0,0,0,0,val
-4444,4444_right.jpg,right,61,Male,0,1,0,0,0,0,0,0,val
-2124,2124_left.jpg,left,61,Female,0,0,0,1,0,0,0,1,val
-2124,2124_right.jpg,right,61,Female,0,0,0,1,0,0,0,1,val
-677,677_left.jpg,left,49,Male,0,1,0,0,0,0,0,1,val
-677,677_right.jpg,right,49,Male,0,1,0,0,0,0,0,1,val
-909,909_left.jpg,left,48,Male,0,0,0,0,0,0,0,1,val
-909,909_right.jpg,right,48,Male,0,0,0,0,0,0,0,1,val
-199,199_left.jpg,left,50,Female,0,1,0,0,0,0,0,1,val
-199,199_right.jpg,right,50,Female,0,1,0,0,0,0,0,1,val
-64,64_left.jpg,left,80,Male,0,1,0,0,0,0,0,1,val
-64,64_right.jpg,right,80,Male,0,1,0,0,0,0,0,1,val
-498,498_left.jpg,left,43,Male,0,1,0,0,0,0,0,1,val
-498,498_right.jpg,right,43,Male,0,1,0,0,0,0,0,1,val
-1239,1239_left.jpg,left,62,Male,0,0,1,0,0,0,0,0,val
-1239,1239_right.jpg,right,62,Male,0,0,1,0,0,0,0,0,val
-3063,3063_left.jpg,left,53,Male,1,0,0,0,0,0,0,0,val
-3063,3063_right.jpg,right,53,Male,1,0,0,0,0,0,0,0,val
-2746,2746_left.jpg,left,62,Male,1,0,0,0,0,0,0,0,val
-2746,2746_right.jpg,right,62,Male,1,0,0,0,0,0,0,0,val
-2476,2476_left.jpg,left,70,Female,1,0,0,0,0,0,0,0,val
-2476,2476_right.jpg,right,70,Female,1,0,0,0,0,0,0,0,val
-2207,2207_left.jpg,left,65,Male,0,0,0,1,0,0,0,0,val
-2207,2207_right.jpg,right,65,Male,0,0,0,1,0,0,0,0,val
-439,439_left.jpg,left,79,Male,0,0,0,0,0,0,0,1,val
-439,439_right.jpg,right,79,Male,0,0,0,0,0,0,0,1,val
-855,855_left.jpg,left,55,Female,0,0,0,0,1,0,0,0,val
-855,855_right.jpg,right,55,Female,0,0,0,0,1,0,0,0,val
-311,311_left.jpg,left,65,Male,0,1,0,0,1,0,0,0,val
-311,311_right.jpg,right,65,Male,0,1,0,0,1,0,0,0,val
-4564,4564_left.jpg,left,50,Male,0,1,0,0,0,0,0,0,val
-4564,4564_right.jpg,right,50,Male,0,1,0,0,0,0,0,0,val
-3003,3003_left.jpg,left,59,Male,1,0,0,0,0,0,0,0,val
-3003,3003_right.jpg,right,59,Male,1,0,0,0,0,0,0,0,val
-4160,4160_left.jpg,left,51,Male,0,1,0,0,0,0,0,0,val
-4160,4160_right.jpg,right,51,Male,0,1,0,0,0,0,0,0,val
-365,365_left.jpg,left,60,Female,0,0,1,0,0,1,0,0,val
-365,365_right.jpg,right,60,Female,0,0,1,0,0,1,0,0,val
-2873,2873_left.jpg,left,35,Male,1,0,0,0,0,0,0,0,val
-2873,2873_right.jpg,right,35,Male,1,0,0,0,0,0,0,0,val
-46,46_left.jpg,left,66,Male,0,1,0,0,0,0,1,0,val
-46,46_right.jpg,right,66,Male,0,1,0,0,0,0,1,0,val
-1154,1154_left.jpg,left,43,Female,0,0,0,0,1,0,0,0,val
-1154,1154_right.jpg,right,43,Female,0,0,0,0,1,0,0,0,val
-4013,4013_left.jpg,left,46,Male,0,1,0,0,0,0,0,0,val
-4013,4013_right.jpg,right,46,Male,0,1,0,0,0,0,0,0,val
-4107,4107_left.jpg,left,48,Male,0,1,0,0,0,0,0,0,val
-4107,4107_right.jpg,right,48,Male,0,1,0,0,0,0,0,0,val
-2137,2137_left.jpg,left,44,Female,0,0,0,1,0,0,0,0,val
-2137,2137_right.jpg,right,44,Female,0,0,0,1,0,0,0,0,val
-4299,4299_left.jpg,left,52,Female,0,1,0,0,0,0,0,0,val
-4299,4299_right.jpg,right,52,Female,0,1,0,0,0,0,0,0,val
-733,733_left.jpg,left,60,Female,0,1,0,0,0,0,0,1,val
-733,733_right.jpg,right,60,Female,0,1,0,0,0,0,0,1,val
-2063,2063_left.jpg,left,77,Male,0,1,1,0,0,0,0,1,val
-2063,2063_right.jpg,right,77,Male,0,1,1,0,0,0,0,1,val
-4330,4330_left.jpg,left,57,Female,0,1,0,0,1,0,0,0,val
-4330,4330_right.jpg,right,57,Female,0,1,0,0,1,0,0,0,val
-3227,3227_left.jpg,left,52,Male,1,0,0,0,0,0,0,0,val
-3227,3227_right.jpg,right,52,Male,1,0,0,0,0,0,0,0,val
-1540,1540_left.jpg,left,56,Female,0,0,0,0,0,0,1,0,val
-1540,1540_right.jpg,right,56,Female,0,0,0,0,0,0,1,0,val
-1801,1801_left.jpg,left,61,Female,0,0,0,0,1,0,0,1,val
-1801,1801_right.jpg,right,61,Female,0,0,0,0,1,0,0,1,val
-247,247_left.jpg,left,49,Male,0,0,1,0,1,0,0,0,val
-247,247_right.jpg,right,49,Male,0,0,1,0,1,0,0,0,val
-939,939_left.jpg,left,41,Female,1,0,0,0,0,0,0,0,val
-939,939_right.jpg,right,41,Female,1,0,0,0,0,0,0,0,val
-4086,4086_left.jpg,left,64,Male,0,1,0,0,0,0,0,0,val
-4086,4086_right.jpg,right,64,Male,0,1,0,0,0,0,0,0,val
-4251,4251_left.jpg,left,49,Male,0,1,0,0,0,0,0,0,val
-4251,4251_right.jpg,right,49,Male,0,1,0,0,0,0,0,0,val
-2688,2688_left.jpg,left,47,Male,1,0,0,0,0,0,0,0,val
-2688,2688_right.jpg,right,47,Male,1,0,0,0,0,0,0,0,val
-1410,1410_left.jpg,left,69,Female,0,1,1,0,0,0,0,1,val
-1410,1410_right.jpg,right,69,Female,0,1,1,0,0,0,0,1,val
-4438,4438_left.jpg,left,56,Male,0,1,0,0,0,0,0,0,val
-4438,4438_right.jpg,right,56,Male,0,1,0,0,0,0,0,0,val
-2841,2841_left.jpg,left,78,Male,1,0,0,0,0,0,0,0,val
-2841,2841_right.jpg,right,78,Male,1,0,0,0,0,0,0,0,val
-2410,2410_left.jpg,left,61,Female,1,0,0,0,0,0,0,0,val
-2410,2410_right.jpg,right,61,Female,1,0,0,0,0,0,0,0,val
-584,584_left.jpg,left,56,Male,0,0,0,0,0,0,0,1,val
-584,584_right.jpg,right,56,Male,0,0,0,0,0,0,0,1,val
-3327,3327_left.jpg,left,68,Male,1,0,0,0,0,0,0,0,val
-3327,3327_right.jpg,right,68,Male,1,0,0,0,0,0,0,0,val
-1066,1066_left.jpg,left,62,Male,0,0,0,0,0,0,0,1,val
-1066,1066_right.jpg,right,62,Male,0,0,0,0,0,0,0,1,val
-1226,1226_left.jpg,left,74,Female,0,0,1,0,0,0,0,0,val
-1226,1226_right.jpg,right,74,Female,0,0,1,0,0,0,0,0,val
-561,561_left.jpg,left,59,Female,0,0,0,0,0,1,0,0,val
-561,561_right.jpg,right,59,Female,0,0,0,0,0,1,0,0,val
-1614,1614_left.jpg,left,56,Female,0,0,0,0,0,0,1,1,val
-1614,1614_right.jpg,right,56,Female,0,0,0,0,0,0,1,1,val
-4466,4466_left.jpg,left,59,Male,0,1,0,0,0,0,0,0,val
-4466,4466_right.jpg,right,59,Male,0,1,0,0,0,0,0,0,val
-1578,1578_left.jpg,left,34,Female,0,0,0,0,0,0,1,0,val
-1578,1578_right.jpg,right,34,Female,0,0,0,0,0,0,1,0,val
-1666,1666_left.jpg,left,47,Male,0,0,0,0,0,0,1,0,val
-1666,1666_right.jpg,right,47,Male,0,0,0,0,0,0,1,0,val
-532,532_left.jpg,left,64,Female,0,0,0,0,1,0,0,0,val
-532,532_right.jpg,right,64,Female,0,0,0,0,1,0,0,0,val
-4632,4632_left.jpg,left,46,Male,0,1,0,0,0,0,0,0,val
-4632,4632_right.jpg,right,46,Male,0,1,0,0,0,0,0,0,val
-2471,2471_left.jpg,left,56,Female,1,0,0,0,0,0,0,0,val
-2471,2471_right.jpg,right,56,Female,1,0,0,0,0,0,0,0,val
-2941,2941_left.jpg,left,55,Male,1,0,0,0,0,0,0,0,val
-2941,2941_right.jpg,right,55,Male,1,0,0,0,0,0,0,0,val
-4406,4406_left.jpg,left,63,Male,0,1,0,0,0,0,0,0,val
-4406,4406_right.jpg,right,63,Male,0,1,0,0,0,0,0,0,val
-1474,1474_left.jpg,left,79,Female,0,1,1,0,0,0,0,1,val
-1474,1474_right.jpg,right,79,Female,0,1,1,0,0,0,0,1,val
-1560,1560_left.jpg,left,77,Female,0,0,0,0,0,0,1,1,val
-1560,1560_right.jpg,right,77,Female,0,0,0,0,0,0,1,1,val
-1145,1145_left.jpg,left,40,Female,0,0,0,0,0,0,0,1,val
-1145,1145_right.jpg,right,40,Female,0,0,0,0,0,0,0,1,val
-557,557_left.jpg,left,45,Male,0,1,0,0,0,0,0,1,val
-557,557_right.jpg,right,45,Male,0,1,0,0,0,0,0,1,val
-2868,2868_left.jpg,left,53,Female,1,0,0,0,0,0,0,0,val
-2868,2868_right.jpg,right,53,Female,1,0,0,0,0,0,0,0,val
-1602,1602_left.jpg,left,38,Female,0,0,0,0,0,0,1,0,val
-1602,1602_right.jpg,right,38,Female,0,0,0,0,0,0,1,0,val
-894,894_left.jpg,left,54,Male,0,0,0,0,0,0,0,1,val
-894,894_right.jpg,right,54,Male,0,0,0,0,0,0,0,1,val
-582,582_left.jpg,left,48,Male,0,1,0,0,0,0,0,0,val
-582,582_right.jpg,right,48,Male,0,1,0,0,0,0,0,0,val
-1327,1327_left.jpg,left,74,Female,0,0,1,0,0,0,0,1,val
-1327,1327_right.jpg,right,74,Female,0,0,1,0,0,0,0,1,val
-4690,4690_left.jpg,left,57,Male,0,1,0,0,0,0,0,0,val
-4690,4690_right.jpg,right,57,Male,0,1,0,0,0,0,0,0,val
-4101,4101_left.jpg,left,51,Male,0,1,0,0,0,0,0,0,val
-4101,4101_right.jpg,right,51,Male,0,1,0,0,0,0,0,0,val
-507,507_left.jpg,left,57,Female,0,1,0,0,0,0,0,1,val
-507,507_right.jpg,right,57,Female,0,1,0,0,0,0,0,1,val
-4216,4216_left.jpg,left,49,Female,0,1,0,0,0,0,0,0,val
-4216,4216_right.jpg,right,49,Female,0,1,0,0,0,0,0,0,val
-872,872_left.jpg,left,64,Female,0,0,0,0,0,0,0,1,val
-872,872_right.jpg,right,64,Female,0,0,0,0,0,0,0,1,val
-725,725_left.jpg,left,37,Female,0,0,0,0,0,0,0,1,val
-725,725_right.jpg,right,37,Female,0,0,0,0,0,0,0,1,val
-1890,1890_left.jpg,left,55,Female,0,0,0,0,1,0,0,0,val
-1890,1890_right.jpg,right,55,Female,0,0,0,0,1,0,0,0,val
-1846,1846_left.jpg,left,73,Female,0,0,0,0,1,0,0,0,val
-1846,1846_right.jpg,right,73,Female,0,0,0,0,1,0,0,0,val
-467,467_left.jpg,left,70,Female,0,1,0,0,0,0,0,1,val
-467,467_right.jpg,right,70,Female,0,1,0,0,0,0,0,1,val
-2454,2454_left.jpg,left,65,Female,1,0,0,0,0,0,0,0,val
-2454,2454_right.jpg,right,65,Female,1,0,0,0,0,0,0,0,val
-3023,3023_left.jpg,left,64,Female,1,0,0,0,0,0,0,0,val
-3023,3023_right.jpg,right,64,Female,1,0,0,0,0,0,0,0,val
-3300,3300_left.jpg,left,60,Female,1,0,0,0,0,0,0,0,val
-3300,3300_right.jpg,right,60,Female,1,0,0,0,0,0,0,0,val
-1286,1286_left.jpg,left,62,Male,0,1,1,0,0,0,0,0,val
-1286,1286_right.jpg,right,62,Male,0,1,1,0,0,0,0,0,val
-2248,2248_left.jpg,left,74,Female,0,0,0,1,0,0,0,0,val
-2248,2248_right.jpg,right,74,Female,0,0,0,1,0,0,0,0,val
-799,799_left.jpg,left,54,Male,0,1,0,0,0,0,0,1,val
-799,799_right.jpg,right,54,Male,0,1,0,0,0,0,0,1,val
-1365,1365_left.jpg,left,67,Female,0,0,1,0,0,0,0,0,val
-1365,1365_right.jpg,right,67,Female,0,0,1,0,0,0,0,0,val
-3080,3080_left.jpg,left,76,Male,1,0,0,0,0,0,0,0,val
-3080,3080_right.jpg,right,76,Male,1,0,0,0,0,0,0,0,val
-1507,1507_left.jpg,left,62,Male,0,0,1,0,0,0,0,0,val
-1507,1507_right.jpg,right,62,Male,0,0,1,0,0,0,0,0,val
-2782,2782_left.jpg,left,64,Female,1,0,0,0,0,0,0,0,val
-2782,2782_right.jpg,right,64,Female,1,0,0,0,0,0,0,0,val
-2333,2333_left.jpg,left,30,Female,1,0,0,0,0,0,0,0,val
-2333,2333_right.jpg,right,30,Female,1,0,0,0,0,0,0,0,val
-4410,4410_left.jpg,left,45,Male,0,1,0,0,0,0,0,0,val
-4410,4410_right.jpg,right,45,Male,0,1,0,0,0,0,0,0,val
-2996,2996_left.jpg,left,32,Female,1,0,0,0,0,0,0,0,val
-2996,2996_right.jpg,right,32,Female,1,0,0,0,0,0,0,0,val
-559,559_left.jpg,left,48,Male,0,0,0,0,0,0,0,1,val
-559,559_right.jpg,right,48,Male,0,0,0,0,0,0,0,1,val
-866,866_left.jpg,left,51,Male,0,0,0,0,0,0,0,1,val
-866,866_right.jpg,right,51,Male,0,0,0,0,0,0,0,1,val
-3065,3065_left.jpg,left,60,Male,1,0,0,0,0,0,0,0,val
-3065,3065_right.jpg,right,60,Male,1,0,0,0,0,0,0,0,val
-934,934_left.jpg,left,72,Female,0,1,0,0,1,0,0,0,val
-934,934_right.jpg,right,72,Female,0,1,0,0,1,0,0,0,val
-4212,4212_left.jpg,left,56,Female,0,1,0,0,0,0,0,0,val
-4212,4212_right.jpg,right,56,Female,0,1,0,0,0,0,0,0,val
-4231,4231_left.jpg,left,59,Female,0,1,0,0,0,0,0,0,val
-4231,4231_right.jpg,right,59,Female,0,1,0,0,0,0,0,0,val
-2489,2489_left.jpg,left,50,Male,1,0,0,0,0,0,0,0,val
-2489,2489_right.jpg,right,50,Male,1,0,0,0,0,0,0,0,val
-4296,4296_left.jpg,left,61,Female,0,1,0,0,0,0,0,0,val
-4296,4296_right.jpg,right,61,Female,0,1,0,0,0,0,0,0,val
-1032,1032_left.jpg,left,67,Female,0,0,0,0,0,0,0,1,val
-1032,1032_right.jpg,right,67,Female,0,0,0,0,0,0,0,1,val
-3350,3350_left.jpg,left,30,Male,1,0,0,0,0,0,0,0,val
-3350,3350_right.jpg,right,30,Male,1,0,0,0,0,0,0,0,val
-1985,1985_left.jpg,left,53,Female,0,1,1,0,0,0,0,1,val
-1985,1985_right.jpg,right,53,Female,0,1,1,0,0,0,0,1,val
-4211,4211_left.jpg,left,45,Female,0,1,0,0,0,0,0,0,val
-4211,4211_right.jpg,right,45,Female,0,1,0,0,0,0,0,0,val
-987,987_left.jpg,left,64,Female,0,0,0,0,0,0,0,1,val
-987,987_right.jpg,right,64,Female,0,0,0,0,0,0,0,1,val
-4323,4323_left.jpg,left,69,Male,0,1,0,0,0,0,0,0,val
-4323,4323_right.jpg,right,69,Male,0,1,0,0,0,0,0,0,val
-3092,3092_left.jpg,left,44,Female,1,0,0,0,0,0,0,0,val
-3092,3092_right.jpg,right,44,Female,1,0,0,0,0,0,0,0,val
-250,250_left.jpg,left,60,Male,0,1,0,0,0,0,0,1,val
-250,250_right.jpg,right,60,Male,0,1,0,0,0,0,0,1,val
-3283,3283_left.jpg,left,63,Female,1,0,0,0,0,0,0,0,val
-3283,3283_right.jpg,right,63,Female,1,0,0,0,0,0,0,0,val
-930,930_left.jpg,left,75,Female,0,0,0,0,0,0,0,1,val
-930,930_right.jpg,right,75,Female,0,0,0,0,0,0,0,1,val
-1526,1526_left.jpg,left,74,Female,0,0,0,0,0,0,1,0,val
-1526,1526_right.jpg,right,74,Female,0,0,0,0,0,0,1,0,val
-578,578_left.jpg,left,42,Male,0,1,0,0,0,0,0,0,val
-578,578_right.jpg,right,42,Male,0,1,0,0,0,0,0,0,val
-572,572_left.jpg,left,74,Female,0,0,0,0,1,0,0,0,val
-572,572_right.jpg,right,74,Female,0,0,0,0,1,0,0,0,val
-3219,3219_left.jpg,left,69,Male,1,0,0,0,0,0,0,0,val
-3219,3219_right.jpg,right,69,Male,1,0,0,0,0,0,0,0,val
-1018,1018_left.jpg,left,69,Male,0,0,0,0,0,0,0,1,val
-1018,1018_right.jpg,right,69,Male,0,0,0,0,0,0,0,1,val
-420,420_left.jpg,left,63,Female,0,1,0,0,0,0,0,0,val
-420,420_right.jpg,right,63,Female,0,1,0,0,0,0,0,0,val
-4353,4353_left.jpg,left,47,Male,0,1,0,0,0,0,0,0,val
-4353,4353_right.jpg,right,47,Male,0,1,0,0,0,0,0,0,val
-1483,1483_left.jpg,left,69,Female,0,0,0,1,0,0,0,0,val
-1483,1483_right.jpg,right,69,Female,0,0,0,1,0,0,0,0,val
-983,983_left.jpg,left,63,Male,0,0,0,0,0,1,0,0,val
-983,983_right.jpg,right,63,Male,0,0,0,0,0,1,0,0,val
-747,747_left.jpg,left,49,Male,0,0,0,0,0,0,0,1,val
-747,747_right.jpg,right,49,Male,0,0,0,0,0,0,0,1,val
-3176,3176_left.jpg,left,64,Female,1,0,0,0,0,0,0,0,val
-3176,3176_right.jpg,right,64,Female,1,0,0,0,0,0,0,0,val
-397,397_left.jpg,left,44,Male,0,1,0,0,0,0,0,1,val
-397,397_right.jpg,right,44,Male,0,1,0,0,0,0,0,1,val
-4175,4175_left.jpg,left,38,Male,0,1,0,0,0,0,0,0,val
-4175,4175_right.jpg,right,38,Male,0,1,0,0,0,0,0,0,val
-373,373_left.jpg,left,60,Female,0,0,0,0,0,0,0,1,val
-373,373_right.jpg,right,60,Female,0,0,0,0,0,0,0,1,val
-4210,4210_left.jpg,left,62,Female,0,1,0,0,0,0,0,0,val
-4210,4210_right.jpg,right,62,Female,0,1,0,0,0,0,0,0,val
-4546,4546_left.jpg,left,71,Female,0,1,0,0,0,0,0,0,val
-4546,4546_right.jpg,right,71,Female,0,1,0,0,0,0,0,0,val
-440,440_left.jpg,left,51,Female,0,0,0,0,0,0,0,1,val
-440,440_right.jpg,right,51,Female,0,0,0,0,0,0,0,1,val
-4310,4310_left.jpg,left,56,Male,0,1,0,0,0,0,0,0,val
-4310,4310_right.jpg,right,56,Male,0,1,0,0,0,0,0,0,val
-4311,4311_left.jpg,left,67,Female,0,1,0,0,0,0,0,0,val
-4311,4311_right.jpg,right,67,Female,0,1,0,0,0,0,0,0,val
-2632,2632_left.jpg,left,63,Male,1,0,0,0,0,0,0,0,val
-2632,2632_right.jpg,right,63,Male,1,0,0,0,0,0,0,0,val
-1819,1819_left.jpg,left,80,Male,0,0,0,0,1,0,0,0,val
-1819,1819_right.jpg,right,80,Male,0,0,0,0,1,0,0,0,val
-3431,3431_left.jpg,left,51,Female,1,0,0,0,0,0,0,0,val
-3431,3431_right.jpg,right,51,Female,1,0,0,0,0,0,0,0,val
-485,485_left.jpg,left,80,Male,0,1,0,0,0,0,0,1,val
-485,485_right.jpg,right,80,Male,0,1,0,0,0,0,0,1,val
-486,486_left.jpg,left,56,Male,0,1,0,0,0,0,0,0,val
-486,486_right.jpg,right,56,Male,0,1,0,0,0,0,0,0,val
-3391,3391_left.jpg,left,46,Male,1,0,0,0,0,0,0,0,val
-3391,3391_right.jpg,right,46,Male,1,0,0,0,0,0,0,0,val
-688,688_left.jpg,left,60,Female,0,1,0,0,0,0,0,1,val
-688,688_right.jpg,right,60,Female,0,1,0,0,0,0,0,1,val
-3048,3048_left.jpg,left,61,Male,1,0,0,0,0,0,0,0,val
-3048,3048_right.jpg,right,61,Male,1,0,0,0,0,0,0,0,val
-382,382_left.jpg,left,62,Female,0,0,0,0,0,0,1,0,val
-382,382_right.jpg,right,62,Female,0,0,0,0,0,0,1,0,val
-2683,2683_left.jpg,left,57,Male,1,0,0,0,0,0,0,0,val
-2683,2683_right.jpg,right,57,Male,1,0,0,0,0,0,0,0,val
-1248,1248_left.jpg,left,74,Female,0,0,1,0,0,0,0,0,val
-1248,1248_right.jpg,right,74,Female,0,0,1,0,0,0,0,0,val
-2883,2883_left.jpg,left,72,Male,1,0,0,0,0,0,0,0,val
-2883,2883_right.jpg,right,72,Male,1,0,0,0,0,0,0,0,val
-1177,1177_left.jpg,left,63,Female,0,0,0,0,0,0,0,1,val
-1177,1177_right.jpg,right,63,Female,0,0,0,0,0,0,0,1,val
-2204,2204_left.jpg,left,64,Female,0,0,0,1,0,0,0,1,val
-2204,2204_right.jpg,right,64,Female,0,0,0,1,0,0,0,1,val
-121,121_left.jpg,left,47,Female,0,1,0,0,0,0,0,1,val
-121,121_right.jpg,right,47,Female,0,1,0,0,0,0,0,1,val
-4571,4571_left.jpg,left,51,Male,1,0,0,0,0,0,0,0,val
-4571,4571_right.jpg,right,51,Male,1,0,0,0,0,0,0,0,val
-2753,2753_left.jpg,left,70,Male,1,0,0,0,0,0,0,0,val
-2753,2753_right.jpg,right,70,Male,1,0,0,0,0,0,0,0,val
-4477,4477_left.jpg,left,53,Male,0,1,0,0,0,0,0,0,val
-4477,4477_right.jpg,right,53,Male,0,1,0,0,0,0,0,0,val
-120,120_left.jpg,left,43,Male,0,1,0,0,0,1,0,0,val
-120,120_right.jpg,right,43,Male,0,1,0,0,0,1,0,0,val
-864,864_left.jpg,left,71,Female,0,1,0,0,0,0,0,0,val
-864,864_right.jpg,right,71,Female,0,1,0,0,0,0,0,0,val
-665,665_left.jpg,left,54,Male,0,0,0,0,0,0,0,1,val
-665,665_right.jpg,right,54,Male,0,0,0,0,0,0,0,1,val
-832,832_left.jpg,left,61,Male,1,0,0,0,0,0,0,0,val
-832,832_right.jpg,right,61,Male,1,0,0,0,0,0,0,0,val
-3299,3299_left.jpg,left,57,Male,1,0,0,0,0,0,0,0,val
-3299,3299_right.jpg,right,57,Male,1,0,0,0,0,0,0,0,val
-786,786_left.jpg,left,52,Female,0,1,0,0,0,0,0,0,val
-786,786_right.jpg,right,52,Female,0,1,0,0,0,0,0,0,val
-2548,2548_left.jpg,left,49,Male,1,0,0,0,0,0,0,0,val
-2548,2548_right.jpg,right,49,Male,1,0,0,0,0,0,0,0,val
-2764,2764_left.jpg,left,48,Female,1,0,0,0,0,0,0,0,val
-2764,2764_right.jpg,right,48,Female,1,0,0,0,0,0,0,0,val
-4605,4605_left.jpg,left,36,Female,0,1,0,0,0,0,0,0,val
-4605,4605_right.jpg,right,36,Female,0,1,0,0,0,0,0,0,val
-3058,3058_left.jpg,left,66,Male,1,0,0,0,0,0,0,0,val
-3058,3058_right.jpg,right,66,Male,1,0,0,0,0,0,0,0,val
-2506,2506_left.jpg,left,66,Female,1,0,0,0,0,0,0,0,val
-2506,2506_right.jpg,right,66,Female,1,0,0,0,0,0,0,0,val
-432,432_left.jpg,left,42,Male,0,0,0,0,0,0,0,1,val
-432,432_right.jpg,right,42,Male,0,0,0,0,0,0,0,1,val
-4530,4530_left.jpg,left,43,Male,0,1,0,0,0,0,0,0,val
-4530,4530_right.jpg,right,43,Male,0,1,0,0,0,0,0,0,val
-232,232_left.jpg,left,47,Female,0,0,0,0,0,0,0,1,val
-232,232_right.jpg,right,47,Female,0,0,0,0,0,0,0,1,val
-4184,4184_left.jpg,left,57,Male,0,1,0,0,0,0,0,0,val
-4184,4184_right.jpg,right,57,Male,0,1,0,0,0,0,0,0,val
-1975,1975_left.jpg,left,55,Male,0,0,1,0,0,0,0,0,val
-1975,1975_right.jpg,right,55,Male,0,0,1,0,0,0,0,0,val
-2696,2696_left.jpg,left,50,Male,1,0,0,0,0,0,0,0,val
-2696,2696_right.jpg,right,50,Male,1,0,0,0,0,0,0,0,val
-2814,2814_left.jpg,left,62,Male,1,0,0,0,0,0,0,0,val
-2814,2814_right.jpg,right,62,Male,1,0,0,0,0,0,0,0,val
-2646,2646_left.jpg,left,50,Female,1,0,0,0,0,0,0,0,val
-2646,2646_right.jpg,right,50,Female,1,0,0,0,0,0,0,0,val
-3432,3432_left.jpg,left,76,Female,1,0,0,0,0,0,0,0,val
-3432,3432_right.jpg,right,76,Female,1,0,0,0,0,0,0,0,val
-287,287_left.jpg,left,60,Female,0,0,0,0,0,0,0,1,val
-287,287_right.jpg,right,60,Female,0,0,0,0,0,0,0,1,val
-98,98_left.jpg,left,69,Male,0,0,0,0,0,0,0,1,val
-98,98_right.jpg,right,69,Male,0,0,0,0,0,0,0,1,val
-4247,4247_left.jpg,left,56,Female,0,1,0,0,0,0,0,0,val
-4247,4247_right.jpg,right,56,Female,0,1,0,0,0,0,0,0,val
-587,587_left.jpg,left,53,Male,0,0,0,0,0,0,0,1,val
-587,587_right.jpg,right,53,Male,0,0,0,0,0,0,0,1,val
-185,185_left.jpg,left,63,Female,0,0,0,0,0,0,0,1,val
-185,185_right.jpg,right,63,Female,0,0,0,0,0,0,0,1,val
-3302,3302_left.jpg,left,56,Male,1,0,0,0,0,0,0,0,val
-3302,3302_right.jpg,right,56,Male,1,0,0,0,0,0,0,0,val
-156,156_left.jpg,left,82,Female,0,0,0,0,0,0,0,1,val
-156,156_right.jpg,right,82,Female,0,0,0,0,0,0,0,1,val
-724,724_left.jpg,left,60,Male,0,0,0,0,0,0,0,1,val
-724,724_right.jpg,right,60,Male,0,0,0,0,0,0,0,1,val
-1857,1857_left.jpg,left,66,Male,0,0,0,0,1,0,0,0,val
-1857,1857_right.jpg,right,66,Male,0,0,0,0,1,0,0,0,val
-647,647_left.jpg,left,64,Male,0,1,0,0,0,0,0,1,val
-647,647_right.jpg,right,64,Male,0,1,0,0,0,0,0,1,val
-2228,2228_left.jpg,left,64,Female,0,1,0,1,0,0,0,0,val
-2228,2228_right.jpg,right,64,Female,0,1,0,1,0,0,0,0,val
-3134,3134_left.jpg,left,33,Male,1,0,0,0,0,0,0,0,val
-3134,3134_right.jpg,right,33,Male,1,0,0,0,0,0,0,0,val
-3014,3014_left.jpg,left,55,Female,1,0,0,0,0,0,0,0,val
-3014,3014_right.jpg,right,55,Female,1,0,0,0,0,0,0,0,val
-3437,3437_left.jpg,left,42,Female,1,0,0,0,0,0,0,0,val
-3437,3437_right.jpg,right,42,Female,1,0,0,0,0,0,0,0,val
-2892,2892_left.jpg,left,72,Male,1,0,0,0,0,0,0,0,val
-2892,2892_right.jpg,right,72,Male,1,0,0,0,0,0,0,0,val
-723,723_left.jpg,left,53,Female,0,0,0,0,0,1,0,0,val
-723,723_right.jpg,right,53,Female,0,0,0,0,0,1,0,0,val
-871,871_left.jpg,left,70,Female,0,1,0,0,0,0,0,1,val
-871,871_right.jpg,right,70,Female,0,1,0,0,0,0,0,1,val
-3992,3992_left.jpg,left,63,Male,0,1,0,0,0,0,0,0,val
-3992,3992_right.jpg,right,63,Male,0,1,0,0,0,0,0,0,val
-135,135_left.jpg,left,41,Male,0,0,0,0,0,0,0,1,val
-135,135_right.jpg,right,41,Male,0,0,0,0,0,0,0,1,val
-4100,4100_left.jpg,left,60,Female,0,1,0,0,0,0,0,0,val
-4100,4100_right.jpg,right,60,Female,0,1,0,0,0,0,0,0,val
-4120,4120_left.jpg,left,61,Male,0,1,0,0,0,1,0,0,val
-4120,4120_right.jpg,right,61,Male,0,1,0,0,0,1,0,0,val
-3252,3252_left.jpg,left,70,Female,1,0,0,0,0,0,0,0,val
-3252,3252_right.jpg,right,70,Female,1,0,0,0,0,0,0,0,val
-2503,2503_left.jpg,left,64,Female,1,0,0,0,0,0,0,0,val
-2503,2503_right.jpg,right,64,Female,1,0,0,0,0,0,0,0,val
-4580,4580_left.jpg,left,68,Male,0,1,0,0,0,0,0,0,val
-4580,4580_right.jpg,right,68,Male,0,1,0,0,0,0,0,0,val
-2970,2970_left.jpg,left,70,Female,1,0,0,0,0,0,0,0,val
-2970,2970_right.jpg,right,70,Female,1,0,0,0,0,0,0,0,val
-1618,1618_left.jpg,left,67,Female,0,0,0,0,0,0,1,0,val
-1618,1618_right.jpg,right,67,Female,0,0,0,0,0,0,1,0,val
-4673,4673_left.jpg,left,85,Male,0,1,0,0,0,0,0,0,val
-4673,4673_right.jpg,right,85,Male,0,1,0,0,0,0,0,0,val
-117,117_left.jpg,left,65,Female,0,0,0,0,0,0,0,1,val
-117,117_right.jpg,right,65,Female,0,0,0,0,0,0,0,1,val
-228,228_left.jpg,left,54,Male,0,0,0,0,0,0,0,1,val
-228,228_right.jpg,right,54,Male,0,0,0,0,0,0,0,1,val
-137,137_left.jpg,left,44,Male,0,1,0,0,0,0,0,1,val
-137,137_right.jpg,right,44,Male,0,1,0,0,0,0,0,1,val
-1424,1424_left.jpg,left,74,Male,0,0,1,0,0,0,0,0,val
-1424,1424_right.jpg,right,74,Male,0,0,1,0,0,0,0,0,val
-3034,3034_left.jpg,left,48,Male,1,0,0,0,0,0,0,0,val
-3034,3034_right.jpg,right,48,Male,1,0,0,0,0,0,0,0,val
-1475,1475_left.jpg,left,73,Male,0,0,1,0,0,0,0,0,val
-1475,1475_right.jpg,right,73,Male,0,0,1,0,0,0,0,0,val
-2523,2523_left.jpg,left,53,Male,1,0,0,0,0,0,0,0,val
-2523,2523_right.jpg,right,53,Male,1,0,0,0,0,0,0,0,val
-612,612_left.jpg,left,54,Male,0,1,0,0,0,0,0,1,val
-612,612_right.jpg,right,54,Male,0,1,0,0,0,0,0,1,val
-2447,2447_left.jpg,left,34,Female,1,0,0,0,0,0,0,0,val
-2447,2447_right.jpg,right,34,Female,1,0,0,0,0,0,0,0,val
-3282,3282_left.jpg,left,54,Female,1,0,0,0,0,0,0,0,val
-3282,3282_right.jpg,right,54,Female,1,0,0,0,0,0,0,0,val
-4335,4335_left.jpg,left,66,Female,0,1,0,0,0,0,0,0,val
-4335,4335_right.jpg,right,66,Female,0,1,0,0,0,0,0,0,val
-68,68_left.jpg,left,72,Female,0,0,0,0,0,0,0,1,val
-68,68_right.jpg,right,72,Female,0,0,0,0,0,0,0,1,val
-3296,3296_left.jpg,left,61,Male,1,0,0,0,0,0,0,0,val
-3296,3296_right.jpg,right,61,Male,1,0,0,0,0,0,0,0,val
-4349,4349_left.jpg,left,46,Male,0,1,0,0,0,0,0,0,val
-4349,4349_right.jpg,right,46,Male,0,1,0,0,0,0,0,0,val
-1886,1886_left.jpg,left,74,Female,0,0,0,0,1,0,0,0,val
-1886,1886_right.jpg,right,74,Female,0,0,0,0,1,0,0,0,val
-270,270_left.jpg,left,64,Male,0,0,0,0,1,0,0,0,val
-270,270_right.jpg,right,64,Male,0,0,0,0,1,0,0,0,val
-2879,2879_left.jpg,left,53,Male,1,0,0,0,0,0,0,0,val
-2879,2879_right.jpg,right,53,Male,1,0,0,0,0,0,0,0,val
-4394,4394_left.jpg,left,56,Male,0,1,0,0,0,0,0,0,val
-4394,4394_right.jpg,right,56,Male,0,1,0,0,0,0,0,0,val
-4675,4675_left.jpg,left,53,Male,0,1,0,0,0,0,0,0,val
-4675,4675_right.jpg,right,53,Male,0,1,0,0,0,0,0,0,val
-1561,1561_left.jpg,left,63,Female,0,0,0,0,0,0,1,0,val
-1561,1561_right.jpg,right,63,Female,0,0,0,0,0,0,1,0,val
-862,862_left.jpg,left,65,Female,0,0,0,0,0,0,0,1,val
-862,862_right.jpg,right,65,Female,0,0,0,0,0,0,0,1,val
-357,357_left.jpg,left,66,Male,0,0,0,0,0,0,0,1,val
-357,357_right.jpg,right,66,Male,0,0,0,0,0,0,0,1,val
-689,689_left.jpg,left,28,Female,0,0,0,0,0,0,0,1,val
-689,689_right.jpg,right,28,Female,0,0,0,0,0,0,0,1,val
-4453,4453_left.jpg,left,42,Female,0,1,0,0,0,0,0,0,val
-4453,4453_right.jpg,right,42,Female,0,1,0,0,0,0,0,0,val
-731,731_left.jpg,left,58,Male,0,0,0,0,0,0,0,1,val
-731,731_right.jpg,right,58,Male,0,0,0,0,0,0,0,1,val
-2247,2247_left.jpg,left,73,Male,0,0,0,1,0,0,0,0,val
-2247,2247_right.jpg,right,73,Male,0,0,0,1,0,0,0,0,val
-187,187_left.jpg,left,56,Female,0,0,0,0,0,0,0,1,val
-187,187_right.jpg,right,56,Female,0,0,0,0,0,0,0,1,val
-2930,2930_left.jpg,left,66,Female,1,0,0,0,0,0,0,0,val
-2930,2930_right.jpg,right,66,Female,1,0,0,0,0,0,0,0,val
-3303,3303_left.jpg,left,29,Female,1,0,0,0,0,0,0,0,val
-3303,3303_right.jpg,right,29,Female,1,0,0,0,0,0,0,0,val
-1431,1431_left.jpg,left,73,Male,0,0,1,0,0,0,0,0,val
-1431,1431_right.jpg,right,73,Male,0,0,1,0,0,0,0,0,val
-2740,2740_left.jpg,left,55,Male,1,0,0,0,0,0,0,0,val
-2740,2740_right.jpg,right,55,Male,1,0,0,0,0,0,0,0,val
-768,768_left.jpg,left,65,Female,0,1,0,0,0,0,0,1,val
-768,768_right.jpg,right,65,Female,0,1,0,0,0,0,0,1,val
-1543,1543_left.jpg,left,30,Female,0,1,0,0,0,0,1,0,val
-1543,1543_right.jpg,right,30,Female,0,1,0,0,0,0,1,0,val
-1884,1884_left.jpg,left,78,Female,0,0,0,0,1,0,0,1,val
-1884,1884_right.jpg,right,78,Female,0,0,0,0,1,0,0,1,val
-192,192_left.jpg,left,66,Female,0,0,0,0,0,0,0,1,val
-192,192_right.jpg,right,66,Female,0,0,0,0,0,0,0,1,val
-1116,1116_left.jpg,left,23,Male,0,0,0,0,0,0,0,1,val
-1116,1116_right.jpg,right,23,Male,0,0,0,0,0,0,0,1,val
-128,128_left.jpg,left,67,Male,0,0,0,0,0,0,0,1,val
-128,128_right.jpg,right,67,Male,0,0,0,0,0,0,0,1,val
-403,403_left.jpg,left,47,Female,0,0,0,0,0,0,0,1,val
-403,403_right.jpg,right,47,Female,0,0,0,0,0,0,0,1,val
-1,1_left.jpg,left,57,Male,1,0,0,0,0,0,0,0,val
-1,1_right.jpg,right,57,Male,1,0,0,0,0,0,0,0,val
-4230,4230_left.jpg,left,67,Male,0,1,0,0,0,0,0,0,val
-4230,4230_right.jpg,right,67,Male,0,1,0,0,0,0,0,0,val
-327,327_left.jpg,left,53,Male,0,1,0,0,0,0,0,0,val
-327,327_right.jpg,right,53,Male,0,1,0,0,0,0,0,0,val
-4186,4186_left.jpg,left,46,Male,0,1,0,0,0,0,0,0,val
-4186,4186_right.jpg,right,46,Male,0,1,0,0,0,0,0,0,val
-170,170_left.jpg,left,59,Male,0,0,0,0,0,0,0,1,val
-170,170_right.jpg,right,59,Male,0,0,0,0,0,0,0,1,val
-2102,2102_left.jpg,left,67,Female,0,0,0,1,0,0,0,1,val
-2102,2102_right.jpg,right,67,Female,0,0,0,1,0,0,0,1,val
-82,82_left.jpg,left,33,Male,0,0,0,0,0,0,0,1,val
-82,82_right.jpg,right,33,Male,0,0,0,0,0,0,0,1,val
-226,226_left.jpg,left,50,Male,0,0,0,0,0,0,0,1,val
-226,226_right.jpg,right,50,Male,0,0,0,0,0,0,0,1,val
-728,728_left.jpg,left,59,Male,0,0,0,0,0,0,0,1,val
-728,728_right.jpg,right,59,Male,0,0,0,0,0,0,0,1,val
-3083,3083_left.jpg,left,66,Male,1,0,0,0,0,0,0,0,val
-3083,3083_right.jpg,right,66,Male,1,0,0,0,0,0,0,0,val
-343,343_left.jpg,left,66,Male,0,0,0,0,0,0,0,1,val
-343,343_right.jpg,right,66,Male,0,0,0,0,0,0,0,1,val
-372,372_left.jpg,left,52,Female,0,0,0,0,0,0,0,1,val
-372,372_right.jpg,right,52,Female,0,0,0,0,0,0,0,1,val
-1263,1263_left.jpg,left,62,Male,0,0,1,0,0,1,0,1,val
-1263,1263_right.jpg,right,62,Male,0,0,1,0,0,1,0,1,val
-4402,4402_left.jpg,left,64,Male,0,1,0,0,0,0,0,0,val
-4402,4402_right.jpg,right,64,Male,0,1,0,0,0,0,0,0,val
-535,535_left.jpg,left,47,Male,0,1,0,0,0,0,0,0,val
-535,535_right.jpg,right,47,Male,0,1,0,0,0,0,0,0,val
-579,579_left.jpg,left,70,Male,0,1,0,0,0,0,0,1,val
-579,579_right.jpg,right,70,Male,0,1,0,0,0,0,0,1,val
-4154,4154_left.jpg,left,63,Female,0,1,0,0,0,0,0,0,val
-4154,4154_right.jpg,right,63,Female,0,1,0,0,0,0,0,0,val
-1115,1115_left.jpg,left,81,Female,0,0,0,1,0,0,0,0,val
-1115,1115_right.jpg,right,81,Female,0,0,0,1,0,0,0,0,val
-2354,2354_left.jpg,left,33,Female,1,0,0,0,0,0,0,0,val
-2354,2354_right.jpg,right,33,Female,1,0,0,0,0,0,0,0,val
-3008,3008_left.jpg,left,54,Male,1,0,0,0,0,0,0,0,val
-3008,3008_right.jpg,right,54,Male,1,0,0,0,0,0,0,0,val
-296,296_left.jpg,left,57,Female,0,1,0,0,0,1,0,0,val
-296,296_right.jpg,right,57,Female,0,1,0,0,0,1,0,0,val
-3957,3957_left.jpg,left,73,Male,0,1,0,0,0,0,0,0,val
-3957,3957_right.jpg,right,73,Male,0,1,0,0,0,0,0,0,val
-2858,2858_left.jpg,left,50,Female,1,0,0,0,0,0,0,0,val
-2858,2858_right.jpg,right,50,Female,1,0,0,0,0,0,0,0,val
-53,53_left.jpg,left,65,Female,0,0,0,0,1,0,0,0,val
-53,53_right.jpg,right,65,Female,0,0,0,0,1,0,0,0,val
-4072,4072_left.jpg,left,60,Female,0,1,0,0,0,1,0,0,val
-4072,4072_right.jpg,right,60,Female,0,1,0,0,0,1,0,0,val
-2419,2419_left.jpg,left,69,Female,1,0,0,0,0,0,0,0,val
-2419,2419_right.jpg,right,69,Female,1,0,0,0,0,0,0,0,val
-3105,3105_left.jpg,left,60,Female,1,0,0,0,0,0,0,0,val
-3105,3105_right.jpg,right,60,Female,1,0,0,0,0,0,0,0,val
-3099,3099_left.jpg,left,61,Female,1,0,0,0,0,0,0,0,val
-3099,3099_right.jpg,right,61,Female,1,0,0,0,0,0,0,0,val
-2982,2982_left.jpg,left,64,Female,1,0,0,0,0,0,0,0,val
-2982,2982_right.jpg,right,64,Female,1,0,0,0,0,0,0,0,val
-891,891_left.jpg,left,59,Female,0,0,0,0,0,0,0,1,val
-891,891_right.jpg,right,59,Female,0,0,0,0,0,0,0,1,val
-2133,2133_left.jpg,left,63,Male,0,0,0,1,0,0,0,0,val
-2133,2133_right.jpg,right,63,Male,0,0,0,1,0,0,0,0,val
-1408,1408_left.jpg,left,69,Male,0,0,1,0,0,0,0,1,val
-1408,1408_right.jpg,right,69,Male,0,0,1,0,0,0,0,1,val
-4393,4393_left.jpg,left,50,Male,0,1,0,0,0,0,0,0,val
-4393,4393_right.jpg,right,50,Male,0,1,0,0,0,0,0,0,val
-4301,4301_left.jpg,left,47,Female,0,1,0,0,0,0,0,0,val
-4301,4301_right.jpg,right,47,Female,0,1,0,0,0,0,0,0,val
-2156,2156_left.jpg,left,78,Male,0,1,0,1,0,0,0,0,val
-2156,2156_right.jpg,right,78,Male,0,1,0,1,0,0,0,0,val
-3352,3352_left.jpg,left,57,Female,1,0,0,0,0,0,0,0,val
-3352,3352_right.jpg,right,57,Female,1,0,0,0,0,0,0,0,val
-71,71_left.jpg,left,56,Female,0,1,0,0,1,0,0,0,val
-71,71_right.jpg,right,56,Female,0,1,0,0,1,0,0,0,val
-3102,3102_left.jpg,left,43,Male,1,0,0,0,0,0,0,0,val
-3102,3102_right.jpg,right,43,Male,1,0,0,0,0,0,0,0,val
-2611,2611_left.jpg,left,70,Female,1,0,0,0,0,0,0,0,val
-2611,2611_right.jpg,right,70,Female,1,0,0,0,0,0,0,0,val
+ID,Patient Age,Patient Sex,Left-Fundus,Right-Fundus,Left-Diagnostic Keywords,Right-Diagnostic Keywords,N,D,G,C,A,H,M,O,labels,num_labels,left_N,left_D,left_G,left_C,left_A,left_H,left_M,left_O,right_N,right_D,right_G,right_C,right_A,right_H,right_M,right_O,left_codes,right_codes,eye_code_summary
+0,69,Female,0_left.jpg,0_right.jpg,cataract,normal fundus,0,0,0,1,0,0,0,0,['N'],1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,['left_C'],['right_N'],"left_C, right_N"
+1,57,Male,1_left.jpg,1_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+7,60,Female,7_left.jpg,7_right.jpg,drusen,mild nonproliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,['left_A'],['right_D'],"left_A, right_D"
+46,66,Male,46_left.jpg,46_right.jpg,moderate non proliferative retinopathy,pathological myopia,0,1,0,0,0,0,1,0,['M'],2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,['left_D'],['right_M'],"left_D, right_M"
+53,65,Female,53_left.jpg,53_right.jpg,wet age-related macular degeneration,dry age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+64,80,Male,64_left.jpg,64_right.jpg,diabetic retinopathy,macular epiretinal membrane，diabetic retinopathy,0,1,0,0,0,0,0,1,['O'],2,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,['left_D'],"['right_D', 'right_O']","left_D, right_D, right_O"
+65,56,Male,65_left.jpg,65_right.jpg,epiretinal membrane，lens dust,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,['left_O'],['right_N'],"left_O, right_N"
+67,56,Male,67_left.jpg,67_right.jpg,diabetic retinopathy,diabetic retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+68,72,Female,68_left.jpg,68_right.jpg,normal fundus,vitreous degeneration,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_N'],[],left_N
+71,56,Female,71_left.jpg,71_right.jpg,diabetic retinopathy,wet age-related macular degeneration，diabetic retinopathy,0,1,0,0,1,0,0,0,['A'],2,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,['left_D'],"['right_D', 'right_A']","left_D, right_D, right_A"
+72,78,Female,72_left.jpg,72_right.jpg,moderate non proliferative retinopathy,epiretinal membrane,0,1,0,0,0,0,0,1,['O'],2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_D'],['right_O'],"left_D, right_O"
+79,72,Female,79_left.jpg,79_right.jpg,epiretinal membrane,mild nonproliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,['left_O'],['right_D'],"left_O, right_D"
+82,33,Male,82_left.jpg,82_right.jpg,normal fundus,myelinated nerve fibers,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_N'],[],left_N
+98,69,Male,98_left.jpg,98_right.jpg,branch retinal vein occlusion,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+103,55,Female,103_left.jpg,103_right.jpg,cataract,normal fundus,0,0,0,1,0,0,0,0,['N'],1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,['left_C'],['right_N'],"left_C, right_N"
+117,65,Female,117_left.jpg,117_right.jpg,normal fundus,epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_N'],['right_O'],"left_N, right_O"
+120,43,Male,120_left.jpg,120_right.jpg,proliferative diabetic retinopathy，hypertensive retinopathy,proliferative diabetic retinopathy，hypertensive retinopathy,0,1,0,0,0,1,0,0,['D'],2,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,"['left_D', 'left_H']","['right_D', 'right_H']","left_D, left_H, right_D, right_H"
+121,47,Female,121_left.jpg,121_right.jpg,epiretinal membrane，mild nonproliferative retinopathy,normal fundus,0,1,0,0,0,0,0,1,['N'],2,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,"['left_D', 'left_O']",['right_N'],"left_D, left_O, right_N"
+123,72,Female,123_left.jpg,123_right.jpg,macular epiretinal membrane,mild nonproliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,['left_O'],['right_D'],"left_O, right_D"
+125,71,Male,125_left.jpg,125_right.jpg,epiretinal membrane,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,['left_O'],['right_N'],"left_O, right_N"
+128,67,Male,128_left.jpg,128_right.jpg,normal fundus,epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_N'],['right_O'],"left_N, right_O"
+135,41,Male,135_left.jpg,135_right.jpg,drusen,drusen,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+137,44,Male,137_left.jpg,137_right.jpg,normal fundus,moderate non proliferative retinopathy，epiretinal membrane,0,1,0,0,0,0,0,1,['D'],2,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,['left_N'],"['right_D', 'right_O']","left_N, right_D, right_O"
+151,48,Male,151_left.jpg,151_right.jpg,normal fundus,white vessel，proliferative diabetic retinopathy，suspected microvascular anomalies,0,1,0,0,0,0,0,1,['N'],2,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+156,82,Female,156_left.jpg,156_right.jpg,refractive media opacity,macular epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,[],['right_O'],right_O
+159,69,Female,159_left.jpg,159_right.jpg,mild nonproliferative retinopathy，epiretinal membrane,normal fundus,0,1,0,0,0,0,0,1,['N'],2,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,"['left_D', 'left_O']",['right_N'],"left_D, left_O, right_N"
+170,59,Male,170_left.jpg,170_right.jpg,vitreous degeneration,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+184,69,Male,184_left.jpg,184_right.jpg,normal fundus，lens dust,epiretinal membrane over the macula，moderate non proliferative retinopathy，lens dust,0,1,0,0,0,0,0,1,['O'],2,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,['left_N'],"['right_D', 'right_O']","left_N, right_D, right_O"
+185,63,Female,185_left.jpg,185_right.jpg,drusen,drusen,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+187,56,Female,187_left.jpg,187_right.jpg,normal fundus,epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_N'],['right_O'],"left_N, right_O"
+192,66,Female,192_left.jpg,192_right.jpg,spotted membranous change,epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,[],['right_O'],right_O
+199,50,Female,199_left.jpg,199_right.jpg,branch retinal vein occlusion,moderate non proliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,[],['right_D'],right_D
+200,64,Female,200_left.jpg,200_right.jpg,epiretinal membrane,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,['left_O'],['right_N'],"left_O, right_N"
+215,53,Male,215_left.jpg,215_right.jpg,myelinated nerve fibers,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+224,54,Female,224_left.jpg,224_right.jpg,laser spot，moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,"['left_D', 'left_O']",['right_D'],"left_D, left_O, right_D"
+226,50,Male,226_left.jpg,226_right.jpg,normal fundus,drusen,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,['left_N'],['right_A'],"left_N, right_A"
+228,54,Male,228_left.jpg,228_right.jpg,normal fundus,macular epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_N'],['right_O'],"left_N, right_O"
+230,56,Female,230_left.jpg,230_right.jpg,dry age-related macular degeneration,dry age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+232,47,Female,232_left.jpg,232_right.jpg,normal fundus，lens dust,epiretinal membrane，lens dust,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_N'],['right_O'],"left_N, right_O"
+239,62,Male,239_left.jpg,239_right.jpg,drusen,drusen,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+242,38,Female,242_left.jpg,242_right.jpg,suspected retinal vascular sheathing,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+247,49,Male,247_left.jpg,247_right.jpg,dry age-related macular degeneration，glaucoma,dry age-related macular degeneration，glaucoma,0,0,1,0,1,0,0,0,['A'],2,0,0,1,0,1,0,0,0,0,0,1,0,1,0,0,0,"['left_G', 'left_A']","['right_G', 'right_A']","left_G, left_A, right_G, right_A"
+250,60,Male,250_left.jpg,250_right.jpg,mild nonproliferative retinopathy,macular epiretinal membrane,0,1,0,0,0,0,0,1,['O'],2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_D'],['right_O'],"left_D, right_O"
+270,64,Male,270_left.jpg,270_right.jpg,wet age-related macular degeneration,wet age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+273,57,Male,273_left.jpg,273_right.jpg,normal fundus,macular epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_N'],['right_O'],"left_N, right_O"
+276,66,Male,276_left.jpg,276_right.jpg,macular coloboma,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+284,82,Male,284_left.jpg,284_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+287,60,Female,287_left.jpg,287_right.jpg,epiretinal membrane,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,['left_O'],['right_N'],"left_O, right_N"
+296,57,Female,296_left.jpg,296_right.jpg,moderate non proliferative retinopathy，hypertensive retinopathy,moderate non proliferative retinopathy，hypertensive retinopathy,0,1,0,0,0,1,0,0,['D'],2,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,"['left_D', 'left_H']","['right_D', 'right_H']","left_D, left_H, right_D, right_H"
+303,47,Female,303_left.jpg,303_right.jpg,normal fundus,drusen,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,['left_N'],['right_A'],"left_N, right_A"
+311,65,Male,311_left.jpg,311_right.jpg,diabetic retinopathy,wet age-related macular degeneration,0,1,0,0,1,0,0,0,['A'],2,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,['left_D'],['right_A'],"left_D, right_A"
+313,82,Male,313_left.jpg,313_right.jpg,normal fundus,myelinated nerve fibers,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_N'],[],left_N
+327,53,Male,327_left.jpg,327_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+335,50,Female,335_left.jpg,335_right.jpg,normal fundus,myelinated nerve fibers,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_N'],[],left_N
+343,66,Male,343_left.jpg,343_right.jpg,normal fundus,epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_N'],['right_O'],"left_N, right_O"
+357,66,Male,357_left.jpg,357_right.jpg,epiretinal membrane,macular epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,['left_O'],['right_O'],"left_O, right_O"
+365,60,Female,365_left.jpg,365_right.jpg,hypertensive retinopathy，suspected glaucoma,hypertensive retinopathy，suspected glaucoma,0,0,1,0,0,1,0,0,['H'],2,0,1,1,0,0,1,0,0,0,1,1,0,0,1,0,0,"['left_D', 'left_G', 'left_H']","['right_D', 'right_G', 'right_H']","left_D, left_G, left_H, right_D, right_G, right_H"
+372,52,Female,372_left.jpg,372_right.jpg,"low image quality,maculopathy",low image quality,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,['left_A'],[],left_A
+373,60,Female,373_left.jpg,373_right.jpg,normal fundus,macular epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_N'],['right_O'],"left_N, right_O"
+382,62,Female,382_left.jpg,382_right.jpg,myopic maculopathy,myopic maculopathy,0,0,0,0,0,0,1,0,['O'],1,0,0,0,0,1,0,1,0,0,0,0,0,1,0,1,0,"['left_A', 'left_M']","['right_A', 'right_M']","left_A, left_M, right_A, right_M"
+390,59,Female,390_left.jpg,390_right.jpg,normal fundus,pathological myopia,0,0,0,0,0,0,1,0,['M'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,['left_N'],['right_M'],"left_N, right_M"
+397,44,Male,397_left.jpg,397_right.jpg,drusen,mild nonproliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,['left_A'],['right_D'],"left_A, right_D"
+399,69,Female,399_left.jpg,399_right.jpg,macular epiretinal membrane，severe nonproliferative retinopathy,normal fundus,0,1,0,0,0,0,0,1,['N'],2,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,"['left_D', 'left_O']",['right_N'],"left_D, left_O, right_N"
+403,47,Female,403_left.jpg,403_right.jpg,chorioretinal atrophy with pigmentation proliferation，epiretinal membrane,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,['left_O'],['right_N'],"left_O, right_N"
+420,63,Female,420_left.jpg,420_right.jpg,moderate non proliferative retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+426,56,Male,426_left.jpg,426_right.jpg,normal fundus,central retinal artery occlusion,0,0,0,0,0,0,0,1,['N'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_N'],[],left_N
+432,42,Male,432_left.jpg,432_right.jpg,normal fundus,retinochoroidal coloboma,0,0,0,0,0,0,0,1,['N'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_N'],[],left_N
+433,45,Female,433_left.jpg,433_right.jpg,myelinated nerve fibers,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+439,79,Male,439_left.jpg,439_right.jpg,normal fundus,vitreous degeneration,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_N'],[],left_N
+440,51,Female,440_left.jpg,440_right.jpg,normal fundus,atrophy,0,0,0,0,0,0,0,1,['N'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_N'],[],left_N
+443,59,Male,443_left.jpg,443_right.jpg,pigment epithelium proliferation,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+461,62,Female,461_left.jpg,461_right.jpg,normal fundus,macular epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_N'],['right_O'],"left_N, right_O"
+467,70,Female,467_left.jpg,467_right.jpg,normal fundus,white vessel，moderate non proliferative retinopathy,0,1,0,0,0,0,0,1,['N'],2,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+485,80,Male,485_left.jpg,485_right.jpg,spotted membranous change,mild nonproliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,[],['right_D'],right_D
+486,56,Male,486_left.jpg,486_right.jpg,mild nonproliferative retinopathy,normal fundus,0,1,0,0,0,0,0,0,['N'],1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_D'],['right_N'],"left_D, right_N"
+498,43,Male,498_left.jpg,498_right.jpg,moderate non proliferative retinopathy，chorioretinal atrophy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+506,73,Male,506_left.jpg,506_right.jpg,laser spot，white vessel,mild nonproliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,['left_O'],['right_D'],"left_O, right_D"
+507,57,Female,507_left.jpg,507_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy，epiretinal membrane,0,1,0,0,0,0,0,1,['D'],2,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,['left_D'],"['right_D', 'right_O']","left_D, right_D, right_O"
+511,68,Female,511_left.jpg,511_right.jpg,normal fundus,vitreous degeneration,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_N'],[],left_N
+532,64,Female,532_left.jpg,532_right.jpg,dry age-related macular degeneration,dry age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+535,47,Male,535_left.jpg,535_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+539,32,Male,539_left.jpg,539_right.jpg,mild nonproliferative retinopathy，lens dust，drusen,lens dust，drusen,0,1,0,0,0,0,0,1,['D'],2,0,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,"['left_D', 'left_A']",['right_A'],"left_D, left_A, right_A"
+550,55,Male,550_left.jpg,550_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+557,45,Male,557_left.jpg,557_right.jpg,vitreous degeneration,mild nonproliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,[],['right_D'],right_D
+559,48,Male,559_left.jpg,559_right.jpg,normal fundus,vitreous degeneration,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_N'],[],left_N
+561,59,Female,561_left.jpg,561_right.jpg,hypertensive retinopathy,hypertensive retinopathy,0,0,0,0,0,1,0,0,['H'],1,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,"['left_D', 'left_H']","['right_D', 'right_H']","left_D, left_H, right_D, right_H"
+569,64,Male,569_left.jpg,569_right.jpg,severe proliferative diabetic retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+572,74,Female,572_left.jpg,572_right.jpg,dry age-related macular degeneration,dry age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+578,42,Male,578_left.jpg,578_right.jpg,moderate non proliferative retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+579,70,Male,579_left.jpg,579_right.jpg,myelinated nerve fibers,mild nonproliferative retinopathy，myelinated nerve fibers,0,1,0,0,0,0,0,1,['D'],2,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,[],['right_D'],right_D
+582,48,Male,582_left.jpg,582_right.jpg,severe nonproliferative retinopathy,severe nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+584,56,Male,584_left.jpg,584_right.jpg,myelinated nerve fibers,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+587,53,Male,587_left.jpg,587_right.jpg,epiretinal membrane,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,['left_O'],['right_N'],"left_O, right_N"
+612,54,Male,612_left.jpg,612_right.jpg,laser spot，moderate non proliferative retinopathy,moderate non proliferative retinopathy，laser spot,0,1,0,0,0,0,0,1,['D'],2,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,1,"['left_D', 'left_O']","['right_D', 'right_O']","left_D, left_O, right_D, right_O"
+617,62,Male,617_left.jpg,617_right.jpg,normal fundus,drusen,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,['left_N'],['right_A'],"left_N, right_A"
+647,64,Male,647_left.jpg,647_right.jpg,moderate non proliferative retinopathy，laser spot,moderate non proliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,"['left_D', 'left_O']",['right_D'],"left_D, left_O, right_D"
+648,55,Female,648_left.jpg,648_right.jpg,moderate non proliferative retinopathy，optic disc edema,normal fundus,0,1,0,0,0,0,0,1,['N'],2,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_D'],['right_N'],"left_D, right_N"
+653,44,Male,653_left.jpg,653_right.jpg,mild nonproliferative retinopathy，macular epiretinal membrane,normal fundus,0,1,0,0,0,0,0,1,['N'],2,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,"['left_D', 'left_O']",['right_N'],"left_D, left_O, right_N"
+664,34,Male,664_left.jpg,664_right.jpg,moderate non proliferative retinopathy，lens dust,drusen,0,1,0,0,0,0,0,1,['O'],2,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,['left_D'],['right_A'],"left_D, right_A"
+665,54,Male,665_left.jpg,665_right.jpg,epiretinal membrane over the macula,macular epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,['left_O'],['right_O'],"left_O, right_O"
+668,67,Male,668_left.jpg,668_right.jpg,branch retinal vein occlusion,moderate non proliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,[],['right_D'],right_D
+677,49,Male,677_left.jpg,677_right.jpg,moderate non proliferative retinopathy，vitreous degeneration,normal fundus,0,1,0,0,0,0,0,1,['N'],2,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_D'],['right_N'],"left_D, right_N"
+680,69,Female,680_left.jpg,680_right.jpg,vitreous degeneration,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+688,60,Female,688_left.jpg,688_right.jpg,severe proliferative diabetic retinopathy,moderate non proliferative retinopathy，post laser photocoagulation,0,1,0,0,0,0,0,1,['D'],2,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,['left_D'],"['right_D', 'right_O']","left_D, right_D, right_O"
+689,28,Female,689_left.jpg,689_right.jpg,vitreous degeneration,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+691,68,Female,691_left.jpg,691_right.jpg,cataract,moderate non proliferative retinopathy,0,1,0,1,0,0,0,0,['D'],2,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,['left_C'],['right_D'],"left_C, right_D"
+695,52,Female,695_left.jpg,695_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+705,61,Male,705_left.jpg,705_right.jpg,retinitis pigmentosa,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+708,57,Male,708_left.jpg,708_right.jpg,myelinated nerve fibers,mild nonproliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,[],['right_D'],right_D
+723,53,Female,723_left.jpg,723_right.jpg,hypertensive retinopathy,hypertensive retinopathy,0,0,0,0,0,1,0,0,['H'],1,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,"['left_D', 'left_H']","['right_D', 'right_H']","left_D, left_H, right_D, right_H"
+724,60,Male,724_left.jpg,724_right.jpg,normal fundus,macular epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_N'],['right_O'],"left_N, right_O"
+725,37,Female,725_left.jpg,725_right.jpg,drusen,drusen,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+728,59,Male,728_left.jpg,728_right.jpg,old branch retinal vein occlusion,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+730,59,Male,730_left.jpg,730_right.jpg,epiretinal membrane,mild nonproliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,['left_O'],['right_D'],"left_O, right_D"
+731,58,Male,731_left.jpg,731_right.jpg,epiretinal membrane over the macula,epiretinal membrane over the macula,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,['left_O'],['right_O'],"left_O, right_O"
+733,60,Female,733_left.jpg,733_right.jpg,moderate non proliferative retinopathy，myelinated nerve fibers,moderate non proliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+747,49,Male,747_left.jpg,747_right.jpg,maculopathy,maculopathy,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+753,55,Female,753_left.jpg,753_right.jpg,epiretinal membrane,moderate non proliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,['left_O'],['right_D'],"left_O, right_D"
+754,64,Male,754_left.jpg,754_right.jpg,hypertensive retinopathy，suspected diabetic retinopathy,hypertensive retinopathy，suspected diabetic retinopathy,0,1,0,0,0,1,0,0,['H'],2,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,"['left_D', 'left_H']","['right_D', 'right_H']","left_D, left_H, right_D, right_H"
+767,61,Female,767_left.jpg,767_right.jpg,epiretinal membrane,macular epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,['left_O'],['right_O'],"left_O, right_O"
+768,65,Female,768_left.jpg,768_right.jpg,spotted membranous change,moderate non proliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,[],['right_D'],right_D
+770,53,Male,770_left.jpg,770_right.jpg,normal fundus,chorioretinal atrophy,0,0,0,0,0,0,0,1,['N'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_N'],[],left_N
+778,53,Female,778_left.jpg,778_right.jpg,myelinated nerve fibers，moderate non proliferative retinopathy,vitreous degeneration,0,1,0,0,0,0,0,1,['O'],2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_D'],[],left_D
+779,59,Male,779_left.jpg,779_right.jpg,mild nonproliferative retinopathy,myelinated nerve fibers,0,1,0,0,0,0,0,1,['O'],2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_D'],[],left_D
+786,52,Female,786_left.jpg,786_right.jpg,severe nonproliferative retinopathy,severe nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+792,59,Female,792_left.jpg,792_right.jpg,macular epiretinal membrane，moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,1,['D'],2,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,"['left_D', 'left_O']",['right_D'],"left_D, left_O, right_D"
+799,54,Male,799_left.jpg,799_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy，branch retinal vein occlusion,0,1,0,0,0,0,0,1,['D'],2,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+832,61,Male,832_left.jpg,832_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+839,62,Male,839_left.jpg,839_right.jpg,mild nonproliferative retinopathy,retinal pigmentation,0,1,0,0,0,0,0,1,['D'],2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_D'],[],left_D
+840,40,Male,840_left.jpg,840_right.jpg,idiopathic choroidal neovascularization,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+845,64,Female,845_left.jpg,845_right.jpg,spotted membranous change,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+855,55,Female,855_left.jpg,855_right.jpg,dry age-related macular degeneration,dry age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+862,65,Female,862_left.jpg,862_right.jpg,epiretinal membrane,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,['left_O'],['right_N'],"left_O, right_N"
+864,71,Female,864_left.jpg,864_right.jpg,proliferative diabetic retinopathy,severe nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+866,51,Male,866_left.jpg,866_right.jpg,normal fundus,lens dust，vitreous degeneration,0,0,0,0,0,0,0,1,['N'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_N'],[],left_N
+871,70,Female,871_left.jpg,871_right.jpg,moderate non proliferative retinopathy,refractive media opacity,0,1,0,0,0,0,0,1,['O'],2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_D'],[],left_D
+872,64,Female,872_left.jpg,872_right.jpg,vitreous degeneration,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+883,63,Male,883_left.jpg,883_right.jpg,drusen,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,['left_A'],['right_N'],"left_A, right_N"
+887,63,Female,887_left.jpg,887_right.jpg,macular epiretinal membrane，laser spot,laser spot,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,['left_O'],['right_O'],"left_O, right_O"
+891,59,Female,891_left.jpg,891_right.jpg,drusen,drusen,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+894,54,Male,894_left.jpg,894_right.jpg,normal fundus,drusen,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,['left_N'],['right_A'],"left_N, right_A"
+909,48,Male,909_left.jpg,909_right.jpg,macular epiretinal membrane,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,['left_O'],['right_N'],"left_O, right_N"
+910,62,Male,910_left.jpg,910_right.jpg,dry age-related macular degeneration,dry age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+930,75,Female,930_left.jpg,930_right.jpg,refractive media opacity,normal fundus，lens dust,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+934,72,Female,934_left.jpg,934_right.jpg,diabetic retinopathy,diabetic retinopathy，dry age-related macular degeneration,0,1,0,0,1,0,0,0,['D'],2,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,['left_D'],"['right_D', 'right_A']","left_D, right_D, right_A"
+939,41,Female,939_left.jpg,939_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+942,46,Female,942_left.jpg,942_right.jpg,myelinated nerve fibers,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+951,41,Male,951_left.jpg,951_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+983,63,Male,983_left.jpg,983_right.jpg,hypertensive retinopathy,hypertensive retinopathy,0,0,0,0,0,1,0,0,['H'],1,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,"['left_D', 'left_H']","['right_D', 'right_H']","left_D, left_H, right_D, right_H"
+987,64,Female,987_left.jpg,987_right.jpg,epiretinal membrane,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,['left_O'],['right_N'],"left_O, right_N"
+1012,56,Female,1012_left.jpg,1012_right.jpg,drusen,pathological myopia,0,0,0,0,0,0,1,1,['M'],2,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,['left_A'],['right_M'],"left_A, right_M"
+1016,62,Female,1016_left.jpg,1016_right.jpg,normal fundus,epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_N'],['right_O'],"left_N, right_O"
+1018,69,Male,1018_left.jpg,1018_right.jpg,laser spot，branch retinal vein occlusion,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,['left_O'],['right_N'],"left_O, right_N"
+1022,37,Male,1022_left.jpg,1022_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+1032,67,Female,1032_left.jpg,1032_right.jpg,normal fundus,macular epiretinal membrane,0,0,0,0,0,0,0,1,['O'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_N'],['right_O'],"left_N, right_O"
+1045,51,Male,1045_left.jpg,1045_right.jpg,hypertensive retinopathy,hypertensive retinopathy,0,0,0,0,0,1,0,0,['H'],1,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,"['left_D', 'left_H']","['right_D', 'right_H']","left_D, left_H, right_D, right_H"
+1054,59,Male,1054_left.jpg,1054_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+1066,62,Male,1066_left.jpg,1066_right.jpg,silicone oil eye,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+1072,54,Female,1072_left.jpg,1072_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+1081,47,Female,1081_left.jpg,1081_right.jpg,hypertensive retinopathy,hypertensive retinopathy,0,0,0,0,0,1,0,0,['H'],1,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,"['left_D', 'left_H']","['right_D', 'right_H']","left_D, left_H, right_D, right_H"
+1090,55,Male,1090_left.jpg,1090_right.jpg,branch retinal vein occlusion,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+1115,81,Female,1115_left.jpg,1115_right.jpg,cataract,normal fundus,0,0,0,1,0,0,0,0,['N'],1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,['left_C'],['right_N'],"left_C, right_N"
+1116,23,Male,1116_left.jpg,1116_right.jpg,idiopathic choroidal neovascularization,maculopathy,0,0,0,0,0,0,0,1,['O'],1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,[],['right_A'],right_A
+1124,63,Male,1124_left.jpg,1124_right.jpg,vitreous degeneration,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+1145,40,Female,1145_left.jpg,1145_right.jpg,retinal pigmentation,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+1154,43,Female,1154_left.jpg,1154_right.jpg,dry age-related macular degeneration,dry age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+1177,63,Female,1177_left.jpg,1177_right.jpg,depigmentation of the retinal pigment epithelium,normal fundus,0,0,0,0,0,0,0,1,['N'],1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,[],['right_N'],right_N
+1213,76,Male,1213_left.jpg,1213_right.jpg,glaucoma，myopia retinopathy,glaucoma，myopia retinopathy,0,0,1,0,0,0,1,0,['G'],2,0,1,1,0,0,0,1,0,0,1,1,0,0,0,1,0,"['left_D', 'left_G', 'left_M']","['right_D', 'right_G', 'right_M']","left_D, left_G, left_M, right_D, right_G, right_M"
+1226,74,Female,1226_left.jpg,1226_right.jpg,glaucoma,glaucoma,0,0,1,0,0,0,0,0,['G'],1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,['left_G'],['right_G'],"left_G, right_G"
+1239,62,Male,1239_left.jpg,1239_right.jpg,glaucoma,glaucoma,0,0,1,0,0,0,0,0,['G'],1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,['left_G'],['right_G'],"left_G, right_G"
+1248,74,Female,1248_left.jpg,1248_right.jpg,glaucoma,glaucoma,0,0,1,0,0,0,0,0,['G'],1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,['left_G'],['right_G'],"left_G, right_G"
+1254,77,Female,1254_left.jpg,1254_right.jpg,optic disk photographically invisible,glaucoma,0,0,1,0,0,0,0,0,['G'],1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,[],['right_G'],right_G
+1263,62,Male,1263_left.jpg,1263_right.jpg,old central retinal vein occlusion,glaucoma，hypertensive retinopathy,0,0,1,0,0,1,0,1,['G'],3,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,[],"['right_D', 'right_G', 'right_H']","right_D, right_G, right_H"
+1282,68,Female,1282_left.jpg,1282_right.jpg,glaucoma,glaucoma,0,0,1,0,0,0,0,0,['G'],1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,['left_G'],['right_G'],"left_G, right_G"
+1286,62,Male,1286_left.jpg,1286_right.jpg,glaucoma，diabetic retinopathy,glaucoma，diabetic retinopathy,0,1,1,0,0,0,0,0,['G'],2,0,1,1,0,0,0,0,0,0,1,1,0,0,0,0,0,"['left_D', 'left_G']","['right_D', 'right_G']","left_D, left_G, right_D, right_G"
+1325,76,Female,1325_left.jpg,1325_right.jpg,glaucoma,glaucoma,0,0,1,0,0,0,0,0,['G'],1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,['left_G'],['right_G'],"left_G, right_G"
+1327,74,Female,1327_left.jpg,1327_right.jpg,glaucoma，macular epiretinal membrane,glaucoma,0,0,1,0,0,0,0,1,['G'],2,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,"['left_G', 'left_O']",['right_G'],"left_G, left_O, right_G"
+1344,52,Female,1344_left.jpg,1344_right.jpg,glaucoma,glaucoma,0,0,1,0,0,0,0,0,['G'],1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,['left_G'],['right_G'],"left_G, right_G"
+1352,45,Male,1352_left.jpg,1352_right.jpg,glaucoma,glaucoma,0,0,1,0,0,0,0,0,['G'],1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,['left_G'],['right_G'],"left_G, right_G"
+1365,67,Female,1365_left.jpg,1365_right.jpg,glaucoma,glaucoma,0,0,1,0,0,0,0,0,['G'],1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,['left_G'],['right_G'],"left_G, right_G"
+1393,31,Female,1393_left.jpg,1393_right.jpg,normal fundus,glaucoma,0,0,1,0,0,0,0,0,['G'],1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,['left_N'],['right_G'],"left_N, right_G"
+1408,69,Male,1408_left.jpg,1408_right.jpg,refractive media opacity,suspected glaucoma，refractive media opacity,0,0,1,0,0,0,0,1,['G'],2,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,[],['right_G'],right_G
+1410,69,Female,1410_left.jpg,1410_right.jpg,suspected glaucoma，refractive media opacity,mild nonproliferative retinopathy,0,1,1,0,0,0,0,1,['D'],3,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_G'],['right_D'],"left_G, right_D"
+1424,74,Male,1424_left.jpg,1424_right.jpg,suspected glaucoma,normal fundus,0,0,1,0,0,0,0,0,['N'],1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_G'],['right_N'],"left_G, right_N"
+1426,68,Female,1426_left.jpg,1426_right.jpg,suspected glaucoma，drusen,vitreous degeneration,0,0,1,0,0,0,0,1,['O'],2,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,"['left_G', 'left_A']",[],"left_G, left_A"
+1431,73,Male,1431_left.jpg,1431_right.jpg,suspected glaucoma,suspected glaucoma,0,0,1,0,0,0,0,0,['G'],1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,['left_G'],['right_G'],"left_G, right_G"
+1471,45,Male,1471_left.jpg,1471_right.jpg,glaucoma,epiretinal membrane,0,0,1,0,0,0,0,1,['O'],2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,['left_G'],['right_O'],"left_G, right_O"
+1474,79,Female,1474_left.jpg,1474_right.jpg,glaucoma，moderate non proliferative retinopathy,drusen,0,1,1,0,0,0,0,1,['O'],3,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,"['left_D', 'left_G']",['right_A'],"left_D, left_G, right_A"
+1475,73,Male,1475_left.jpg,1475_right.jpg,lens dust，glaucoma,normal fundus，lens dust,0,0,1,0,0,0,0,0,['N'],1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_G'],['right_N'],"left_G, right_N"
+1483,69,Female,1483_left.jpg,1483_right.jpg,cataract,cataract,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+1485,69,Female,1485_left.jpg,1485_right.jpg,normal fundus,glaucoma,0,0,1,0,0,0,0,0,['G'],1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,['left_N'],['right_G'],"left_N, right_G"
+1487,56,Female,1487_left.jpg,1487_right.jpg,glaucoma,glaucoma,0,0,1,0,0,0,0,0,['G'],1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,['left_G'],['right_G'],"left_G, right_G"
+1498,52,Male,1498_left.jpg,1498_right.jpg,glaucoma,normal fundus,0,0,1,0,0,0,0,0,['N'],1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_G'],['right_N'],"left_G, right_N"
+1507,62,Male,1507_left.jpg,1507_right.jpg,normal fundus,glaucoma,0,0,1,0,0,0,0,0,['G'],1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,['left_N'],['right_G'],"left_N, right_G"
+1523,76,Female,1523_left.jpg,1523_right.jpg,pathological myopia,pathological myopia,0,0,0,0,0,0,1,0,['M'],1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,['left_M'],['right_M'],"left_M, right_M"
+1526,74,Female,1526_left.jpg,1526_right.jpg,pathological myopia,pathological myopia,0,0,0,0,0,0,1,0,['M'],1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,['left_M'],['right_M'],"left_M, right_M"
+1540,56,Female,1540_left.jpg,1540_right.jpg,lens dust，pathological myopia,pathological myopia，lens dust,0,0,0,0,0,0,1,0,['M'],1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,['left_M'],['right_M'],"left_M, right_M"
+1543,30,Female,1543_left.jpg,1543_right.jpg,suspected moderate non proliferative retinopathy，pathological myopia,pathological myopia,0,1,0,0,0,0,1,0,['M'],2,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,"['left_D', 'left_M']",['right_M'],"left_D, left_M, right_M"
+1555,71,Male,1555_left.jpg,1555_right.jpg,pathological myopia,pathological myopia,0,0,0,0,0,0,1,0,['M'],1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,['left_M'],['right_M'],"left_M, right_M"
+1557,35,Female,1557_left.jpg,1557_right.jpg,pathological myopia,refractive media opacity，pathological myopia,0,0,0,0,0,0,1,1,['O'],2,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,['left_M'],['right_M'],"left_M, right_M"
+1560,77,Female,1560_left.jpg,1560_right.jpg,tessellated fundus,pathological myopia,0,0,0,0,0,0,1,1,['M'],2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,[],['right_M'],right_M
+1561,63,Female,1561_left.jpg,1561_right.jpg,pathological myopia,pathological myopia,0,0,0,0,0,0,1,0,['M'],1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,['left_M'],['right_M'],"left_M, right_M"
+1573,69,Female,1573_left.jpg,1573_right.jpg,tessellated fundus，peripapillary atrophy,pathological myopia,0,0,0,0,0,0,1,1,['M'],2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,[],['right_M'],right_M
+1578,34,Female,1578_left.jpg,1578_right.jpg,pathological myopia,pathological myopia,0,0,0,0,0,0,1,0,['M'],1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,['left_M'],['right_M'],"left_M, right_M"
+1584,73,Female,1584_left.jpg,1584_right.jpg,pathological myopia,pathological myopia,0,0,0,0,0,0,1,0,['M'],1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,['left_M'],['right_M'],"left_M, right_M"
+1601,73,Female,1601_left.jpg,1601_right.jpg,pathological myopia,pathological myopia,0,0,0,0,0,0,1,0,['M'],1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,['left_M'],['right_M'],"left_M, right_M"
+1602,38,Female,1602_left.jpg,1602_right.jpg,pathological myopia,pathological myopia,0,0,0,0,0,0,1,0,['M'],1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,['left_M'],['right_M'],"left_M, right_M"
+1603,1,Female,1603_left.jpg,1603_right.jpg,pathological myopia,pathological myopia,0,0,0,0,0,0,1,0,['M'],1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,['left_M'],['right_M'],"left_M, right_M"
+1609,58,Female,1609_left.jpg,1609_right.jpg,pathological myopia,drusen,0,0,0,0,0,0,1,1,['O'],2,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,['left_M'],['right_A'],"left_M, right_A"
+1614,56,Female,1614_left.jpg,1614_right.jpg,tessellated fundus，peripapillary atrophy,pathological myopia,0,0,0,0,0,0,1,1,['M'],2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,[],['right_M'],right_M
+1618,67,Female,1618_left.jpg,1618_right.jpg,pathological myopia,pathological myopia,0,0,0,0,0,0,1,0,['M'],1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,['left_M'],['right_M'],"left_M, right_M"
+1623,58,Female,1623_left.jpg,1623_right.jpg,pathological myopia,pathological myopia,0,0,0,0,0,0,1,0,['M'],1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,['left_M'],['right_M'],"left_M, right_M"
+1640,45,Male,1640_left.jpg,1640_right.jpg,pathological myopia,tessellated fundus，peripapillary atrophy,0,0,0,0,0,0,1,1,['M'],2,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,['left_M'],[],left_M
+1666,47,Male,1666_left.jpg,1666_right.jpg,normal fundus,pathological myopia,0,0,0,0,0,0,1,0,['M'],1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,['left_N'],['right_M'],"left_N, right_M"
+1801,61,Female,1801_left.jpg,1801_right.jpg,tessellated fundus,dry age-related macular degeneration,0,0,0,0,1,0,0,1,['A'],2,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,[],['right_A'],right_A
+1817,51,Female,1817_left.jpg,1817_right.jpg,dry age-related macular degeneration,dry age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+1819,80,Male,1819_left.jpg,1819_right.jpg,dry age-related macular degeneration,dry age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+1830,54,Female,1830_left.jpg,1830_right.jpg,dry age-related macular degeneration,dry age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+1846,73,Female,1846_left.jpg,1846_right.jpg,dry age-related macular degeneration,dry age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+1856,84,Female,1856_left.jpg,1856_right.jpg,wet age-related macular degeneration,wet age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+1857,66,Male,1857_left.jpg,1857_right.jpg,wet age-related macular degeneration,dry age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+1874,87,Male,1874_left.jpg,1874_right.jpg,wet age-related macular degeneration,dry age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+1884,78,Female,1884_left.jpg,1884_right.jpg,refractive media opacity,wet age-related macular degeneration,0,0,0,0,1,0,0,1,['A'],2,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,[],['right_A'],right_A
+1886,74,Female,1886_left.jpg,1886_right.jpg,dry age-related macular degeneration,dry age-related macular degeneration,0,0,0,0,1,0,0,0,['A'],1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,['left_A'],['right_A'],"left_A, right_A"
+1890,55,Female,1890_left.jpg,1890_right.jpg,wet age-related macular degeneration,normal fundus,0,0,0,0,1,0,0,0,['N'],1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,['left_A'],['right_N'],"left_A, right_N"
+1975,55,Male,1975_left.jpg,1975_right.jpg,glaucoma,normal fundus,0,0,1,0,0,0,0,0,['N'],1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_G'],['right_N'],"left_G, right_N"
+1985,53,Female,1985_left.jpg,1985_right.jpg,glaucoma，moderate non proliferative retinopathy,myelinated nerve fibers,0,1,1,0,0,0,0,1,['O'],3,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,"['left_D', 'left_G']",[],"left_D, left_G"
+2004,47,Male,2004_left.jpg,2004_right.jpg,hypertensive retinopathy,hypertensive retinopathy,0,0,0,0,0,1,0,0,['H'],1,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,"['left_D', 'left_H']","['right_D', 'right_H']","left_D, left_H, right_D, right_H"
+2034,63,Male,2034_left.jpg,2034_right.jpg,dry age-related macular degeneration,myelinated nerve fibers，old branch retinal vein occlusion,0,0,0,0,1,0,0,1,['O'],2,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,['left_A'],[],left_A
+2041,55,Female,2041_left.jpg,2041_right.jpg,glaucoma，wet age-related macular degeneration,tessellated fundus,0,0,1,0,1,0,0,1,['G'],3,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,"['left_G', 'left_A']",[],"left_G, left_A"
+2063,77,Male,2063_left.jpg,2063_right.jpg,glaucoma，lens dust,glaucoma，moderate non proliferative retinopathy，laser spot,0,1,1,0,0,0,0,1,['G'],3,0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,1,['left_G'],"['right_D', 'right_G', 'right_O']","left_G, right_D, right_G, right_O"
+2096,74,Male,2096_left.jpg,2096_right.jpg,mild nonproliferative retinopathy,cataract,0,1,0,1,0,0,0,0,['C'],2,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,['left_D'],['right_C'],"left_D, right_C"
+2102,67,Female,2102_left.jpg,2102_right.jpg,laser spot，cataract,cataract，laser spot,0,0,0,1,0,0,0,1,['C'],2,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,"['left_C', 'left_O']","['right_C', 'right_O']","left_C, left_O, right_C, right_O"
+2124,61,Female,2124_left.jpg,2124_right.jpg,cataract,epiretinal membrane,0,0,0,1,0,0,0,1,['O'],2,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,['left_C'],['right_O'],"left_C, right_O"
+2127,70,Male,2127_left.jpg,2127_right.jpg,cataract,cataract,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+2133,63,Male,2133_left.jpg,2133_right.jpg,cataract,cataract,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+2134,54,Female,2134_left.jpg,2134_right.jpg,cataract,cataract,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+2137,44,Female,2137_left.jpg,2137_right.jpg,cataract,cataract,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+2147,55,Female,2147_left.jpg,2147_right.jpg,cataract,refractive media opacity,0,0,0,1,0,0,0,1,['O'],2,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,['left_C'],[],left_C
+2156,78,Male,2156_left.jpg,2156_right.jpg,cataract,mild nonproliferative retinopathy,0,1,0,1,0,0,0,0,['D'],2,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,['left_C'],['right_D'],"left_C, right_D"
+2159,53,Male,2159_left.jpg,2159_right.jpg,cataract,lens dust，normal fundus,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,['left_C'],['right_N'],"left_C, right_N"
+2172,73,Male,2172_left.jpg,2172_right.jpg,cataract,normal fundus,0,0,0,1,0,0,0,0,['N'],1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,['left_C'],['right_N'],"left_C, right_N"
+2174,65,Female,2174_left.jpg,2174_right.jpg,normal fundus,cataract,0,0,0,1,0,0,0,0,['C'],1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,['left_N'],['right_C'],"left_N, right_C"
+2176,82,Female,2176_left.jpg,2176_right.jpg,cataract,cataract,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+2189,81,Female,2189_left.jpg,2189_right.jpg,cataract,cataract,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+2194,50,Male,2194_left.jpg,2194_right.jpg,cataract,cataract,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+2204,64,Female,2204_left.jpg,2204_right.jpg,cataract,drusen,0,0,0,1,0,0,0,1,['O'],2,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,['left_C'],['right_A'],"left_C, right_A"
+2207,65,Male,2207_left.jpg,2207_right.jpg,cataract,cataract,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+2213,83,Female,2213_left.jpg,2213_right.jpg,cataract，lens dust,cataract,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+2219,68,Female,2219_left.jpg,2219_right.jpg,cataract,cataract,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+2221,71,Male,2221_left.jpg,2221_right.jpg,cataract,cataract,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+2228,64,Female,2228_left.jpg,2228_right.jpg,mild nonproliferative retinopathy,cataract,0,1,0,1,0,0,0,0,['C'],2,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,['left_D'],['right_C'],"left_D, right_C"
+2232,75,Male,2232_left.jpg,2232_right.jpg,cataract,cataract,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+2247,73,Male,2247_left.jpg,2247_right.jpg,cataract,cataract，lens dust,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+2248,74,Female,2248_left.jpg,2248_right.jpg,cataract，lens dust,cataract，lens dust,0,0,0,1,0,0,0,0,['C'],1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,['left_C'],['right_C'],"left_C, right_C"
+2262,65,Female,2262_left.jpg,2262_right.jpg,cataract,mild nonproliferative retinopathy,0,1,0,1,0,0,0,0,['D'],2,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,['left_C'],['right_D'],"left_C, right_D"
+2333,30,Female,2333_left.jpg,2333_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2334,63,Female,2334_left.jpg,2334_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2335,55,Female,2335_left.jpg,2335_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2337,61,Female,2337_left.jpg,2337_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2341,69,Female,2341_left.jpg,2341_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2354,33,Female,2354_left.jpg,2354_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2389,64,Male,2389_left.jpg,2389_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2404,36,Male,2404_left.jpg,2404_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2409,52,Male,2409_left.jpg,2409_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2410,61,Female,2410_left.jpg,2410_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2419,69,Female,2419_left.jpg,2419_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2432,45,Female,2432_left.jpg,2432_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2435,28,Male,2435_left.jpg,2435_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2440,59,Female,2440_left.jpg,2440_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2447,34,Female,2447_left.jpg,2447_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2449,48,Female,2449_left.jpg,2449_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2454,65,Female,2454_left.jpg,2454_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2471,56,Female,2471_left.jpg,2471_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2475,53,Male,2475_left.jpg,2475_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2476,70,Female,2476_left.jpg,2476_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2489,50,Male,2489_left.jpg,2489_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2503,64,Female,2503_left.jpg,2503_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2506,66,Female,2506_left.jpg,2506_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2514,62,Male,2514_left.jpg,2514_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2523,53,Male,2523_left.jpg,2523_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2524,59,Male,2524_left.jpg,2524_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2537,56,Male,2537_left.jpg,2537_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2538,58,Male,2538_left.jpg,2538_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2548,49,Male,2548_left.jpg,2548_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2549,46,Male,2549_left.jpg,2549_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2586,53,Female,2586_left.jpg,2586_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2596,63,Female,2596_left.jpg,2596_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2605,64,Male,2605_left.jpg,2605_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2611,70,Female,2611_left.jpg,2611_right.jpg,lens dust，normal fundus,normal fundus，lens dust,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2619,73,Female,2619_left.jpg,2619_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2632,63,Male,2632_left.jpg,2632_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2633,62,Female,2633_left.jpg,2633_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2642,25,Male,2642_left.jpg,2642_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2646,50,Female,2646_left.jpg,2646_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2647,43,Male,2647_left.jpg,2647_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2651,55,Female,2651_left.jpg,2651_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2658,48,Male,2658_left.jpg,2658_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2683,57,Male,2683_left.jpg,2683_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2688,47,Male,2688_left.jpg,2688_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2696,50,Male,2696_left.jpg,2696_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2701,56,Female,2701_left.jpg,2701_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2706,56,Male,2706_left.jpg,2706_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2716,62,Female,2716_left.jpg,2716_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2720,65,Female,2720_left.jpg,2720_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2724,75,Male,2724_left.jpg,2724_right.jpg,normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2731,69,Female,2731_left.jpg,2731_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2732,43,Female,2732_left.jpg,2732_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2740,55,Male,2740_left.jpg,2740_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2746,62,Male,2746_left.jpg,2746_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2753,70,Male,2753_left.jpg,2753_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2764,48,Female,2764_left.jpg,2764_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2774,71,Female,2774_left.jpg,2774_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2782,64,Female,2782_left.jpg,2782_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2814,62,Male,2814_left.jpg,2814_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2833,84,Female,2833_left.jpg,2833_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2841,78,Male,2841_left.jpg,2841_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2846,87,Male,2846_left.jpg,2846_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2853,69,Female,2853_left.jpg,2853_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2857,55,Female,2857_left.jpg,2857_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2858,50,Female,2858_left.jpg,2858_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2868,53,Female,2868_left.jpg,2868_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2873,35,Male,2873_left.jpg,2873_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2876,67,Female,2876_left.jpg,2876_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2879,53,Male,2879_left.jpg,2879_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2883,72,Male,2883_left.jpg,2883_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2892,72,Male,2892_left.jpg,2892_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2899,55,Female,2899_left.jpg,2899_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2910,75,Male,2910_left.jpg,2910_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2917,48,Male,2917_left.jpg,2917_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2930,66,Female,2930_left.jpg,2930_right.jpg,lens dust，normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2941,55,Male,2941_left.jpg,2941_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2949,33,Male,2949_left.jpg,2949_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2953,47,Male,2953_left.jpg,2953_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2956,49,Male,2956_left.jpg,2956_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2958,61,Female,2958_left.jpg,2958_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2963,72,Male,2963_left.jpg,2963_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2970,70,Female,2970_left.jpg,2970_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2973,63,Female,2973_left.jpg,2973_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2982,64,Female,2982_left.jpg,2982_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2988,58,Female,2988_left.jpg,2988_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2995,53,Male,2995_left.jpg,2995_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+2996,32,Female,2996_left.jpg,2996_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3000,59,Female,3000_left.jpg,3000_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3002,61,Female,3002_left.jpg,3002_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3003,59,Male,3003_left.jpg,3003_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3008,54,Male,3008_left.jpg,3008_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3009,74,Female,3009_left.jpg,3009_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3014,55,Female,3014_left.jpg,3014_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3023,64,Female,3023_left.jpg,3023_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3034,48,Male,3034_left.jpg,3034_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3048,61,Male,3048_left.jpg,3048_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3058,66,Male,3058_left.jpg,3058_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3063,53,Male,3063_left.jpg,3063_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3065,60,Male,3065_left.jpg,3065_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3071,67,Male,3071_left.jpg,3071_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3080,76,Male,3080_left.jpg,3080_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3083,66,Male,3083_left.jpg,3083_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3092,44,Female,3092_left.jpg,3092_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3097,58,Male,3097_left.jpg,3097_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3099,61,Female,3099_left.jpg,3099_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3102,43,Male,3102_left.jpg,3102_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3105,60,Female,3105_left.jpg,3105_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3116,68,Female,3116_left.jpg,3116_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3122,49,Female,3122_left.jpg,3122_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3128,43,Female,3128_left.jpg,3128_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3130,75,Male,3130_left.jpg,3130_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3134,33,Male,3134_left.jpg,3134_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3136,45,Male,3136_left.jpg,3136_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3155,48,Female,3155_left.jpg,3155_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3176,64,Female,3176_left.jpg,3176_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3183,52,Male,3183_left.jpg,3183_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3194,47,Male,3194_left.jpg,3194_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3199,36,Male,3199_left.jpg,3199_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3204,62,Male,3204_left.jpg,3204_right.jpg,normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3207,47,Female,3207_left.jpg,3207_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3211,35,Female,3211_left.jpg,3211_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3219,69,Male,3219_left.jpg,3219_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3227,52,Male,3227_left.jpg,3227_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3247,64,Female,3247_left.jpg,3247_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3252,70,Female,3252_left.jpg,3252_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3259,54,Female,3259_left.jpg,3259_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3266,57,Female,3266_left.jpg,3266_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3274,39,Female,3274_left.jpg,3274_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3282,54,Female,3282_left.jpg,3282_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3283,63,Female,3283_left.jpg,3283_right.jpg,normal fundus,normal fundus，lens dust,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3291,61,Female,3291_left.jpg,3291_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3295,54,Male,3295_left.jpg,3295_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3296,61,Male,3296_left.jpg,3296_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3299,57,Male,3299_left.jpg,3299_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3300,60,Female,3300_left.jpg,3300_right.jpg,normal fundus，lens dust,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3302,56,Male,3302_left.jpg,3302_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3303,29,Female,3303_left.jpg,3303_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3311,49,Male,3311_left.jpg,3311_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3317,47,Male,3317_left.jpg,3317_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3327,68,Male,3327_left.jpg,3327_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3350,30,Male,3350_left.jpg,3350_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3352,57,Female,3352_left.jpg,3352_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3368,55,Female,3368_left.jpg,3368_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3370,50,Female,3370_left.jpg,3370_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3375,54,Male,3375_left.jpg,3375_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3377,72,Male,3377_left.jpg,3377_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3391,46,Male,3391_left.jpg,3391_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3407,52,Male,3407_left.jpg,3407_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3415,70,Female,3415_left.jpg,3415_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3424,24,Female,3424_left.jpg,3424_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3431,51,Female,3431_left.jpg,3431_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3432,76,Female,3432_left.jpg,3432_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3433,34,Male,3433_left.jpg,3433_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3437,42,Female,3437_left.jpg,3437_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+3938,59,Female,3938_left.jpg,3938_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+3947,62,Male,3947_left.jpg,3947_right.jpg,moderate non proliferative retinopathy,low image quality,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_D'],[],left_D
+3957,73,Male,3957_left.jpg,3957_right.jpg,moderate non proliferative retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+3972,66,Male,3972_left.jpg,3972_right.jpg,severe nonproliferative retinopathy,severe nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+3991,69,Female,3991_left.jpg,3991_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+3992,63,Male,3992_left.jpg,3992_right.jpg,mild nonproliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4013,46,Male,4013_left.jpg,4013_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4041,57,Female,4041_left.jpg,4041_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4045,68,Female,4045_left.jpg,4045_right.jpg,mild nonproliferative retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4072,60,Female,4072_left.jpg,4072_right.jpg,moderate non proliferative retinopathy，hypertensive retinopathy,moderate non proliferative retinopathy，hypertensive retinopathy,0,1,0,0,0,1,0,0,['D'],2,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,"['left_D', 'left_H']","['right_D', 'right_H']","left_D, left_H, right_D, right_H"
+4082,71,Female,4082_left.jpg,4082_right.jpg,mild nonproliferative retinopathy,normal fundus,0,1,0,0,0,0,0,0,['N'],1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_D'],['right_N'],"left_D, right_N"
+4086,64,Male,4086_left.jpg,4086_right.jpg,moderate non proliferative retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4097,50,Female,4097_left.jpg,4097_right.jpg,mild nonproliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4100,60,Female,4100_left.jpg,4100_right.jpg,normal fundus,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4101,51,Male,4101_left.jpg,4101_right.jpg,mild nonproliferative retinopathy,normal fundus,0,1,0,0,0,0,0,0,['N'],1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_D'],['right_N'],"left_D, right_N"
+4107,48,Male,4107_left.jpg,4107_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4120,61,Male,4120_left.jpg,4120_right.jpg,severe nonproliferative retinopathy，hypertensive retinopathy,severe nonproliferative retinopathy，hypertensive retinopathy,0,1,0,0,0,1,0,0,['D'],2,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,"['left_D', 'left_H']","['right_D', 'right_H']","left_D, left_H, right_D, right_H"
+4138,49,Male,4138_left.jpg,4138_right.jpg,mild nonproliferative retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4148,48,Female,4148_left.jpg,4148_right.jpg,mild nonproliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4153,64,Female,4153_left.jpg,4153_right.jpg,normal fundus,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4154,63,Female,4154_left.jpg,4154_right.jpg,normal fundus,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4160,51,Male,4160_left.jpg,4160_right.jpg,moderate non proliferative retinopathy,severe nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4164,45,Male,4164_left.jpg,4164_right.jpg,mild nonproliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4175,38,Male,4175_left.jpg,4175_right.jpg,mild nonproliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4184,57,Male,4184_left.jpg,4184_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4186,46,Male,4186_left.jpg,4186_right.jpg,normal fundus,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4190,48,Male,4190_left.jpg,4190_right.jpg,moderate non proliferative retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4193,53,Female,4193_left.jpg,4193_right.jpg,normal fundus,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4207,66,Female,4207_left.jpg,4207_right.jpg,mild nonproliferative retinopathy，hypertensive retinopathy,hypertensive retinopathy,0,1,0,0,0,1,0,0,['H'],2,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,"['left_D', 'left_H']","['right_D', 'right_H']","left_D, left_H, right_D, right_H"
+4209,62,Female,4209_left.jpg,4209_right.jpg,normal fundus,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4210,62,Female,4210_left.jpg,4210_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4211,45,Female,4211_left.jpg,4211_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4212,56,Female,4212_left.jpg,4212_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4216,49,Female,4216_left.jpg,4216_right.jpg,severe nonproliferative retinopathy,severe nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4217,39,Male,4217_left.jpg,4217_right.jpg,severe nonproliferative retinopathy,severe nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4230,67,Male,4230_left.jpg,4230_right.jpg,normal fundus,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4231,59,Female,4231_left.jpg,4231_right.jpg,normal fundus,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4245,56,Male,4245_left.jpg,4245_right.jpg,normal fundus,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4247,56,Female,4247_left.jpg,4247_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4248,62,Female,4248_left.jpg,4248_right.jpg,mild nonproliferative retinopathy,normal fundus,0,1,0,0,0,0,0,0,['N'],1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_D'],['right_N'],"left_D, right_N"
+4249,66,Female,4249_left.jpg,4249_right.jpg,mild nonproliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4251,49,Male,4251_left.jpg,4251_right.jpg,mild nonproliferative retinopathy,normal fundus,0,1,0,0,0,0,0,0,['N'],1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_D'],['right_N'],"left_D, right_N"
+4253,58,Male,4253_left.jpg,4253_right.jpg,normal fundus,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4261,35,Male,4261_left.jpg,4261_right.jpg,normal fundus,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4286,53,Male,4286_left.jpg,4286_right.jpg,moderate non proliferative retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4296,61,Female,4296_left.jpg,4296_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4299,52,Female,4299_left.jpg,4299_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4301,47,Female,4301_left.jpg,4301_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4310,56,Male,4310_left.jpg,4310_right.jpg,severe nonproliferative retinopathy,severe nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4311,67,Female,4311_left.jpg,4311_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4323,69,Male,4323_left.jpg,4323_right.jpg,moderate non proliferative retinopathy,severe nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4330,57,Female,4330_left.jpg,4330_right.jpg,normal fundus,mild nonproliferative retinopathy，dry age-related macular degeneration,0,1,0,0,1,0,0,0,['D'],2,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,['left_N'],"['right_D', 'right_A']","left_N, right_D, right_A"
+4335,66,Female,4335_left.jpg,4335_right.jpg,moderate non proliferative retinopathy,normal fundus,0,1,0,0,0,0,0,0,['N'],1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_D'],['right_N'],"left_D, right_N"
+4341,50,Male,4341_left.jpg,4341_right.jpg,severe nonproliferative retinopathy,severe nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4349,46,Male,4349_left.jpg,4349_right.jpg,mild nonproliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4352,60,Female,4352_left.jpg,4352_right.jpg,normal fundus,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4353,47,Male,4353_left.jpg,4353_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4354,39,Male,4354_left.jpg,4354_right.jpg,moderate non proliferative retinopathy,normal fundus,0,1,0,0,0,0,0,0,['N'],1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_D'],['right_N'],"left_D, right_N"
+4360,54,Female,4360_left.jpg,4360_right.jpg,normal fundus,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4393,50,Male,4393_left.jpg,4393_right.jpg,severe nonproliferative retinopathy,severe nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4394,56,Male,4394_left.jpg,4394_right.jpg,mild nonproliferative retinopathy,low image quality,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,['left_D'],[],left_D
+4402,64,Male,4402_left.jpg,4402_right.jpg,severe nonproliferative retinopathy,severe nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4406,63,Male,4406_left.jpg,4406_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4410,45,Male,4410_left.jpg,4410_right.jpg,normal fundus,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4414,73,Female,4414_left.jpg,4414_right.jpg,normal fundus,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4438,56,Male,4438_left.jpg,4438_right.jpg,normal fundus,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4444,61,Male,4444_left.jpg,4444_right.jpg,mild nonproliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4453,42,Female,4453_left.jpg,4453_right.jpg,mild nonproliferative retinopathy,normal fundus,0,1,0,0,0,0,0,0,['N'],1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_D'],['right_N'],"left_D, right_N"
+4456,54,Female,4456_left.jpg,4456_right.jpg,mild nonproliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4466,59,Male,4466_left.jpg,4466_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4477,53,Male,4477_left.jpg,4477_right.jpg,mild nonproliferative retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4478,51,Male,4478_left.jpg,4478_right.jpg,hypertensive retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,1,0,0,['D'],2,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,"['left_D', 'left_H']",['right_D'],"left_D, left_H, right_D"
+4487,55,Female,4487_left.jpg,4487_right.jpg,normal fundus,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4491,43,Female,4491_left.jpg,4491_right.jpg,severe proliferative diabetic retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4496,53,Female,4496_left.jpg,4496_right.jpg,normal fundus,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_N'],['right_D'],"left_N, right_D"
+4530,43,Male,4530_left.jpg,4530_right.jpg,severe nonproliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4546,71,Female,4546_left.jpg,4546_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4550,51,Male,4550_left.jpg,4550_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4553,62,Female,4553_left.jpg,4553_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4557,53,Female,4557_left.jpg,4557_right.jpg,mild nonproliferative retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4560,65,Female,4560_left.jpg,4560_right.jpg,severe nonproliferative retinopathy,severe nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4564,50,Male,4564_left.jpg,4564_right.jpg,moderate non proliferative retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4571,51,Male,4571_left.jpg,4571_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,['N'],1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_N'],['right_N'],"left_N, right_N"
+4580,68,Male,4580_left.jpg,4580_right.jpg,no fundus image,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,[],['right_D'],right_D
+4597,54,Female,4597_left.jpg,4597_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4605,36,Female,4605_left.jpg,4605_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4609,46,Male,4609_left.jpg,4609_right.jpg,moderate non proliferative retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4632,46,Male,4632_left.jpg,4632_right.jpg,severe nonproliferative retinopathy,severe nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4636,54,Male,4636_left.jpg,4636_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4673,85,Male,4673_left.jpg,4673_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4675,53,Male,4675_left.jpg,4675_right.jpg,moderate non proliferative retinopathy,moderate non proliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4678,54,Male,4678_left.jpg,4678_right.jpg,mild nonproliferative retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
+4689,54,Male,4689_left.jpg,4689_right.jpg,mild nonproliferative retinopathy,normal fundus,0,1,0,0,0,0,0,0,['N'],1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,['left_D'],['right_N'],"left_D, right_N"
+4690,57,Male,4690_left.jpg,4690_right.jpg,mild nonproliferative retinopathy,mild nonproliferative retinopathy,0,1,0,0,0,0,0,0,['D'],1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,['left_D'],['right_D'],"left_D, right_D"
