@@ -1,0 +1,224 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Eye Disease Screening — Clinical Suite</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="/static/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <main class="clinical-main-bg relative overflow-hidden min-h-screen w-full flex flex-col items-center justify-center px-gutter-md py-section md:px-gutter-lg">
+
+    <!-- Doctor & Ophthalmology Clinical Background Layer -->
+    <div aria-hidden="true" class="pointer-events-none absolute inset-0 z-0 overflow-hidden">
+      <!-- Clinical diagnostic grid -->
+      <svg class="w-full h-full opacity-[0.06] text-light-primary" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="clinical-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="currentColor" stroke-width="1"></path>
+            <path d="M 24 20 L 24 28 M 20 24 L 28 24" fill="none" stroke="currentColor" stroke-width="1.2"></path>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#clinical-grid)"></rect>
+      </svg>
+
+      <!-- Soft surgical-teal clinical ambient glows -->
+      <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-light-primary-container opacity-60 blur-3xl"></div>
+      <div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-light-surface-container-high opacity-60 blur-3xl"></div>
+
+      <!-- Left side Medical Cross & Stethoscope Seal -->
+      <svg class="hidden md:block absolute top-14 left-10 w-56 h-56 text-light-secondary opacity-[0.11]" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="78" y="28" width="44" height="144" rx="10" stroke="currentColor" stroke-width="3"></rect>
+        <rect x="28" y="78" width="144" height="44" rx="10" stroke="currentColor" stroke-width="3"></rect>
+        <circle cx="100" cy="100" r="88" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 6"></circle>
+      </svg>
+
+      <!-- Right side Ophthalmology Eye & Optical Reticle -->
+      <svg class="hidden md:block absolute bottom-14 right-10 w-64 h-64 text-light-primary opacity-[0.09]" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M24 120C48 76 84 56 120 56C156 56 192 76 216 120C192 164 156 184 120 184C84 184 48 164 24 120Z" stroke="currentColor" stroke-width="3"></path>
+        <circle cx="120" cy="120" r="38" stroke="currentColor" stroke-width="3"></circle>
+        <circle cx="120" cy="120" r="16" stroke="currentColor" stroke-width="2.5"></circle>
+        <circle cx="120" cy="120" r="64" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 5"></circle>
+        <path d="M120 24V44M120 196V216M24 120H44M196 120H216" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+      </svg>
+
+      <!-- ECG / Diagnostic Pulse Line -->
+      <svg class="hidden md:block absolute top-10 right-16 w-48 h-16 text-light-secondary opacity-[0.14]" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 30 H45 L58 12 L72 48 L86 20 L98 36 L110 30 H200" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+    </div>
+
+    <div class="relative z-10 w-full max-w-3xl flex flex-col items-center gap-gutter-lg">
+
+      <!-- 1. Top Header: Clinical Doctor Theme -->
+      <header class="w-full text-center flex flex-col items-center gap-gutter-sm anim-fade-up">
+        <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant shadow-sm text-light-primary">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" aria-hidden="true"></span>
+          <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">stethoscope</span>
+          <span class="font-label text-label-sm tracking-wide uppercase font-semibold">Ophthalmology Clinical Suite</span>
+        </div>
+        <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance">AI Eye Disease Screening</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-lg">Fundus-image screening with a ResNet50 model. Upload Left (OS) and Right (OD) retinal fundus photos (JPG, JPEG, PNG) to detect common eye conditions.</p>
+      </header>
+
+      <!-- 2 & 3. Side-by-Side Left Eye & Right Eye Upload Sections -->
+      <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+        <!-- 2. Left Eye Upload Section -->
+        <section aria-labelledby="left-eye-heading" class="w-full h-full anim-fade-up anim-delay-1">
+          <article id="left-eye-card" class="clinical-card upload-card w-full h-full rounded-xl bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between items-center gap-gutter-md text-center transition-all duration-state-change ease-state-change hover:border-light-secondary">
+            <header class="w-full flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-sm bg-light-primary-container text-light-on-primary-container font-mono text-label-sm font-semibold">OS</span>
+                <h2 id="left-eye-heading" class="font-headline text-title-md text-light-primary">Left Eye</h2>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant bg-light-surface-container-low px-2 py-0.5 rounded border border-light-outline-variant">JPG • PNG</span>
+            </header>
+
+            <input id="left-eye-input" type="file" accept=".jpg,.jpeg,.png,image/jpeg,image/png" class="sr-only">
+
+            <div id="left-eye-placeholder" class="relative overflow-hidden w-full flex-1 min-h-44 rounded-lg bg-light-surface-container-low border border-dashed border-light-outline-variant p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm">
+              <div class="scan-beam absolute inset-x-0 top-0 h-12 bg-gradient-to-b from-transparent via-light-secondary/25 to-transparent border-b-2 border-light-secondary"></div>
+              <div class="relative w-12 h-12 flex items-center justify-center">
+                <span class="reticle-ring absolute inset-0 rounded-full border border-dashed border-light-secondary"></span>
+                <span class="material-symbols-outlined text-headline-lg text-light-secondary" aria-hidden="true">visibility</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">No left eye scan selected</p>
+            </div>
+
+            <div id="left-eye-preview-box" hidden class="relative overflow-hidden w-full flex-1 rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col items-center justify-center gap-gutter-sm">
+              <div class="scan-beam absolute inset-x-0 top-0 h-12 bg-gradient-to-b from-transparent via-light-secondary/30 to-transparent border-b-2 border-light-secondary z-10"></div>
+              <div class="relative w-full flex justify-center">
+                <img id="left-eye-preview-img" src="" alt="Left eye preview" class="max-h-48 w-auto max-w-full rounded-md object-contain">
+                <button id="left-eye-clear" type="button" aria-label="Remove left eye image" class="absolute top-gutter-xs right-gutter-xs inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface text-light-primary border border-light-outline-variant shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-error-container hover:text-light-error focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+                </button>
+              </div>
+              <span id="left-eye-filename" class="font-mono text-mono-md text-light-on-surface-variant truncate max-w-full"></span>
+            </div>
+
+            <footer class="w-full flex justify-center">
+              <button id="left-eye-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant font-label text-label-lg transition-all duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-primary-container hover:border-light-secondary active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary focus-visible:ring-offset-2">
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">upload</span>
+                <span>Upload Left Fundus Image</span>
+              </button>
+            </footer>
+          </article>
+        </section>
+
+        <!-- 3. Right Eye Upload Section -->
+        <section aria-labelledby="right-eye-heading" class="w-full h-full anim-fade-up anim-delay-2">
+          <article id="right-eye-card" class="clinical-card upload-card w-full h-full rounded-xl bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between items-center gap-gutter-md text-center transition-all duration-state-change ease-state-change hover:border-light-secondary">
+            <header class="w-full flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-sm bg-light-primary-container text-light-on-primary-container font-mono text-label-sm font-semibold">OD</span>
+                <h2 id="right-eye-heading" class="font-headline text-title-md text-light-primary">Right Eye</h2>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant bg-light-surface-container-low px-2 py-0.5 rounded border border-light-outline-variant">JPG • PNG</span>
+            </header>
+
+            <input id="right-eye-input" type="file" accept=".jpg,.jpeg,.png,image/jpeg,image/png" class="sr-only">
+
+            <div id="right-eye-placeholder" class="relative overflow-hidden w-full flex-1 min-h-44 rounded-lg bg-light-surface-container-low border border-dashed border-light-outline-variant p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm">
+              <div class="scan-beam absolute inset-x-0 top-0 h-12 bg-gradient-to-b from-transparent via-light-secondary/25 to-transparent border-b-2 border-light-secondary"></div>
+              <div class="relative w-12 h-12 flex items-center justify-center">
+                <span class="reticle-ring absolute inset-0 rounded-full border border-dashed border-light-secondary"></span>
+                <span class="material-symbols-outlined text-headline-lg text-light-secondary" aria-hidden="true">visibility</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">No right eye scan selected</p>
+            </div>
+
+            <div id="right-eye-preview-box" hidden class="relative overflow-hidden w-full flex-1 rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col items-center justify-center gap-gutter-sm">
+              <div class="scan-beam absolute inset-x-0 top-0 h-12 bg-gradient-to-b from-transparent via-light-secondary/30 to-transparent border-b-2 border-light-secondary z-10"></div>
+              <div class="relative w-full flex justify-center">
+                <img id="right-eye-preview-img" src="" alt="Right eye preview" class="max-h-48 w-auto max-w-full rounded-md object-contain">
+                <button id="right-eye-clear" type="button" aria-label="Remove right eye image" class="absolute top-gutter-xs right-gutter-xs inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface text-light-primary border border-light-outline-variant shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-error-container hover:text-light-error focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+                </button>
+              </div>
+              <span id="right-eye-filename" class="font-mono text-mono-md text-light-on-surface-variant truncate max-w-full"></span>
+            </div>
+
+            <footer class="w-full flex justify-center">
+              <button id="right-eye-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant font-label text-label-lg transition-all duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-primary-container hover:border-light-secondary active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary focus-visible:ring-offset-2">
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">upload</span>
+                <span>Upload Right Fundus Image</span>
+              </button>
+            </footer>
+          </article>
+        </section>
+
+      </div>
+
+      <!-- 4. View Result Button -->
+      <div class="w-full flex flex-col items-center gap-gutter-sm anim-fade-up anim-delay-3">
+        <button id="view-result-btn" type="button" class="clinical-btn-primary w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md text-light-on-primary font-label text-label-lg transition-all duration-state-change ease-state-change hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary focus-visible:ring-offset-2 disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:translate-y-0">
+          <span id="view-result-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">biotech</span>
+          <span id="view-result-label">View Result</span>
+        </button>
+
+        <p id="status-message" role="alert" hidden class="font-body text-body-md text-light-error bg-light-error-container/60 border border-light-error/30 px-4 py-2 rounded-md text-center"></p>
+      </div>
+
+      <!-- 5. Result Section -->
+      <section aria-labelledby="result-heading" class="w-full anim-fade-up anim-delay-4">
+        <article id="result-card" class="clinical-result-card w-full rounded-xl bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant/60">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">clinical_notes</span>
+              <h2 id="result-heading" class="font-headline text-title-md text-light-primary">Diagnostic Result</h2>
+            </div>
+            <span id="result-badge" class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-mono text-label-sm font-semibold">Awaiting scans</span>
+          </header>
+
+          <!-- Medical Scan Processing Loader -->
+          <div id="processing-loader" role="status" aria-live="polite" hidden class="w-full rounded-lg bg-light-surface-container-low border border-light-secondary/30 p-gutter-lg flex flex-col items-center justify-center gap-gutter-md text-center">
+            <div class="relative w-16 h-16 flex items-center justify-center">
+              <span class="loader-pulse-ring absolute inset-0 rounded-full bg-light-primary-container"></span>
+              <span class="loader-spin absolute inset-0 rounded-full border-2 border-dashed border-light-secondary"></span>
+              <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">visibility</span>
+            </div>
+
+            <div class="flex flex-col items-center gap-gutter-xs">
+              <p class="font-headline text-title-md text-light-primary">Analyzing Fundus Images...</p>
+              <p class="font-body text-body-md text-light-on-surface-variant">Running the ResNet50 disease-screening model on OS &amp; OD images</p>
+            </div>
+
+            <div class="w-full max-w-xs h-1.5 rounded-full bg-light-surface-container overflow-hidden">
+              <div class="loader-progress-bar h-full w-1/3 rounded-full bg-light-secondary"></div>
+            </div>
+          </div>
+
+          <div id="result-metrics-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="rounded-lg bg-light-surface-container-low p-gutter-md border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md text-light-on-surface-variant">Left Eye Findings</span>
+                <span class="font-mono text-label-sm text-light-secondary font-semibold">OS</span>
+              </div>
+              <span id="left-eye-result" class="font-headline text-headline-md text-light-primary">--</span>
+              <ul id="left-eye-breakdown" class="flex flex-col gap-gutter-sm"></ul>
+            </div>
+
+            <div class="rounded-lg bg-light-surface-container-low p-gutter-md border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md text-light-on-surface-variant">Right Eye Findings</span>
+                <span class="font-mono text-label-sm text-light-secondary font-semibold">OD</span>
+              </div>
+              <span id="right-eye-result" class="font-headline text-headline-md text-light-primary">--</span>
+              <ul id="right-eye-breakdown" class="flex flex-col gap-gutter-sm"></ul>
+            </div>
+          </div>
+
+          <p class="font-body text-label-sm text-light-on-surface-variant">
+            Screening aid only, not a medical diagnosis. Percentages are model confidence scores; a flagged condition means the score passed the decision threshold. Please consult an ophthalmologist for clinical decisions.
+          </p>
+        </article>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="/static/js/script.js"></script>
+</body></html>
