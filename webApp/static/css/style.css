@@ -1,4 +1,4 @@
-/* Custom styles for AI Eye Disease Screening */
+/* Custom styles for Ocular Disease Detection */
 .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
   display: inline-block;
   width: 1em;
@@ -118,3 +118,24 @@
   }
 }
   
+
+/* Workspace layout: inputs only (centered) until a result is requested,
+   then inputs and the result panel sit side by side on large screens. */
+.workspace {
+  width: 100%;
+  max-width: 48rem;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+  transition: max-width 0.4s cubic-bezier(0.2, 0, 0, 1);
+}
+@media (min-width: 1024px) {
+  .workspace.has-result {
+    max-width: 72rem;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  }
+}
+
+/* Keep in sync with SCAN_SWEEP_MS in script.js */

@@ -1,8 +1,13 @@
-// Frontend logic for AI Eye Disease Screening
+// Frontend logic for Ocular Disease Detection
 (function () {
   const API_ENDPOINT = '/predict';
   const ALLOWED_TYPES = ['image/jpeg', 'image/png'];
   const ALLOWED_EXTENSIONS = /\.(jpe?g|png)$/i;
+
+  // One scan-beam sweep lasts 1.6s (see .is-analyzing .scan-beam in style.css).
+  // The scan always plays at least 2 full sweeps, however fast the result arrives.
+  const SCAN_SWEEP_MS = 1600;
+  const MIN_SCAN_SWEEPS = 2;
 
   const state = {
     leftFile: null,
@@ -36,7 +41,9 @@
   const statusMessage = document.getElementById('status-message');
   const resultBadge = document.getElementById('result-badge');
   const processingLoader = document.getElementById('processing-loader');
-  const resultMetricsGrid = document.getElementById('result-metrics-grid');
+  const resultContent = document.getElementById('result-content');
+  const resultSection = document.getElementById('result-section');
+  const workspace = document.getElementById('workspace');
   const leftEyeResult = document.getElementById('left-eye-result');
   const rightEyeResult = document.getElementById('right-eye-result');
   const leftEyeBreakdown = document.getElementById('left-eye-breakdown');
@@ -124,7 +131,7 @@
     rightCard.classList.toggle('is-analyzing', analyzing);
 
     processingLoader.hidden = !analyzing;
-    resultMetricsGrid.hidden = analyzing;
+    resultContent.hidden = analyzing;
 
     if (analyzing) {
       viewResultIcon.textContent = 'hourglass_top';
@@ -176,6 +183,26 @@
     });
   }
 
+  function showResultPanel() {
+    workspace.classList.add('has-result');
+    resultSection.hidden = false;
+    resultSection.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  function hideResultPanel() {
+    resultSection.hidden = true;
+    workspace.classList.remove('has-result');
+  }
+
+  // Resolves once the scan beam has finished at least MIN_SCAN_SWEEPS full sweeps,
+  // and always on a sweep boundary so the beam never stops half-way.
+  function waitForScanSweeps(startedAt) {
+    const elapsed = performance.now() - startedAt;
+    const sweeps = Math.max(MIN_SCAN_SWEEPS, Math.ceil(elapsed / SCAN_SWEEP_MS));
+    const remaining = sweeps * SCAN_SWEEP_MS - elapsed;
+    return new Promise(function (resolve) { setTimeout(resolve, Math.max(0, remaining)); });
+  }
+
   function revealMetric(el, text) {
     el.classList.remove('metric-revealed');
     el.textContent = text;
@@ -205,6 +232,8 @@
       return;
     }
 
+    const startedAt = performance.now();
+    showResultPanel();
     setAnalyzingState(true);
 
     try {
@@ -225,12 +254,15 @@
 
       const payload = await response.json();
 
+      await waitForScanSweeps(startedAt);
+
       revealMetric(leftEyeResult, (payload.left && payload.left.summary) || '--');
       revealMetric(rightEyeResult, (payload.right && payload.right.summary) || '--');
       renderBreakdown(leftEyeBreakdown, payload.left);
       renderBreakdown(rightEyeBreakdown, payload.right);
       resultBadge.textContent = 'Completed';
     } catch (err) {
+      hideResultPanel();
       resultBadge.textContent = 'Error';
       showError(`Could not get results from ${API_ENDPOINT}. Make sure the backend is running (${err.message}).`);
     } finally {
