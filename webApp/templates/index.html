@@ -6,6 +6,9 @@
     <title>Ocular Disease Detection</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <script src="/static/js/tailwind-config.js"></script>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
     <link
       href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@500;600;700&amp;display=swap"
       rel="stylesheet"
@@ -163,10 +166,11 @@
       >
         <!-- 1. Top Header: Clinical Doctor Theme -->
         <header
-          class="w-full text-center flex flex-col items-center gap-gutter-sm anim-fade-up"
+          class="w-full text-center flex flex-col items-center gap-gutter-sm"
         >
           <div
-            class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant shadow-sm text-light-primary"
+            style="--reveal-delay: 0ms"
+            class="reveal inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant shadow-sm text-light-primary"
           >
             <span
               class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"
@@ -183,12 +187,14 @@
             >
           </div>
           <h1
-            class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance"
+            style="--reveal-delay: 120ms"
+            class="reveal font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance"
           >
             Ocular Disease Detection
           </h1>
           <p
-            class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-lg"
+            style="--reveal-delay: 240ms"
+            class="reveal font-body text-body-md text-light-on-surface-variant text-pretty max-w-lg"
           >
             Fundus-image screening with a ResNet50 model. Upload Left (OS) and
             Right (OD) retinal fundus photos (JPG, JPEG, PNG) to detect common
@@ -207,7 +213,8 @@
               <!-- 2. Left Eye Upload Section -->
               <section
                 aria-labelledby="left-eye-heading"
-                class="w-full h-full anim-fade-up anim-delay-1"
+                style="--reveal-delay: 360ms"
+                class="reveal w-full h-full"
               >
                 <article
                   id="left-eye-card"
@@ -321,7 +328,8 @@
               <!-- 3. Right Eye Upload Section -->
               <section
                 aria-labelledby="right-eye-heading"
-                class="w-full h-full anim-fade-up anim-delay-2"
+                style="--reveal-delay: 500ms"
+                class="reveal w-full h-full"
               >
                 <article
                   id="right-eye-card"
@@ -435,7 +443,8 @@
 
             <!-- 4. View Result Button -->
             <div
-              class="w-full flex flex-col items-center gap-gutter-sm anim-fade-up anim-delay-3"
+              style="--reveal-delay: 640ms"
+              class="reveal w-full flex flex-col items-center gap-gutter-sm"
             >
               <button
                 id="view-result-btn"
@@ -609,9 +618,12 @@
         <section
           id="about"
           aria-labelledby="about-heading"
-          class="w-full rounded-xl bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md anim-fade-up"
+          class="reveal m-24 w-full rounded-xl bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md"
         >
-          <div class="flex items-center gap-gutter-xs">
+          <div
+            style="--reveal-delay: 150ms"
+            class="reveal flex items-center gap-gutter-xs"
+          >
             <span
               class="material-symbols-outlined text-title-md text-light-secondary"
               aria-hidden="true"
@@ -624,7 +636,10 @@
               About
             </h2>
           </div>
-          <p class="font-body text-body-md text-light-on-surface-variant">
+          <p
+            style="--reveal-delay: 250ms"
+            class="reveal font-body text-body-md text-light-on-surface-variant"
+          >
             Ocular Disease Detection is an image-processing project that screens
             retinal fundus photographs for common eye conditions. Upload a
             fundus image of each eye and a deep-learning model (ResNet50,
@@ -633,39 +648,50 @@
           </p>
           <div class="flex flex-wrap gap-gutter-sm">
             <span
-              class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
+              style="--reveal-delay: 350ms"
+              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
               >Normal</span
             >
             <span
-              class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
+              style="--reveal-delay: 420ms"
+              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
               >Diabetic Retinopathy</span
             >
             <span
-              class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
+              style="--reveal-delay: 490ms"
+              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
               >Glaucoma</span
             >
             <span
-              class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
+              style="--reveal-delay: 560ms"
+              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
               >Cataract</span
             >
             <span
-              class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
+              style="--reveal-delay: 630ms"
+              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
               >Age-related Macular Degeneration</span
             >
             <span
-              class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
+              style="--reveal-delay: 700ms"
+              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
               >Hypertensive Retinopathy</span
             >
             <span
-              class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
+              style="--reveal-delay: 770ms"
+              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
               >Pathological Myopia</span
             >
             <span
-              class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
+              style="--reveal-delay: 840ms"
+              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
               >Other Abnormalities</span
             >
           </div>
-          <p class="font-body text-label-sm text-light-on-surface-variant">
+          <p
+            style="--reveal-delay: 950ms"
+            class="reveal font-body text-label-sm text-light-on-surface-variant"
+          >
             This tool is for educational and screening support only. It does not
             replace a professional medical examination or diagnosis.
           </p>
@@ -673,7 +699,8 @@
 
         <!-- 7. Copyright -->
         <footer
-          class="w-full pt-gutter-md border-t border-light-outline-variant/60 text-center"
+          style="--reveal-delay: 100ms"
+          class="reveal w-full pt-gutter-md border-t border-light-outline-variant/60 text-center"
         >
           <p class="font-body text-label-sm text-light-on-surface-variant">
             &copy; 2026 Ocular Disease Detection. All rights reserved.
