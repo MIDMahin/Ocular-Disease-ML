@@ -439,3 +439,369 @@ main.clinical-main-bg {
     animation: none;
   }
 }
+
+/* ---------- Result panel: "About the detected conditions" ---------- */
+.result-info-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 8px;
+}
+
+#result-info {
+  padding: 10px;
+  gap: 6px;
+}
+
+.result-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  border: 1px solid #c5dfdd;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.result-info-item-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.result-info-item strong {
+  font-size: 12.5px;
+  line-height: 16px;
+  color: #064e4b;
+}
+
+.result-info-eyes {
+  flex: none;
+  padding: 0 6px;
+  border-radius: 9999px;
+  background: #e6f7f5;
+  font-size: 10px;
+  line-height: 16px;
+  font-weight: 600;
+  color: #064e4b;
+}
+
+.result-info-item p {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 15px;
+  color: #3b5e5c;
+}
+
+/* ---------- Printable report ----------
+   Hidden on screen. When printing (or "Save as PDF") only #print-report is shown. */
+.print-only {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+  }
+
+  main,
+  dialog {
+    display: none !important;
+  }
+
+  .print-only {
+    display: flex;
+  }
+
+  #print-report {
+    flex-direction: column;
+    gap: 4mm;
+    min-height: 255mm;
+    color: #0f2928;
+    font-family: "Radio Canada Big", Arial, Helvetica, sans-serif;
+    font-size: 9.5pt;
+    line-height: 1.35;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  #print-report h1,
+  #print-report h2,
+  #print-report h3,
+  #print-report p {
+    margin: 0;
+  }
+
+  .rpt-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-bottom: 3mm;
+    border-bottom: 2px solid #0d9488;
+  }
+
+  .rpt-title {
+    font-family: "Wix Madefor Display", Arial, Helvetica, sans-serif;
+    font-size: 20pt;
+    line-height: 1.1;
+    font-weight: 700;
+    color: #064e4b;
+  }
+
+  .rpt-subtitle {
+    margin-top: 1mm !important;
+    color: #3b5e5c;
+  }
+
+  .rpt-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.5mm;
+    font-size: 9.5pt;
+  }
+
+  .rpt-section-title {
+    padding-bottom: 1.5mm;
+    border-bottom: 1px solid #c5dfdd;
+    font-size: 9pt;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #0d9488;
+  }
+
+  .rpt-label {
+    font-size: 7.5pt;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #3b5e5c;
+  }
+
+  .rpt-patient {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 6mm;
+  }
+
+  .rpt-field {
+    display: flex;
+    flex-direction: column;
+    gap: 1mm;
+  }
+
+  /* an empty value prints as a blank line to write on */
+  .rpt-value {
+    min-height: 7mm;
+    padding: 1.2mm 1mm 0.5mm;
+    border-bottom: 1px solid #0f2928;
+    font-size: 11pt;
+    font-weight: 600;
+  }
+
+  .rpt-eyes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6mm;
+  }
+
+  .rpt-eye {
+    padding: 3mm;
+    border: 1px solid #c5dfdd;
+    border-radius: 2mm;
+    break-inside: avoid;
+  }
+
+  .rpt-eye-title {
+    margin-bottom: 1.5mm !important;
+    font-size: 12pt;
+    font-weight: 700;
+    color: #064e4b;
+  }
+
+  .rpt-eye-title span {
+    font-size: 9pt;
+    font-weight: 500;
+    color: #3b5e5c;
+  }
+
+  .rpt-eye-top {
+    display: flex;
+    align-items: center;
+    gap: 3mm;
+    margin-bottom: 2.5mm;
+  }
+
+  .rpt-eye-img {
+    flex: none;
+    width: 26mm;
+    height: 26mm;
+    object-fit: contain;
+    background: #000;
+    border-radius: 1.5mm;
+  }
+
+  .rpt-eye-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 1mm;
+    min-width: 0;
+  }
+
+  .rpt-eye-summary strong {
+    font-size: 10.5pt;
+    line-height: 1.25;
+    color: #064e4b;
+  }
+
+  .rpt-file {
+    font-size: 7.5pt;
+    color: #688b88;
+    word-break: break-all;
+  }
+
+  .rpt-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8.5pt;
+  }
+
+  .rpt-table th {
+    padding: 0 1mm 1mm;
+    border-bottom: 1px solid #c5dfdd;
+    text-align: left;
+    font-size: 7.5pt;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #3b5e5c;
+  }
+
+  .rpt-table td {
+    padding: 1mm 1mm;
+    border-bottom: 1px solid #e2f3f1;
+    vertical-align: middle;
+  }
+
+  .rpt-table tr.is-detected td {
+    background: #e6f7f5;
+    font-weight: 700;
+    color: #064e4b;
+  }
+
+  .rpt-table th:nth-child(1) {
+    width: 50%;
+  }
+
+  .rpt-table th:nth-child(3) {
+    width: 17%;
+  }
+
+  .rpt-conf {
+    display: flex;
+    align-items: center;
+    gap: 2mm;
+  }
+
+  .rpt-bar {
+    flex: 1;
+    height: 1.6mm;
+    overflow: hidden;
+    background: #e2f3f1;
+    border-radius: 1mm;
+  }
+
+  .rpt-bar i {
+    display: block;
+    height: 100%;
+    background: #9fc5c1;
+  }
+
+  .rpt-table tr.is-detected .rpt-bar i {
+    background: #0d9488;
+  }
+
+  .rpt-pct {
+    min-width: 9mm;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* conditions + method note + signature stay together; if they do not fit on the
+     first page they all move to the next page, and the signature sits at the bottom */
+  .rpt-tail {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 4mm;
+    break-inside: avoid;
+  }
+
+  .rpt-conditions {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .rpt-cond {
+    display: grid;
+    grid-template-columns: 42mm 1fr;
+    gap: 4mm;
+    padding: 1.2mm 0;
+    border-bottom: 1px solid #e2f3f1;
+    break-inside: avoid;
+  }
+
+  .rpt-cond-name {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4mm;
+    font-size: 9pt;
+    font-weight: 700;
+    color: #064e4b;
+  }
+
+  .rpt-cond-eyes {
+    font-size: 7.5pt;
+    font-weight: 500;
+    color: #688b88;
+  }
+
+  .rpt-cond-text {
+    font-size: 8.2pt;
+    color: #0f2928;
+  }
+
+  .rpt-note {
+    padding-left: 3mm;
+    border-left: 2px solid #0d9488;
+    font-size: 8pt;
+    color: #3b5e5c;
+  }
+
+  /* doctor's signature always sits at the bottom of the page */
+  .rpt-sign {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr;
+    gap: 8mm;
+    margin-top: auto;
+    padding-top: 5mm;
+    break-inside: avoid;
+  }
+
+  .rpt-sign-box {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5mm;
+  }
+
+  .rpt-sign-line {
+    height: 12mm;
+    border-bottom: 1px solid #0f2928;
+  }
+}
