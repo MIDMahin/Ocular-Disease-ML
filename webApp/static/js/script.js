@@ -42,6 +42,9 @@
   const SCAN_SWEEP_MS = 1600;
   const MIN_SCAN_SWEEPS = 2;
 
+  // Shown in the printed report. Keep equal to THRESHOLD in app.py (0.5 = 50%).
+  const DECISION_THRESHOLD_TEXT = "50%";
+
   const state = {
     leftFile: null,
     rightFile: null,
@@ -49,6 +52,9 @@
     rightUrl: null,
     isAnalyzing: false,
   };
+
+  // data of the last finished analysis (used by the printable report)
+  let lastReport = null;
 
   const leftCard = document.getElementById("left-eye-card");
   const leftInput = document.getElementById("left-eye-input");
@@ -81,6 +87,16 @@
   const rightEyeResult = document.getElementById("right-eye-result");
   const leftEyeBreakdown = document.getElementById("left-eye-breakdown");
   const rightEyeBreakdown = document.getElementById("right-eye-breakdown");
+
+  const resultInfoList = document.getElementById("result-info-list");
+
+  const printBtn = document.getElementById("print-report-btn");
+  const patientDialog = document.getElementById("patient-dialog");
+  const patientForm = document.getElementById("patient-form");
+  const patientCancel = document.getElementById("patient-cancel");
+  const patientName = document.getElementById("patient-name");
+  const patientAge = document.getElementById("patient-age");
+  const patientSex = document.getElementById("patient-sex");
 
   function showError(msg) {
     statusMessage.textContent = msg;
@@ -171,6 +187,7 @@
     resultContent.hidden = analyzing;
 
     if (analyzing) {
+      printBtn.hidden = true;
       viewResultIcon.textContent = "hourglass_top";
       viewResultLabel.textContent = "Analyzing Scans...";
       resultBadge.textContent = "Processing";
@@ -222,6 +239,92 @@
     });
   }
 
+  // ---------- Condition descriptions ----------
+  // The text lives in the About section of index.html (data-condition cards),
+  // so it only has to be edited in one place.
+  function getConditionInfo(code) {
+    const el = document.querySelector(
+      '[data-condition="' + code + '"] .condition-desc',
+    );
+    return el ? el.textContent.replace(/\s+/g, " ").trim() : "";
+  }
+
+  function eyesLabel(eyes) {
+    if (eyes.length === 2) return "Both eyes";
+    return eyes[0] === "OS" ? "Left eye (OS)" : "Right eye (OD)";
+  }
+
+  // distinct detected conditions of both eyes, most confident first
+  function collectDetected(data) {
+    const found = {};
+    [
+      ["left", "OS"],
+      ["right", "OD"],
+    ].forEach(function (pair) {
+      const eye = data && data[pair[0]];
+      if (!eye || !Array.isArray(eye.predictions)) return;
+      eye.predictions.forEach(function (item) {
+        if (!item.detected) return;
+        if (!found[item.code]) {
+          found[item.code] = {
+            code: item.code,
+            label: item.label,
+            eyes: [],
+            best: 0,
+          };
+        }
+        found[item.code].eyes.push(pair[1]);
+        found[item.code].best = Math.max(found[item.code].best, item.probability);
+      });
+    });
+    return Object.keys(found)
+      .map(function (code) {
+        const entry = found[code];
+        entry.text = getConditionInfo(code);
+        return entry;
+      })
+      .sort(function (a, b) {
+        return b.best - a.best;
+      });
+  }
+
+  const NO_FINDING_TEXT =
+    "No condition passed the decision threshold. This does not rule out eye disease; please see an ophthalmologist if you have symptoms.";
+
+  function renderConditionInfo(listEl, detected) {
+    listEl.replaceChildren();
+
+    if (detected.length === 0) {
+      const li = document.createElement("li");
+      li.className = "result-info-item";
+      const p = document.createElement("p");
+      p.textContent = NO_FINDING_TEXT;
+      li.appendChild(p);
+      listEl.appendChild(li);
+      return;
+    }
+
+    detected.forEach(function (entry) {
+      const li = document.createElement("li");
+      li.className = "result-info-item";
+
+      const head = document.createElement("div");
+      head.className = "result-info-item-head";
+      const name = document.createElement("strong");
+      name.textContent = entry.label;
+      const eyes = document.createElement("span");
+      eyes.className = "result-info-eyes";
+      eyes.textContent = eyesLabel(entry.eyes);
+      head.append(name, eyes);
+
+      const p = document.createElement("p");
+      p.textContent = entry.text;
+
+      li.append(head, p);
+      listEl.appendChild(li);
+    });
+  }
+
   function showResultPanel() {
     workspace.classList.add("has-result");
     resultSection.hidden = false;
@@ -259,6 +362,181 @@
     void el.offsetWidth;
     el.classList.add("metric-revealed");
   }
+
+  // ---------- Printable report ----------
+  function formatReportDate(date) {
+    return date.toLocaleString("en-GB", {
+      day: "2-digit",
+      month: "short",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+    });
+  }
+
+  function reportCell(text, className) {
+    const td = document.createElement("td");
+    td.textContent = text;
+    if (className) td.className = className;
+    return td;
+  }
+
+  function fillReportEye(side, eyeData, imageUrl, fileName) {
+    document.getElementById("report-" + side + "-img").src = imageUrl;
+    document.getElementById("report-" + side + "-file").textContent = fileName;
+    document.getElementById("report-" + side + "-summary").textContent =
+      (eyeData && eyeData.summary) || "--";
+
+    const body = document.getElementById("report-" + side + "-body");
+    body.replaceChildren();
+    if (!eyeData || !Array.isArray(eyeData.predictions)) return;
+
+    eyeData.predictions.forEach(function (item) {
+      const pct = Math.round(item.probability * 1000) / 10;
+      const tr = document.createElement("tr");
+      if (item.detected) tr.className = "is-detected";
+
+      const confCell = document.createElement("td");
+      const conf = document.createElement("div");
+      conf.className = "rpt-conf";
+      const bar = document.createElement("div");
+      bar.className = "rpt-bar";
+      const fill = document.createElement("i");
+      fill.style.width = Math.max(pct, 1) + "%";
+      bar.appendChild(fill);
+      const value = document.createElement("span");
+      value.className = "rpt-pct";
+      value.textContent = pct.toFixed(1) + "%";
+      conf.append(bar, value);
+      confCell.appendChild(conf);
+
+      tr.append(
+        reportCell(item.label),
+        confCell,
+        reportCell(item.detected ? "Detected" : "\u2013"),
+      );
+      body.appendChild(tr);
+    });
+  }
+
+  function fillReportConditions(detected) {
+    const box = document.getElementById("report-conditions");
+    box.replaceChildren();
+
+    if (detected.length === 0) {
+      const row = document.createElement("div");
+      row.className = "rpt-cond";
+      const label = document.createElement("div");
+      label.className = "rpt-cond-name";
+      label.textContent = "No condition detected";
+      const text = document.createElement("div");
+      text.className = "rpt-cond-text";
+      text.textContent = NO_FINDING_TEXT;
+      row.append(label, text);
+      box.appendChild(row);
+      return;
+    }
+
+    detected.forEach(function (entry) {
+      const row = document.createElement("div");
+      row.className = "rpt-cond";
+
+      const label = document.createElement("div");
+      label.className = "rpt-cond-name";
+      const name = document.createElement("span");
+      name.textContent = entry.label;
+      const eyes = document.createElement("span");
+      eyes.className = "rpt-cond-eyes";
+      eyes.textContent = eyesLabel(entry.eyes);
+      label.append(name, eyes);
+
+      const text = document.createElement("div");
+      text.className = "rpt-cond-text";
+      text.textContent = entry.text;
+
+      row.append(label, text);
+      box.appendChild(row);
+    });
+  }
+
+  function fillReport(patient) {
+    document.getElementById("report-date").textContent = formatReportDate(
+      lastReport.createdAt,
+    );
+    document.getElementById("report-name").textContent = patient.name;
+    document.getElementById("report-age").textContent = patient.age
+      ? patient.age + " years"
+      : "";
+    document.getElementById("report-sex").textContent = patient.sex;
+    document.getElementById("report-threshold").textContent =
+      DECISION_THRESHOLD_TEXT;
+
+    fillReportEye(
+      "left",
+      lastReport.data.left,
+      lastReport.leftUrl,
+      lastReport.leftName,
+    );
+    fillReportEye(
+      "right",
+      lastReport.data.right,
+      lastReport.rightUrl,
+      lastReport.rightName,
+    );
+    fillReportConditions(collectDetected(lastReport.data));
+  }
+
+  async function printReport(patient) {
+    if (!lastReport) return;
+    fillReport(patient);
+
+    // make sure both fundus images are ready before the print preview opens
+    const images = [
+      document.getElementById("report-left-img"),
+      document.getElementById("report-right-img"),
+    ];
+    await Promise.all(
+      images.map(function (img) {
+        return img.decode ? img.decode().catch(function () {}) : Promise.resolve();
+      }),
+    );
+
+    // the browser uses the page title as the default PDF file name
+    const previousTitle = document.title;
+    const day = lastReport.createdAt.toISOString().slice(0, 10);
+    document.title = "Ocular Report - " + (patient.name || "Patient") + " - " + day;
+    function restoreTitle() {
+      document.title = previousTitle;
+      window.removeEventListener("afterprint", restoreTitle);
+    }
+    window.addEventListener("afterprint", restoreTitle);
+
+    window.print();
+  }
+
+  printBtn.addEventListener("click", function () {
+    if (!lastReport) return;
+    if (typeof patientDialog.showModal === "function") {
+      patientDialog.showModal();
+      patientName.focus();
+    } else {
+      printReport({ name: "", age: "", sex: "" });
+    }
+  });
+
+  patientCancel.addEventListener("click", function () {
+    patientDialog.close();
+  });
+
+  patientForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    patientDialog.close();
+    printReport({
+      name: patientName.value.trim(),
+      age: patientAge.value.trim(),
+      sex: patientSex.value,
+    });
+  });
 
   leftBtn.addEventListener("click", function () {
     leftInput.click();
@@ -320,6 +598,21 @@
 
       await waitForScanSweeps(startedAt);
 
+      // keep a copy of this result (and its images) for the printable report
+      if (lastReport) {
+        URL.revokeObjectURL(lastReport.leftUrl);
+        URL.revokeObjectURL(lastReport.rightUrl);
+      }
+      lastReport = {
+        data: payload,
+        leftUrl: URL.createObjectURL(state.leftFile),
+        rightUrl: URL.createObjectURL(state.rightFile),
+        leftName: state.leftFile.name,
+        rightName: state.rightFile.name,
+        createdAt: new Date(),
+      };
+      patientForm.reset(); // a new analysis starts with empty patient details
+
       revealMetric(
         leftEyeResult,
         (payload.left && payload.left.summary) || "--",
@@ -330,7 +623,9 @@
       );
       renderBreakdown(leftEyeBreakdown, payload.left);
       renderBreakdown(rightEyeBreakdown, payload.right);
+      renderConditionInfo(resultInfoList, collectDetected(payload));
       resultBadge.textContent = "Completed";
+      printBtn.hidden = false;
     } catch (err) {
       hideResultPanel();
       resultBadge.textContent = "Error";

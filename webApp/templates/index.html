@@ -482,7 +482,7 @@
               class="clinical-result-card w-full rounded-xl bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md"
             >
               <header
-                class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant/60"
+                class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant/60"
               >
                 <div class="flex items-center gap-gutter-xs">
                   <span
@@ -497,11 +497,26 @@
                     Diagnostic Result
                   </h2>
                 </div>
-                <span
-                  id="result-badge"
-                  class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-mono text-label-sm font-semibold"
-                  >Awaiting scans</span
-                >
+                <div class="flex items-center gap-gutter-sm">
+                  <button
+                    id="print-report-btn"
+                    type="button"
+                    hidden
+                    class="inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded-full border border-light-secondary bg-light-surface text-light-primary font-label text-label-sm font-semibold transition-colors duration-state-change ease-state-change hover:bg-light-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary focus-visible:ring-offset-2"
+                  >
+                    <span
+                      class="material-symbols-outlined text-title-md"
+                      aria-hidden="true"
+                      >print</span
+                    >
+                    Print Report
+                  </button>
+                  <span
+                    id="result-badge"
+                    class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary font-mono text-label-sm font-semibold"
+                    >Awaiting scans</span
+                  >
+                </div>
               </header>
 
               <!-- Medical Scan Processing Loader -->
@@ -600,6 +615,24 @@
                   </div>
                 </div>
 
+                <!-- About the detected conditions (filled by script.js) -->
+                <div
+                  id="result-info"
+                  class="rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-sm"
+                >
+                  <div class="flex items-center gap-gutter-xs">
+                    <span
+                      class="material-symbols-outlined text-title-md text-light-secondary"
+                      aria-hidden="true"
+                      >menu_book</span
+                    >
+                    <h3 class="font-headline text-label-lg text-light-primary">
+                      About the detected conditions
+                    </h3>
+                  </div>
+                  <ul id="result-info-list" class="result-info-list"></ul>
+                </div>
+
                 <p
                   class="font-body text-label-sm text-light-on-surface-variant"
                 >
@@ -618,7 +651,7 @@
         <section
           id="about"
           aria-labelledby="about-heading"
-          class="reveal m-24 w-full rounded-xl bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md"
+          class="reveal w-full rounded-xl bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md"
         >
           <div
             style="--reveal-delay: 150ms"
@@ -646,50 +679,112 @@
             fine-tuned for multi-label classification) estimates how likely each
             condition is for the left (OS) and right (OD) eye separately.
           </p>
-          <div class="flex flex-wrap gap-gutter-sm">
-            <span
-              style="--reveal-delay: 350ms"
-              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
-              >Normal</span
+          <h3
+            style="--reveal-delay: 330ms"
+            class="reveal font-headline text-body-lg font-semibold text-light-primary"
+          >
+            Conditions the model screens for
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-sm">
+            <article
+              data-condition="N"
+              style="--reveal-delay: 380ms"
+              class="reveal rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs"
             >
-            <span
-              style="--reveal-delay: 420ms"
-              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
-              >Diabetic Retinopathy</span
+              <h3 class="font-headline text-body-lg font-semibold text-light-primary">
+                Normal
+              </h3>
+              <p class="condition-desc font-body text-body-md text-light-on-surface-variant">
+                No sign of the screened conditions was found in this image. A normal screening result does not rule out eye disease, so regular eye check-ups are still advised.
+              </p>
+            </article>
+            <article
+              data-condition="D"
+              style="--reveal-delay: 460ms"
+              class="reveal rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs"
             >
-            <span
-              style="--reveal-delay: 490ms"
-              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
-              >Glaucoma</span
+              <h3 class="font-headline text-body-lg font-semibold text-light-primary">
+                Diabetic Retinopathy
+              </h3>
+              <p class="condition-desc font-body text-body-md text-light-on-surface-variant">
+                Damage to the retina's small blood vessels from long-term high blood sugar. Often silent at first, it can later blur vision or cause vision loss. Regular screening and good sugar control are important.
+              </p>
+            </article>
+            <article
+              data-condition="G"
+              style="--reveal-delay: 540ms"
+              class="reveal rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs"
             >
-            <span
-              style="--reveal-delay: 560ms"
-              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
-              >Cataract</span
+              <h3 class="font-headline text-body-lg font-semibold text-light-primary">
+                Glaucoma
+              </h3>
+              <p class="condition-desc font-body text-body-md text-light-on-surface-variant">
+                A group of diseases that damage the optic nerve, often linked to raised eye pressure. It usually causes slow, painless loss of side vision and can lead to permanent blindness if not treated early.
+              </p>
+            </article>
+            <article
+              data-condition="C"
+              style="--reveal-delay: 620ms"
+              class="reveal rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs"
             >
-            <span
-              style="--reveal-delay: 630ms"
-              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
-              >Age-related Macular Degeneration</span
-            >
-            <span
+              <h3 class="font-headline text-body-lg font-semibold text-light-primary">
+                Cataract
+              </h3>
+              <p class="condition-desc font-body text-body-md text-light-on-surface-variant">
+                Clouding of the eye's natural lens, causing blurred or dim vision, glare and faded colors. It develops slowly, mostly with age, and can be treated with a simple surgery.
+              </p>
+            </article>
+            <article
+              data-condition="A"
               style="--reveal-delay: 700ms"
-              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
-              >Hypertensive Retinopathy</span
+              class="reveal rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs"
             >
-            <span
-              style="--reveal-delay: 770ms"
-              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
-              >Pathological Myopia</span
+              <h3 class="font-headline text-body-lg font-semibold text-light-primary">
+                Age-related Macular Degeneration
+              </h3>
+              <p class="condition-desc font-body text-body-md text-light-on-surface-variant">
+                Wear of the macula, the central part of the retina, mainly after age 50. It blurs or distorts central vision (reading, recognizing faces) while side vision usually stays. Early care can slow it.
+              </p>
+            </article>
+            <article
+              data-condition="H"
+              style="--reveal-delay: 780ms"
+              class="reveal rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs"
             >
-            <span
-              style="--reveal-delay: 840ms"
-              class="reveal px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm"
-              >Other Abnormalities</span
+              <h3 class="font-headline text-body-lg font-semibold text-light-primary">
+                Hypertensive Retinopathy
+              </h3>
+              <p class="condition-desc font-body text-body-md text-light-on-surface-variant">
+                Changes in the retinal blood vessels caused by long-standing high blood pressure, such as narrowed arteries, bleeding or swelling. Often no symptoms; it signals the need for blood-pressure control.
+              </p>
+            </article>
+            <article
+              data-condition="M"
+              style="--reveal-delay: 860ms"
+              class="reveal rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs"
             >
+              <h3 class="font-headline text-body-lg font-semibold text-light-primary">
+                Pathological Myopia
+              </h3>
+              <p class="condition-desc font-body text-body-md text-light-on-surface-variant">
+                Severe short-sightedness in which the eyeball keeps lengthening and thins the retina. It raises the risk of retinal detachment, macular damage, glaucoma and cataract, so regular monitoring is needed.
+              </p>
+            </article>
+            <article
+              data-condition="O"
+              style="--reveal-delay: 940ms"
+              class="reveal rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs"
+            >
+              <h3 class="font-headline text-body-lg font-semibold text-light-primary">
+                Other Abnormalities
+              </h3>
+              <p class="condition-desc font-body text-body-md text-light-on-surface-variant">
+                Any other retinal finding not covered by the classes above, for example an epiretinal membrane, hemorrhage or laser scars. A clinical examination is needed to find the exact cause.
+              </p>
+            </article>
           </div>
           <p
-            style="--reveal-delay: 950ms"
+            style="--reveal-delay: 1100ms"
             class="reveal font-body text-label-sm text-light-on-surface-variant"
           >
             This tool is for educational and screening support only. It does not
@@ -708,6 +803,202 @@
         </footer>
       </div>
     </main>
+
+    <!-- Patient details dialog (opens when "Print Report" is pressed) -->
+    <dialog
+      id="patient-dialog"
+      aria-labelledby="patient-dialog-title"
+      class="w-[min(92vw,26rem)] rounded-xl p-0 bg-light-surface text-light-on-surface border border-light-outline-variant shadow-2xl backdrop:bg-black/40"
+    >
+      <form id="patient-form" class="flex flex-col gap-gutter-md p-gutter-lg">
+        <div class="flex items-center gap-gutter-xs">
+          <span
+            class="material-symbols-outlined text-title-md text-light-secondary"
+            aria-hidden="true"
+            >badge</span
+          >
+          <h2
+            id="patient-dialog-title"
+            class="font-headline text-title-md text-light-primary"
+          >
+            Patient details
+          </h2>
+        </div>
+        <p class="font-body text-label-sm text-light-on-surface-variant">
+          These appear at the top of the report and are not stored or sent
+          anywhere. Leave a field empty to write it by hand after printing.
+        </p>
+
+        <label
+          class="flex flex-col gap-gutter-xs font-label text-label-sm text-light-on-surface-variant"
+        >
+          Patient name
+          <input
+            id="patient-name"
+            type="text"
+            maxlength="80"
+            autocomplete="off"
+            class="rounded-md border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-light-secondary"
+          />
+        </label>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <label
+            class="flex flex-col gap-gutter-xs font-label text-label-sm text-light-on-surface-variant"
+          >
+            Age (years)
+            <input
+              id="patient-age"
+              type="number"
+              min="0"
+              max="120"
+              inputmode="numeric"
+              class="rounded-md border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-light-secondary"
+            />
+          </label>
+          <label
+            class="flex flex-col gap-gutter-xs font-label text-label-sm text-light-on-surface-variant"
+          >
+            Sex
+            <select
+              id="patient-sex"
+              class="rounded-md border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-light-secondary"
+            >
+              <option value="">--</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="flex justify-end gap-gutter-sm pt-gutter-xs">
+          <button
+            id="patient-cancel"
+            type="button"
+            class="px-gutter-md py-2 rounded-md border border-light-outline-variant font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary"
+          >
+            Cancel
+          </button>
+          <button
+            type="submit"
+            class="clinical-btn-primary inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-md text-light-on-primary font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary focus-visible:ring-offset-2"
+          >
+            <span
+              class="material-symbols-outlined text-title-md"
+              aria-hidden="true"
+              >print</span
+            >
+            Print / Save as PDF
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- Printable report: hidden on screen, shown only when printing / saving as PDF -->
+    <section id="print-report" class="print-only" aria-hidden="true">
+      <header class="rpt-head">
+        <div>
+          <h1 class="rpt-title">Ocular Disease Detection</h1>
+          <p class="rpt-subtitle">AI-assisted retinal fundus screening report</p>
+        </div>
+        <div class="rpt-meta">
+          <span class="rpt-label">Report date</span>
+          <strong id="report-date"></strong>
+        </div>
+      </header>
+
+      <h2 class="rpt-section-title">Patient information</h2>
+      <div class="rpt-patient">
+        <div class="rpt-field">
+          <span class="rpt-label">Patient name</span>
+          <span id="report-name" class="rpt-value"></span>
+        </div>
+        <div class="rpt-field">
+          <span class="rpt-label">Age</span>
+          <span id="report-age" class="rpt-value"></span>
+        </div>
+        <div class="rpt-field">
+          <span class="rpt-label">Sex</span>
+          <span id="report-sex" class="rpt-value"></span>
+        </div>
+      </div>
+
+      <h2 class="rpt-section-title">Findings</h2>
+      <div class="rpt-eyes">
+        <article class="rpt-eye">
+          <h3 class="rpt-eye-title">Left Eye <span>(OS)</span></h3>
+          <div class="rpt-eye-top">
+            <img id="report-left-img" class="rpt-eye-img" alt="Left eye fundus image" />
+            <div class="rpt-eye-summary">
+              <span class="rpt-label">Findings</span>
+              <strong id="report-left-summary"></strong>
+              <span id="report-left-file" class="rpt-file"></span>
+            </div>
+          </div>
+          <table class="rpt-table">
+            <thead>
+              <tr>
+                <th>Condition</th>
+                <th>Confidence</th>
+                <th>Result</th>
+              </tr>
+            </thead>
+            <tbody id="report-left-body"></tbody>
+          </table>
+        </article>
+        <article class="rpt-eye">
+          <h3 class="rpt-eye-title">Right Eye <span>(OD)</span></h3>
+          <div class="rpt-eye-top">
+            <img id="report-right-img" class="rpt-eye-img" alt="Right eye fundus image" />
+            <div class="rpt-eye-summary">
+              <span class="rpt-label">Findings</span>
+              <strong id="report-right-summary"></strong>
+              <span id="report-right-file" class="rpt-file"></span>
+            </div>
+          </div>
+          <table class="rpt-table">
+            <thead>
+              <tr>
+                <th>Condition</th>
+                <th>Confidence</th>
+                <th>Result</th>
+              </tr>
+            </thead>
+            <tbody id="report-right-body"></tbody>
+          </table>
+        </article>
+      </div>
+
+      <div class="rpt-tail">
+        <h2 class="rpt-section-title">About the detected conditions</h2>
+        <div id="report-conditions" class="rpt-conditions"></div>
+
+      <p class="rpt-note">
+        Method: ResNet50 deep-learning model (multi-label classification of
+        retinal fundus images). A condition is marked "Detected" when its
+        confidence reaches <span id="report-threshold"></span>. This is a
+        computer-generated screening aid, not a diagnosis. The condition
+        descriptions are general information only. This report must be reviewed
+        and confirmed by a qualified ophthalmologist.
+      </p>
+
+      <footer class="rpt-sign">
+        <div class="rpt-sign-box">
+          <span class="rpt-sign-line"></span>
+          <span class="rpt-label">Doctor's signature</span>
+        </div>
+        <div class="rpt-sign-box">
+          <span class="rpt-sign-line"></span>
+          <span class="rpt-label">Doctor's name &amp; registration no.</span>
+        </div>
+        <div class="rpt-sign-box">
+          <span class="rpt-sign-line"></span>
+          <span class="rpt-label">Date</span>
+        </div>
+      </footer>
+      </div>
+    </section>
 
     <script src="/static/js/script.js"></script>
   </body>
