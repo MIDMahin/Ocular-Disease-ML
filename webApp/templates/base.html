@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}{{ site_name }}{% endblock %}</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="/static/js/tailwind-config.js"></script>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/css/style.css" />
+  </head>
+  <body
+    class="bg-light-background text-light-on-background font-body antialiased"
+  >
+    {% set current_slug = request.view_args.get('slug') if request.view_args else None %}
+
+    <!-- Top menu bar -->
+    <header class="site-nav">
+      <div class="site-nav-inner">
+        <a href="/" class="site-brand" aria-label="{{ site_name }} home">
+          <span class="site-brand-icon">
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >visibility</span
+            >
+          </span>
+          <span class="site-brand-name">{{ site_name }}</span>
+        </a>
+
+        <button
+          id="nav-toggle"
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Open menu"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+
+        <nav id="nav-links" class="nav-links" aria-label="Main menu">
+          <a
+            href="/"
+            class="nav-link{% if request.path == '/' %} is-active{% endif %}"
+            >Detector</a
+          >
+
+          <div class="nav-dropdown">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-btn{% if current_slug %} is-active{% endif %}"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="nav-diseases-menu"
+            >
+              Diseases &amp; Prevention
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >expand_more</span
+              >
+            </button>
+            <ul id="nav-diseases-menu" class="nav-menu" hidden>
+              {% for item in diseases %}
+              {% if item.code == 'N' %}<li class="nav-menu-sep" role="separator"></li>{% endif %}
+              <li>
+                <a
+                  href="/diseases/{{ item.slug }}"
+                  class="nav-menu-item{% if current_slug == item.slug %} is-active{% endif %}"
+                >
+                  <span class="material-symbols-outlined" aria-hidden="true"
+                    >{{ item.icon }}</span
+                  >
+                  <span>{{ item.name }}</span>
+                </a>
+              </li>
+              {% endfor %}
+            </ul>
+          </div>
+
+          <a href="/#about" class="nav-link">About</a>
+        </nav>
+      </div>
+    </header>
+
+    {% block content %}{% endblock %}
+
+    <script src="/static/js/site.js"></script>
+    {% block scripts %}{% endblock %}
+  </body>
+</html>
