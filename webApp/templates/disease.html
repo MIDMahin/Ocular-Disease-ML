@@ -1,0 +1,171 @@
+{% extends "base.html" %}
+
+{% block title %}{{ d.name }} | {{ site_name }}{% endblock %}
+
+{% block content %}
+<main class="disease-main clinical-main-bg relative overflow-hidden w-full">
+  <div class="relative z-10 mx-auto w-full max-w-5xl flex flex-col gap-gutter-md">
+
+    <!-- Breadcrumb -->
+    <nav aria-label="Breadcrumb" class="reveal font-label text-label-sm text-light-on-surface-variant flex flex-wrap items-center gap-1">
+      <a href="/" class="hover:text-light-primary hover:underline">Home</a>
+      <span aria-hidden="true">&rsaquo;</span>
+      <span>Diseases &amp; Prevention</span>
+      <span aria-hidden="true">&rsaquo;</span>
+      <span class="text-light-primary font-semibold">{{ d.name }}</span>
+    </nav>
+
+    <!-- Title card -->
+    <section class="reveal clinical-card rounded-xl bg-light-surface p-gutter-lg flex flex-col sm:flex-row sm:items-center gap-gutter-md" style="--reveal-delay: 80ms">
+      <span class="flex h-14 w-14 flex-none items-center justify-center rounded-full bg-light-secondary-container text-light-primary">
+        <span class="material-symbols-outlined text-[28px]" aria-hidden="true">{{ d.icon }}</span>
+      </span>
+      <div class="flex flex-col gap-gutter-xs min-w-0">
+        <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance">{{ d.name }}</h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant">{{ d.tagline }}</p>
+      </div>
+    </section>
+
+    <!-- Urgent warning -->
+    {% if d.urgent %}
+    <section class="reveal rounded-xl border border-light-error/30 bg-light-error-container p-gutter-md flex gap-gutter-sm" style="--reveal-delay: 120ms" role="note">
+      <span class="material-symbols-outlined text-title-md text-light-error flex-none" aria-hidden="true">emergency</span>
+      <div class="flex flex-col gap-gutter-xs">
+        <h2 class="font-headline text-label-lg text-light-on-error-container">Get urgent medical help if you have:</h2>
+        <ul class="list-disc pl-5 font-body text-body-md text-light-on-error-container">
+          {% for t in d.urgent %}<li>{{ t }}</li>{% endfor %}
+        </ul>
+      </div>
+    </section>
+    {% endif %}
+
+    <!-- Overview -->
+    <section class="reveal rounded-xl bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm" style="--reveal-delay: 160ms">
+      <h2 class="font-headline text-title-md text-light-primary flex items-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">info</span>
+        What is it?
+      </h2>
+      {% for para in d.overview %}
+      <p class="font-body text-body-lg text-light-on-surface">{{ para }}</p>
+      {% endfor %}
+    </section>
+
+    <!-- Causes | Symptoms -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+      {% if d.causes %}
+      <section class="reveal rounded-xl bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-title-md text-light-primary flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">search</span>
+          {{ d.causes_title or 'Causes & risk factors' }}
+        </h2>
+        <ul class="list-disc pl-5 marker:text-light-secondary flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+          {% for t in d.causes %}<li>{{ t }}</li>{% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+      {% if d.symptoms %}
+      <section class="reveal rounded-xl bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm" style="--reveal-delay: 100ms">
+        <h2 class="font-headline text-title-md text-light-primary flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">stethoscope</span>
+          {{ d.symptoms_title or 'Symptoms' }}
+        </h2>
+        <ul class="list-disc pl-5 marker:text-light-secondary flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+          {% for t in d.symptoms %}<li>{{ t }}</li>{% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+    </div>
+
+    <!-- Prevention -->
+    {% if d.prevention %}
+    <section class="reveal rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+      <h2 class="font-headline text-title-md text-light-primary flex items-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">shield</span>
+        {{ d.prevention_title or 'How to stay free of it' }}
+      </h2>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter-lg gap-y-gutter-sm">
+        {% for t in d.prevention %}
+        <li class="flex gap-gutter-sm font-body text-body-md text-light-on-surface">
+          <span class="material-symbols-outlined text-title-md text-light-secondary flex-none" aria-hidden="true">check_circle</span>
+          <span>{{ t }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    <!-- Do | Don't -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+      <section class="reveal rounded-xl bg-light-surface border border-light-secondary/40 p-gutter-lg flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-title-md text-light-primary flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">thumb_up</span>
+          What to do
+        </h2>
+        <ul class="flex flex-col gap-gutter-sm">
+          {% for t in d.do %}
+          <li class="flex gap-gutter-sm font-body text-body-md text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md text-light-secondary flex-none" aria-hidden="true">check_circle</span>
+            <span>{{ t }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+      <section class="reveal rounded-xl bg-light-surface border border-light-error/40 p-gutter-lg flex flex-col gap-gutter-sm" style="--reveal-delay: 100ms">
+        <h2 class="font-headline text-title-md text-light-error flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined" aria-hidden="true">thumb_down</span>
+          What not to do
+        </h2>
+        <ul class="flex flex-col gap-gutter-sm">
+          {% for t in d.dont %}
+          <li class="flex gap-gutter-sm font-body text-body-md text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md text-light-error flex-none" aria-hidden="true">cancel</span>
+            <span>{{ t }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+    </div>
+
+    <!-- When to see a doctor -->
+    {% if d.see_doctor %}
+    <section class="reveal rounded-xl bg-light-tertiary-container border border-light-tertiary/30 p-gutter-lg flex flex-col gap-gutter-sm">
+      <h2 class="font-headline text-title-md text-light-on-tertiary-container flex items-center gap-gutter-xs">
+        <span class="material-symbols-outlined" aria-hidden="true">medical_services</span>
+        When to see an eye doctor
+      </h2>
+      <ul class="list-disc pl-5 flex flex-col gap-gutter-xs font-body text-body-md text-light-on-tertiary-container">
+        {% for t in d.see_doctor %}<li>{{ t }}</li>{% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    <p class="reveal font-body text-label-sm text-light-on-surface-variant">
+      This page gives general information only. It is not a medical diagnosis or a substitute for advice from a qualified ophthalmologist.
+    </p>
+
+    <!-- Previous / next / back -->
+    <nav aria-label="More conditions" class="reveal flex flex-wrap items-center justify-between gap-gutter-sm">
+      {% if prev_d %}
+      <a href="/diseases/{{ prev_d.slug }}" class="page-nav-link">
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+        <span class="flex flex-col"><span class="text-[11px] uppercase tracking-wide text-light-on-surface-variant">Previous</span>{{ prev_d.name }}</span>
+      </a>
+      {% else %}<span></span>{% endif %}
+
+      <a href="/" class="clinical-btn-primary inline-flex items-center gap-gutter-xs rounded-md px-gutter-md py-2 font-label text-label-lg text-light-on-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">biotech</span>
+        Back to detector
+      </a>
+
+      {% if next_d %}
+      <a href="/diseases/{{ next_d.slug }}" class="page-nav-link text-right">
+        <span class="flex flex-col"><span class="text-[11px] uppercase tracking-wide text-light-on-surface-variant">Next</span>{{ next_d.name }}</span>
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </a>
+      {% else %}<span></span>{% endif %}
+    </nav>
+
+    {% include "_footer.html" %}
+  </div>
+</main>
+{% endblock %}

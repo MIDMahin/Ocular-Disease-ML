@@ -1,12 +1,15 @@
-"""Flask backend: serves the website and runs the ResNet50 fundus model."""
+"""Flask backend: serves the website (home + disease pages) and runs the ResNet50 fundus model."""
 import io
+from datetime import datetime
 from pathlib import Path
 
 import torch
 import torch.nn as nn
-from flask import Flask, jsonify, render_template, request
+from flask import Flask, abort, jsonify, render_template, request
 from PIL import Image, UnidentifiedImageError
 from torchvision import models, transforms
+
+from diseases import DISEASE_BY_SLUG, DISEASES
 
 BASE_DIR = Path(__file__).resolve().parent
 MODEL_PATH = BASE_DIR / "../models" / "resnet50.pt"
@@ -23,6 +26,10 @@ LABEL_NAMES = {
     "M": "Pathological Myopia",
     "O": "Other Abnormalities",
 }
+# ---- website identity (shown in the menu bar, titles and the copyright line)
+SITE_NAME = "Ocular Disease Detector"
+SITE_OWNERS = "Murad & Mahin"
+
 IMG_SIZE = 384
 THRESHOLD = 0.5  # same for every class; tune per class on the validation set for better results
 
@@ -43,6 +50,17 @@ preprocess = transforms.Compose([
 
 app = Flask(__name__)
 app.config["MAX_CONTENT_LENGTH"] = 20 * 1024 * 1024  # 20 MB per request
+
+
+@app.context_processor
+def inject_site():
+    """Values available in every template."""
+    return {
+        "site_name": SITE_NAME,
+        "site_owners": SITE_OWNERS,
+        "year": datetime.now().year,
+        "diseases": DISEASES,
+    }
 
 
 def load_image(file_storage):
@@ -79,6 +97,18 @@ def build_eye_result(probs):
 @app.route("/")
 def index():
     return render_template("index.html")
+
+
+@app.route("/diseases/<slug>")
+def disease(slug):
+    """One page per condition: details, prevention, what to do / not to do."""
+    item = DISEASE_BY_SLUG.get(slug)
+    if item is None:
+        abort(404)
+    pos = DISEASES.index(item)
+    prev_d = DISEASES[pos - 1] if pos > 0 else None
+    next_d = DISEASES[pos + 1] if pos < len(DISEASES) - 1 else None
+    return render_template("disease.html", d=item, prev_d=prev_d, next_d=next_d)
 
 
 @app.route("/predict", methods=["POST"])

@@ -1,37 +1,4 @@
-// Frontend logic for Ocular Disease Detection
-
-// Entrance + scroll-reveal animation: every ".reveal" element animates in when
-// it becomes visible (on page load for the top of the page, on scroll for About).
-(function () {
-  const items = document.querySelectorAll(".reveal");
-  const reduceMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)",
-  ).matches;
-
-  if (reduceMotion || !("IntersectionObserver" in window)) {
-    items.forEach(function (el) {
-      el.classList.add("is-visible");
-    });
-    return;
-  }
-
-  const observer = new IntersectionObserver(
-    function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.12, rootMargin: "0px 0px -6% 0px" },
-  );
-
-  items.forEach(function (el) {
-    observer.observe(el);
-  });
-})();
-
+// Detector logic (home page only). The menu bar and animations are in site.js.
 (function () {
   const API_ENDPOINT = "/predict";
   const ALLOWED_TYPES = ["image/jpeg", "image/png"];
@@ -291,6 +258,11 @@
   const NO_FINDING_TEXT =
     "No condition passed the decision threshold. This does not rule out eye disease; please see an ophthalmologist if you have symptoms.";
 
+  function getConditionLink(code) {
+    const el = document.querySelector('[data-condition="' + code + '"]');
+    return (el && el.getAttribute("data-href")) || "";
+  }
+
   function renderConditionInfo(listEl, detected) {
     listEl.replaceChildren();
 
@@ -321,6 +293,18 @@
       p.textContent = entry.text;
 
       li.append(head, p);
+
+      // link to the disease page (new tab, so the result stays on this page)
+      const href = getConditionLink(entry.code);
+      if (href) {
+        const more = document.createElement("a");
+        more.className = "result-more-link";
+        more.href = href;
+        more.target = "_blank";
+        more.rel = "noopener noreferrer";
+        more.textContent = "Details & prevention \u2192";
+        li.appendChild(more);
+      }
       listEl.appendChild(li);
     });
   }
