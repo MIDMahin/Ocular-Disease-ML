@@ -7,6 +7,7 @@ import torch
 import torch.nn as nn
 from flask import Flask, abort, jsonify, render_template, request
 from PIL import Image, UnidentifiedImageError
+from torch import nn
 from torchvision import models, transforms
 
 from diseases import DISEASE_BY_SLUG, DISEASES
@@ -41,6 +42,7 @@ model.fc = nn.Linear(model.fc.in_features, len(LABELS))
 model.load_state_dict(torch.load(MODEL_PATH, map_location=device, weights_only=True))
 model.to(device).eval()
 
+
 # Same as val_transform in the training notebook
 preprocess = transforms.Compose([
     transforms.Resize((IMG_SIZE, IMG_SIZE)),
@@ -68,6 +70,8 @@ def load_image(file_storage):
         return Image.open(io.BytesIO(file_storage.read())).convert("RGB")
     except (UnidentifiedImageError, OSError):
         raise ValueError(f"'{file_storage.filename}' is not a valid image.")
+    
+
 
 
 def build_eye_result(probs):
