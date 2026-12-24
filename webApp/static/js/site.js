@@ -6,14 +6,22 @@
   const links = document.getElementById("nav-links");
   const dropdown = document.querySelector(".nav-dropdown");
   const dropBtn = document.querySelector(".nav-dropdown-btn");
-  const menu = document.getElementById("nav-diseases-menu");
-  if (!toggle || !links || !dropdown || !dropBtn || !menu) return;
+  if (!toggle || !links || !dropdown || !dropBtn) return;
 
   // desktop with a mouse: the submenu also opens on hover
   const hoverMode = window.matchMedia("(hover: hover) and (min-width: 768px)");
+  // short delay before closing, so a quick slip of the mouse does not close it
+  const CLOSE_DELAY_MS = 160;
+  let closeTimer = null;
 
+  function isOpen() {
+    return dropdown.classList.contains("is-open");
+  }
+
+  // the open / close animation is done in CSS (class "is-open")
   function setMenu(open) {
-    menu.hidden = !open;
+    window.clearTimeout(closeTimer);
+    dropdown.classList.toggle("is-open", open);
     dropBtn.setAttribute("aria-expanded", String(open));
   }
 
@@ -31,14 +39,26 @@
 
   dropBtn.addEventListener("click", function () {
     if (hoverMode.matches) setMenu(true);
-    else setMenu(menu.hidden);
+    else setMenu(!isOpen());
   });
 
+  // The submenu touches the menu bar, so the mouse never leaves the dropdown
+  // while it moves from the button down to the submenu.
   dropdown.addEventListener("mouseenter", function () {
-    if (hoverMode.matches) setMenu(true);
+    if (!hoverMode.matches) return;
+    window.clearTimeout(closeTimer);
+    setMenu(true);
   });
   dropdown.addEventListener("mouseleave", function () {
-    if (hoverMode.matches) setMenu(false);
+    if (!hoverMode.matches) return;
+    closeTimer = window.setTimeout(function () {
+      setMenu(false);
+    }, CLOSE_DELAY_MS);
+  });
+
+  // keyboard: close the submenu when the focus moves out of it
+  dropdown.addEventListener("focusout", function (e) {
+    if (!dropdown.contains(e.relatedTarget)) setMenu(false);
   });
 
   document.addEventListener("click", function (e) {
@@ -48,7 +68,7 @@
 
   document.addEventListener("keydown", function (e) {
     if (e.key !== "Escape") return;
-    if (!menu.hidden) dropBtn.focus();
+    if (isOpen()) dropBtn.focus();
     setMenu(false);
     setNav(false);
   });
