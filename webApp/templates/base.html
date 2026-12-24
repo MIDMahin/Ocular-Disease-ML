@@ -22,7 +22,8 @@
   <body
     class="bg-light-background text-light-on-background font-body antialiased"
   >
-    {% set current_slug = request.view_args.get('slug') if request.view_args else None %}
+    {% from "_icons.html" import github_icon %} {% set current_slug =
+    request.view_args.get('slug') if request.view_args else None %}
 
     <!-- Top menu bar -->
     <header class="site-nav">
@@ -67,9 +68,10 @@
                 >expand_more</span
               >
             </button>
-            <ul id="nav-diseases-menu" class="nav-menu" hidden>
-              {% for item in diseases %}
-              {% if item.code == 'N' %}<li class="nav-menu-sep" role="separator"></li>{% endif %}
+            <ul id="nav-diseases-menu" class="nav-menu">
+              {% for item in diseases %} {% if item.code == 'N' %}
+              <li class="nav-menu-sep" role="separator"></li>
+              {% endif %}
               <li>
                 <a
                   href="/diseases/{{ item.slug }}"
@@ -86,6 +88,7 @@
           </div>
 
           <a href="/#about" class="nav-link">About</a>
+          <a href="/#developers" class="nav-link">Developers</a>
         </nav>
       </div>
     </header>

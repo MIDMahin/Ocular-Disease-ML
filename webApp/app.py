@@ -29,7 +29,24 @@ LABEL_NAMES = {
 }
 # ---- website identity (shown in the menu bar, titles and the copyright line)
 SITE_NAME = "Ocular Disease Detector"
-SITE_OWNERS = "Murad & Mahin"
+PROJECT_URL = "https://github.com/MIDMahin/Ocular-Disease-ML"
+
+# ---- developers (shown in the Developers section, the menu and the footer)
+TEAM = [
+    {
+        "name": "Md. Murad Hossain",
+        "initials": "MH",
+        "handle": "ano201",
+        "github": "https://github.com/ano201",
+    },
+    {
+        "name": "SM Mahin",
+        "initials": "SM",
+        "handle": "MIDMahin",
+        "github": "https://github.com/MIDMahin",
+    },
+]
+SITE_OWNERS = " & ".join(member["name"] for member in TEAM)
 
 IMG_SIZE = 384
 THRESHOLD = 0.5  # same for every class; tune per class on the validation set for better results
@@ -60,6 +77,8 @@ def inject_site():
     return {
         "site_name": SITE_NAME,
         "site_owners": SITE_OWNERS,
+        "project_url": PROJECT_URL,
+        "team": TEAM,
         "year": datetime.now().year,
         "diseases": DISEASES,
     }

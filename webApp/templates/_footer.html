@@ -1,8 +1,20 @@
+{% from "_icons.html" import github_icon %}
 <footer
   style="--reveal-delay: 100ms"
-  class="site-footer reveal w-full pt-gutter-md border-t border-light-outline-variant/60 text-center"
+  class="site-footer reveal w-full pt-gutter-md border-t border-light-outline-variant/60 text-center flex flex-col items-center gap-gutter-xs"
 >
   <p class="font-body text-label-sm text-light-on-surface-variant">
-    &copy; {{ year }} {{ site_owners }}. {{ site_name }}. All rights reserved.
+    &copy; {{ year }}
+    {% for m in team %}<a href="{{ m.github }}" class="footer-link" target="_blank" rel="noopener noreferrer">{{ m.name }}</a>{% if not loop.last %} &amp; {% endif %}{% endfor %}.
+    {{ site_name }}. All rights reserved.
   </p>
+  <a
+    href="{{ project_url }}"
+    class="footer-link inline-flex items-center gap-1 font-body text-label-sm"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    {{ github_icon(14) }}
+    Source code on GitHub
+  </a>
 </footer>

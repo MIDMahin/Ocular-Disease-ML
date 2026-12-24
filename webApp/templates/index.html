@@ -1,4 +1,6 @@
-{% extends "base.html" %} {% block content %}
+{% extends "base.html" %}
+{% from "_icons.html" import github_icon %}
+{% block content %}
 <main
   class="clinical-main-bg relative overflow-hidden min-h-screen w-full flex flex-col items-center justify-center px-gutter-md py-section md:px-gutter-lg"
 >
@@ -837,6 +839,70 @@
         This tool is for educational and screening support only. It does not
         replace a professional medical examination or diagnosis.
       </p>
+    </section>
+
+    <!-- 6b. Developers -->
+    <section
+      id="developers"
+      aria-labelledby="developers-heading"
+      class="reveal w-full rounded-xl bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md"
+    >
+      <div class="flex items-center gap-gutter-xs">
+        <span
+          class="material-symbols-outlined text-title-md text-light-secondary"
+          aria-hidden="true"
+          >groups</span
+        >
+        <h2
+          id="developers-heading"
+          class="font-headline text-title-md text-light-primary"
+        >
+          Developers
+        </h2>
+      </div>
+      <p class="font-body text-body-md text-light-on-surface-variant">
+        {{ site_name }} was developed by
+        {% for m in team %}{{ m.name }}{% if not loop.last %} and {% endif %}{% endfor %}.
+        The source code of the project is available on GitHub.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+        {% for m in team %}
+        <a
+          href="{{ m.github }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          style="--reveal-delay: {{ 150 + loop.index0 * 100 }}ms"
+          class="dev-card reveal"
+        >
+          <span class="dev-avatar" aria-hidden="true">{{ m.initials }}</span>
+          <span class="dev-info">
+            <strong class="dev-name">{{ m.name }}</strong>
+            <span class="dev-handle">{{ github_icon(14) }} @{{ m.handle }}</span>
+          </span>
+          <span class="material-symbols-outlined dev-arrow" aria-hidden="true"
+            >north_east</span
+          >
+        </a>
+        {% endfor %}
+      </div>
+
+      <a
+        href="{{ project_url }}"
+        target="_blank"
+        rel="noopener noreferrer"
+        style="--reveal-delay: 350ms"
+        class="dev-card dev-card-project reveal"
+      >
+        <span class="dev-avatar" aria-hidden="true">{{ github_icon(22) }}</span>
+        <span class="dev-info">
+          <strong class="dev-name">{{ project_url.rstrip('/').split('/')[-1] }}</strong>
+          <span class="dev-handle">View the source code of this project on GitHub</span>
+        </span>
+        <span class="material-symbols-outlined dev-arrow" aria-hidden="true"
+          >north_east</span
+        >
+      </a>
     </section>
 
     <!-- 7. Copyright -->
